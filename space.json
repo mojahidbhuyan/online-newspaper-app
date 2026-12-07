@@ -1,0 +1,20 @@
+{
+  "description": "An online newspaper app that brings together all Bangladeshi newspapers in one place for reading and browsing.",
+  "entry": "client/dist/index.html",
+  "managedCronJobs": [
+    {
+      "id": "anlaain-ptrikaa-daily-headlines",
+      "action": "refreshHeadlines",
+      "schedule": "daily"
+    },
+    {
+      "id": "anlaain-ptrikaa-hourly-headlines",
+      "action": "refreshHeadlines",
+      "schedule": "every 30 minutes"
+    }
+  ],
+  "name": "অনলাইন পত্রিকা অ্যাপ",
+  "platformVersion": 31,
+  "runtime": "typescript",
+  "slug": "anlaain-ptrikaa-ayaap"
+}
