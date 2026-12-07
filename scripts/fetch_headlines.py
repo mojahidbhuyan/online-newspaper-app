@@ -1,1 +1,172 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJGZXRjaCB0aGUgOCBSU1MgZmVlZHMgU0VSVkVSLVNJREUgYW5kIHdyaXRlIGhlYWRsaW5lcy5qc29uLgoKV2h5IHRoaXMgZXhpc3RzOiB0aGUgQW5kcm9pZCBhcHAgKGNvbS5tb2phaGlkLm9ubGluZW5ld3NwYXBlcikgdXNlZCB0bwpmZXRjaCB0aGVzZSBSU1MgVVJMcyBkaXJlY3RseSBmcm9tIHRoZSBwaG9uZS4gT24gYSByZWFsIEFuZHJvaWQgV2ViVmlldwp0aG9zZSBjcm9zcy1vcmlnaW4gUlNTIGZldGNoZXMgYXJlIGJsb2NrZWQgLyBmYWlsLCBzbyB0aGUgYXBwIHNob3dlZAoi4KaG4Kaq4Kah4KeH4KafIOCmleCmsOCmviDgpq/gpr7gpq/gprzgpqjgpr8iIGV2ZW4gd2l0aCBpbnRlcm5ldC4gQSBzZXJ2ZXItc2lkZSBmZXRjaCBoYXMgbm8gQ09SUwpwcm9ibGVtLCBzbyBHaXRIdWIgQWN0aW9ucyBydW5zIHRoaXMgc2NyaXB0IGV2ZXJ5IDMwIG1pbnV0ZXMgYW5kIHRoZSBhcHAKZmV0Y2hlcyB0aGUgcmVzdWx0aW5nIHNpbmdsZSBKU09OIGZpbGUgaW5zdGVhZC4KClJ1bGVzIChzYW1lIGFzIHRoZSBvbGQgaW4tYXBwIGxvZ2ljLCB2MS4xNSk6CiAgKiB1cCB0byA3IGl0ZW1zIHBlciBmZWVkLCBuZXdlc3QgZmlyc3QsIG1heCA1NCBoZWFkbGluZXMgdG90YWwKICAqIERhaWx5IEJhbmdsYWRlc2ggc2VuZHMgRGhha2Egd2FsbC1jbG9jayBtaXNsYWJlbGVkICswMDAwLCBzbyBpdAogICAgYXJyaXZlcyB+NmggaW4gdGhlIGZ1dHVyZTogc2hpZnQgaXQgYmFjayA2aC4gQ2xhbXAgQU5ZIGZ1dHVyZQogICAgcHVibGlzaGVkQXQgdG8gbm93LgogICogZHJvcCBpdGVtcyBvbGRlciB0aGFuIDI0aDsgZHJvcCBpdGVtcyB3aXRoIG5vIHVzYWJsZSBkYXRlCiAgICAocHViRGF0ZSwgZGM6ZGF0ZSwgb3IgYSA8dGltZSBkYXRldGltZT0iLi4uIj4gaW5zaWRlIHRoZQogICAgZGVzY3JpcHRpb24sIGluIHRoYXQgb3JkZXIpLgogICogZGVkdXBlIGJ5IFVSTCwga2VlcCB0aGUgbmV3ZXN0IGNvcHkuCgpPdXRwdXQgKHJlcG8gcm9vdCBoZWFkbGluZXMuanNvbik6CiAgeyJmZXRjaGVkQXQiOiAiPElTTyBVVEM+IiwgImNvdW50IjogPG4+LAogICAiaGVhZGxpbmVzIjogW3sic291cmNlIiwidGl0bGUiLCJ1cmwiLCJwdWJsaXNoZWRBdCJ9XSwKICAgImZlZWRzIjogW3sic291cmNlIiwib2siLCJpdGVtcyJ9XX0KCkV4aXQgMCBvbmx5IHdoZW4gYXQgbGVhc3QgMSBmcmVzaCBoZWFkbGluZSB3YXMgZm91bmQsIHNvIHRoZSB3b3JrZmxvdwpuZXZlciBvdmVyd3JpdGVzIGEgZ29vZCBoZWFkbGluZXMuanNvbiB3aXRoIGFuIGVtcHR5IG9uZS4KIiIiCmltcG9ydCBqc29uCmltcG9ydCByZQppbXBvcnQgc3lzCmZyb20gZGF0ZXRpbWUgaW1wb3J0IGRhdGV0aW1lLCB0aW1lZGVsdGEsIHRpbWV6b25lCmZyb20gZW1haWwudXRpbHMgaW1wb3J0IHBhcnNlZGF0ZV90b19kYXRldGltZQpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKCmltcG9ydCByZXF1ZXN0cwpmcm9tIGx4bWwgaW1wb3J0IGV0cmVlCgpGRUVEUyA9IFsKICAgICgi4Kaq4KeN4Kaw4Kal4KauIOCmhuCmsuCniyIsICJodHRwczovL3d3dy5wcm90aG9tYWxvLmNvbS9mZWVkIiksCiAgICAoIlByb3Rob20gQWxvIEVuZ2xpc2giLCAiaHR0cHM6Ly9lbi5wcm90aG9tYWxvLmNvbS9mZWVkIiksCiAgICAoIuCmrOCmv+CmrOCmv+CmuOCmvyDgpqzgpr7gpoLgprLgpr4iLCAiaHR0cHM6Ly9mZWVkcy5iYmNpLmNvLnVrL2JlbmdhbGkvcnNzLnhtbCIpLAogICAgKCLgpqbgp43gpq8g4Kah4KeH4KaH4Kay4Ka/IOCmuOCnjeCmn+CmvuCmsCIsICJodHRwczovL3d3dy50aGVkYWlseXN0YXIubmV0L3Jzcy54bWwiKSwKICAgICgi4Kam4KeN4KavIOCmrOCmv+CmnOCmqOCnh+CmuCDgprjgp43gpp/gp43gpq/gpr7gpqjgp43gpqHgpr7gprDgp43gpqEiLCAiaHR0cHM6Ly93d3cudGJzbmV3cy5uZXQvcnNzLnhtbCIpLAogICAgKCLgpprgp43gpq/gpr7gpqjgp4fgprIg4KaG4KaHIiwgImh0dHBzOi8vd3d3LmNoYW5uZWxpb25saW5lLmNvbS9yc3MueG1sIiksCiAgICAoIuCmj+CmqOCmn+Cmv+CmreCmvyIsICJodHRwczovL3d3dy5udHZiZC5jb20vcnNzLnhtbCIpLAogICAgKCLgpqHgp4fgpofgprLgpr8g4Kas4Ka+4KaC4Kay4Ka+4Kam4KeH4Ka2IiwgImh0dHBzOi8vd3d3LmRhaWx5LWJhbmdsYWRlc2guY29tL3Jzcy54bWwiKSwKXQoKTUFYX1BFUl9GRUVEID0gNwpNQVhfVE9UQUwgPSA1NApNQVhfQUdFID0gdGltZWRlbHRhKGhvdXJzPTI0KQpVQSA9IHsiVXNlci1BZ2VudCI6ICJNb3ppbGxhLzUuMCAoT25saW5lTmV3c3BhcGVyQXBwLzEuMTY7IGhlYWRsaW5lcyB1cGRhdGVyKSJ9ClRJTUVfUkUgPSByZS5jb21waWxlKHInPHRpbWVbXj5dK2RhdGV0aW1lPSIoW14iXSspIicsIHJlLkkpCgpST09UID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudC5wYXJlbnQKT1VUID0gUk9PVCAvICJoZWFkbGluZXMuanNvbiIKCgpkZWYgcGFyc2VfZGF0ZSh0ZXh0KToKICAgIGlmIG5vdCB0ZXh0OgogICAgICAgIHJldHVybiBOb25lCiAgICB0ZXh0ID0gdGV4dC5zdHJpcCgpCiAgICBpZiBub3QgdGV4dDoKICAgICAgICByZXR1cm4gTm9uZQogICAgdHJ5OgogICAgICAgIGR0ID0gcGFyc2VkYXRlX3RvX2RhdGV0aW1lKHRleHQpCiAgICBleGNlcHQgKFR5cGVFcnJvciwgVmFsdWVFcnJvcik6CiAgICAgICAgdHJ5OgogICAgICAgICAgICBkdCA9IGRhdGV0aW1lLmZyb21pc29mb3JtYXQodGV4dC5yZXBsYWNlKCJaIiwgIiswMDowMCIpKQogICAgICAgIGV4Y2VwdCBWYWx1ZUVycm9yOgogICAgICAgICAgICByZXR1cm4gTm9uZQogICAgaWYgZHQgaXMgTm9uZToKICAgICAgICByZXR1cm4gTm9uZQogICAgaWYgZHQudHppbmZvIGlzIE5vbmU6CiAgICAgICAgZHQgPSBkdC5yZXBsYWNlKHR6aW5mbz10aW1lem9uZS51dGMpCiAgICByZXR1cm4gZHQuYXN0aW1lem9uZSh0aW1lem9uZS51dGMpCgoKZGVmIGl0ZW1fZGF0ZShpdGVtLCBkZXNjX3RleHQpOgogICAgZm9yIHRhZyBpbiAoInB1YkRhdGUiLCAie2h0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvfWRhdGUiKToKICAgICAgICBlbCA9IGl0ZW0uZmluZCh0YWcpCiAgICAgICAgaWYgZWwgaXMgbm90IE5vbmUgYW5kIGVsLnRleHQ6CiAgICAgICAgICAgIGR0ID0gcGFyc2VfZGF0ZShlbC50ZXh0KQogICAgICAgICAgICBpZiBkdDoKICAgICAgICAgICAgICAgIHJldHVybiBkdAogICAgbSA9IFRJTUVfUkUuc2VhcmNoKGRlc2NfdGV4dCBvciAiIikKICAgIGlmIG06CiAgICAgICAgcmV0dXJuIHBhcnNlX2RhdGUobS5ncm91cCgxKSkKICAgIHJldHVybiBOb25lCgoKZGVmIGZpeF9kYXRlKGR0LCBzb3VyY2UsIG5vdyk6CiAgICBpZiBzb3VyY2UgPT0gIuCmoeCnh+Cmh+CmsuCmvyDgpqzgpr7gpoLgprLgpr7gpqbgp4fgprYiOgogICAgICAgIGR0ID0gZHQgLSB0aW1lZGVsdGEoaG91cnM9NikKICAgIGlmIGR0ID4gbm93OgogICAgICAgIGR0ID0gbm93CiAgICByZXR1cm4gZHQKCgpkZWYgZmV0Y2hfZmVlZChzZXNzaW9uLCBzb3VyY2UsIHVybCwgbm93KToKICAgIGxhc3RfZXJyID0gTm9uZQogICAgZm9yIF8gaW4gcmFuZ2UoMik6CiAgICAgICAgdHJ5OgogICAgICAgICAgICByID0gc2Vzc2lvbi5nZXQodXJsLCBoZWFkZXJzPVVBLCB0aW1lb3V0PTI1KQogICAgICAgICAgICByLnJhaXNlX2Zvcl9zdGF0dXMoKQogICAgICAgICAgICByb290ID0gZXRyZWUuZnJvbXN0cmluZyhyLmNvbnRlbnQsIHBhcnNlcj1ldHJlZS5YTUxQYXJzZXIocmVjb3Zlcj1UcnVlKSkKICAgICAgICAgICAgYnJlYWsKICAgICAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6ICAjIG5vcWE6IEJMRTAwMSAtIHJlcG9ydCBwZXItZmVlZCwga2VlcCBnb2luZwogICAgICAgICAgICBsYXN0X2VyciA9IGUKICAgICAgICAgICAgcm9vdCA9IE5vbmUKICAgIGlmIHJvb3QgaXMgTm9uZToKICAgICAgICBwcmludChmIkZBSUwge3NvdXJjZX06IHtsYXN0X2Vycn0iLCBmaWxlPXN5cy5zdGRlcnIpCiAgICAgICAgcmV0dXJuIFtdLCBGYWxzZQogICAgb3V0ID0gW10KICAgIGZvciBpdGVtIGluIHJvb3QuZmluZGFsbCgiLi8vaXRlbSIpWzpNQVhfUEVSX0ZFRURdOgogICAgICAgIHRpdGxlID0gKGl0ZW0uZmluZHRleHQoInRpdGxlIikgb3IgIiIpLnN0cmlwKCkKICAgICAgICBsaW5rID0gKGl0ZW0uZmluZHRleHQoImxpbmsiKSBvciAiIikuc3RyaXAoKQogICAgICAgIGlmIG5vdCB0aXRsZSBvciBub3QgbGluazoKICAgICAgICAgICAgY29udGludWUKICAgICAgICBkZXNjID0gaXRlbS5maW5kdGV4dCgiZGVzY3JpcHRpb24iKSBvciAiIgogICAgICAgIGR0ID0gaXRlbV9kYXRlKGl0ZW0sIGRlc2MpCiAgICAgICAgaWYgZHQgaXMgTm9uZToKICAgICAgICAgICAgY29udGludWUKICAgICAgICBkdCA9IGZpeF9kYXRlKGR0LCBzb3VyY2UsIG5vdykKICAgICAgICBpZiBub3cgLSBkdCA+IE1BWF9BR0U6CiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgb3V0LmFwcGVuZCh7CiAgICAgICAgICAgICJzb3VyY2UiOiBzb3VyY2UsCiAgICAgICAgICAgICJ0aXRsZSI6IHRpdGxlLAogICAgICAgICAgICAidXJsIjogbGluaywKICAgICAgICAgICAgInB1Ymxpc2hlZEF0IjogZHQuc3RyZnRpbWUoIiVZLSVtLSVkVCVIOiVNOiVTLjAwMFoiKSwKICAgICAgICB9KQogICAgcmV0dXJuIG91dCwgVHJ1ZQoKCmRlZiBtYWluKCk6CiAgICBub3cgPSBkYXRldGltZS5ub3codGltZXpvbmUudXRjKQogICAgc2Vzc2lvbiA9IHJlcXVlc3RzLlNlc3Npb24oKQogICAgYWxsX2l0ZW1zID0gW10KICAgIGZlZWRzX3JlcG9ydCA9IFtdCiAgICBmb3Igc291cmNlLCB1cmwgaW4gRkVFRFM6CiAgICAgICAgaXRlbXMsIG9rID0gZmV0Y2hfZmVlZChzZXNzaW9uLCBzb3VyY2UsIHVybCwgbm93KQogICAgICAgIGZlZWRzX3JlcG9ydC5hcHBlbmQoeyJzb3VyY2UiOiBzb3VyY2UsICJvayI6IG9rLCAiaXRlbXMiOiBsZW4oaXRlbXMpfSkKICAgICAgICBhbGxfaXRlbXMuZXh0ZW5kKGl0ZW1zKQogICAgICAgIHByaW50KGYieydPSyAgJyBpZiBvayBlbHNlICdGQUlMJ30ge3NvdXJjZX06IHtsZW4oaXRlbXMpfSBmcmVzaCIpCiAgICBzZWVuID0ge30KICAgIGZvciBoIGluIGFsbF9pdGVtczoKICAgICAgICBjdXIgPSBzZWVuLmdldChoWyJ1cmwiXSkKICAgICAgICBpZiBjdXIgaXMgTm9uZSBvciBoWyJwdWJsaXNoZWRBdCJdID4gY3VyWyJwdWJsaXNoZWRBdCJdOgogICAgICAgICAgICBzZWVuW2hbInVybCJdXSA9IGgKICAgIGZyZXNoID0gc29ydGVkKHNlZW4udmFsdWVzKCksIGtleT1sYW1iZGEgaDogaFsicHVibGlzaGVkQXQiXSwgcmV2ZXJzZT1UcnVlKVs6TUFYX1RPVEFMXQogICAgZGF0YSA9IHsKICAgICAgICAiZmV0Y2hlZEF0Ijogbm93LnN0cmZ0aW1lKCIlWS0lbS0lZFQlSDolTTolUy4wMDBaIiksCiAgICAgICAgImNvdW50IjogbGVuKGZyZXNoKSwKICAgICAgICAiaGVhZGxpbmVzIjogZnJlc2gsCiAgICAgICAgImZlZWRzIjogZmVlZHNfcmVwb3J0LAogICAgfQogICAgaWYgbm90IGZyZXNoOgogICAgICAgIHByaW50KCJFUlJPUjogbm8gZnJlc2ggaGVhZGxpbmVzIGZyb20gYW55IGZlZWQsIG5vdCB3cml0aW5nIGZpbGUiLAogICAgICAgICAgICAgIGZpbGU9c3lzLnN0ZGVycikKICAgICAgICByZXR1cm4gMQogICAgdG1wID0gT1VULndpdGhfc3VmZml4KCIuanNvbi50bXAiKQogICAgdG1wLndyaXRlX3RleHQoanNvbi5kdW1wcyhkYXRhLCBlbnN1cmVfYXNjaWk9RmFsc2UsIGluZGVudD0yKSArICJcbiIsCiAgICAgICAgICAgICAgICAgICBlbmNvZGluZz0idXRmLTgiKQogICAgdG1wLnJlcGxhY2UoT1VUKQogICAgcHJpbnQoZiJXUk9URSB7T1VUfSBjb3VudD17bGVuKGZyZXNoKX0gZmV0Y2hlZEF0PXtkYXRhWydmZXRjaGVkQXQnXX0iKQogICAgcmV0dXJuIDAKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgcmFpc2UgU3lzdGVtRXhpdChtYWluKCkpCg==
+#!/usr/bin/env python3
+"""Fetch the 8 RSS feeds SERVER-SIDE and write headlines.json.
+
+Why this exists: the Android app (com.mojahid.onlinenewspaper) used to
+fetch these RSS URLs directly from the phone. On a real Android WebView
+those cross-origin RSS fetches are blocked / fail, so the app showed
+"আপডেট করা যায়নি" even with internet. A server-side fetch has no CORS
+problem, so GitHub Actions runs this script every 30 minutes and the app
+fetches the resulting single JSON file instead.
+
+Rules (same as the old in-app logic, v1.15):
+  * up to 7 items per feed, newest first, max 54 headlines total
+  * Daily Bangladesh sends Dhaka wall-clock mislabeled +0000, so it
+    arrives ~6h in the future: shift it back 6h. Clamp ANY future
+    publishedAt to now.
+  * drop items older than 24h; drop items with no usable date
+    (pubDate, dc:date, or a <time datetime="..."> inside the
+    description, in that order).
+  * dedupe by URL, keep the newest copy.
+
+Output (repo root headlines.json):
+  {"fetchedAt": "<ISO UTC>", "count": <n>,
+   "headlines": [{"source","title","url","publishedAt"}],
+   "feeds": [{"source","ok","items"}]}
+
+Exit 0 only when at least 1 fresh headline was found, so the workflow
+never overwrites a good headlines.json with an empty one.
+"""
+import json
+import re
+import sys
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+
+import requests
+from lxml import etree
+
+FEEDS = [
+    ("প্রথম আলো", "https://www.prothomalo.com/feed"),
+    ("Prothom Alo English", "https://en.prothomalo.com/feed"),
+    ("বিবিসি বাংলা", "https://feeds.bbci.co.uk/bengali/rss.xml"),
+    ("দ্য ডেইলি স্টার", "https://www.thedailystar.net/rss.xml"),
+    ("দ্য বিজনেস স্ট্যান্ডার্ড", "https://www.tbsnews.net/rss.xml"),
+    ("চ্যানেল আই", "https://www.channelionline.com/rss.xml"),
+    ("এনটিভি", "https://www.ntvbd.com/rss.xml"),
+    ("ডেইলি বাংলাদেশ", "https://www.daily-bangladesh.com/rss.xml"),
+]
+
+MAX_PER_FEED = 7
+MAX_TOTAL = 54
+MAX_AGE = timedelta(hours=24)
+UA = {"User-Agent": "Mozilla/5.0 (OnlineNewspaperApp/1.16; headlines updater)"}
+TIME_RE = re.compile(r'<time[^>]+datetime="([^"]+)"', re.I)
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "headlines.json"
+
+
+def parse_date(text):
+    if not text:
+        return None
+    text = text.strip()
+    if not text:
+        return None
+    try:
+        dt = parsedate_to_datetime(text)
+    except (TypeError, ValueError):
+        try:
+            dt = datetime.fromisoformat(text.replace("Z", "+00:00"))
+        except ValueError:
+            return None
+    if dt is None:
+        return None
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    return dt.astimezone(timezone.utc)
+
+
+def item_date(item, desc_text):
+    for tag in ("pubDate", "{http://purl.org/dc/elements/1.1/}date"):
+        el = item.find(tag)
+        if el is not None and el.text:
+            dt = parse_date(el.text)
+            if dt:
+                return dt
+    m = TIME_RE.search(desc_text or "")
+    if m:
+        return parse_date(m.group(1))
+    return None
+
+
+def fix_date(dt, source, now):
+    if source == "ডেইলি বাংলাদেশ":
+        dt = dt - timedelta(hours=6)
+    if dt > now:
+        dt = now
+    return dt
+
+
+def fetch_feed(session, source, url, now):
+    last_err = None
+    for _ in range(2):
+        try:
+            r = session.get(url, headers=UA, timeout=25)
+            r.raise_for_status()
+            root = etree.fromstring(r.content, parser=etree.XMLParser(recover=True))
+            break
+        except Exception as e:  # noqa: BLE001 - report per-feed, keep going
+            last_err = e
+            root = None
+    if root is None:
+        print(f"FAIL {source}: {last_err}", file=sys.stderr)
+        return [], False
+    out = []
+    for item in root.findall(".//item")[:MAX_PER_FEED]:
+        title = (item.findtext("title") or "").strip()
+        link = (item.findtext("link") or "").strip()
+        if not title or not link:
+            continue
+        desc = item.findtext("description") or ""
+        dt = item_date(item, desc)
+        if dt is None:
+            continue
+        dt = fix_date(dt, source, now)
+        if now - dt > MAX_AGE:
+            continue
+        out.append({
+            "source": source,
+            "title": title,
+            "url": link,
+            "publishedAt": dt.strftime("%Y-%m-%dT%H:%M:%S.000Z"),
+        })
+    return out, True
+
+
+def main():
+    now = datetime.now(timezone.utc)
+    session = requests.Session()
+    all_items = []
+    feeds_report = []
+    for source, url in FEEDS:
+        items, ok = fetch_feed(session, source, url, now)
+        feeds_report.append({"source": source, "ok": ok, "items": len(items)})
+        all_items.extend(items)
+        print(f"{'OK  ' if ok else 'FAIL'} {source}: {len(items)} fresh")
+    seen = {}
+    for h in all_items:
+        cur = seen.get(h["url"])
+        if cur is None or h["publishedAt"] > cur["publishedAt"]:
+            seen[h["url"]] = h
+    fresh = sorted(seen.values(), key=lambda h: h["publishedAt"], reverse=True)[:MAX_TOTAL]
+    data = {
+        "fetchedAt": now.strftime("%Y-%m-%dT%H:%M:%S.000Z"),
+        "count": len(fresh),
+        "headlines": fresh,
+        "feeds": feeds_report,
+    }
+    if not fresh:
+        print("ERROR: no fresh headlines from any feed, not writing file",
+              file=sys.stderr)
+        return 1
+    tmp = OUT.with_suffix(".json.tmp")
+    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n",
+                   encoding="utf-8")
+    tmp.replace(OUT)
+    print(f"WROTE {OUT} count={len(fresh)} fetchedAt={data['fetchedAt']}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
