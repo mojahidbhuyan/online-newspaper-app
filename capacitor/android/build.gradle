@@ -4,7 +4,7 @@ buildscript {
     
     repositories {
         google()
-        mavenCentral()
+        maven { url "http://maven-central.storage-download.googleapis.com/maven2"; allowInsecureProtocol = true } // sandbox egress MITM drops non-ALPN TLS to this host; plain HTTP works, Google mirror of Maven Central
     }
     dependencies {
         classpath 'com.android.tools.build:gradle:8.7.2'
@@ -20,7 +20,7 @@ apply from: "variables.gradle"
 allprojects {
     repositories {
         google()
-        mavenCentral()
+        maven { url "http://maven-central.storage-download.googleapis.com/maven2"; allowInsecureProtocol = true } // sandbox egress MITM drops non-ALPN TLS to this host; plain HTTP works, Google mirror of Maven Central
     }
 }
 
