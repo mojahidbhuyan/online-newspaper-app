@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">অনলাইন পত্রিকা</string>
+    <string name="title_activity_main">অনলাইন পত্রিকা</string>
+    <string name="package_name">com.mojahid.onlinenewspaper</string>
+    <string name="custom_url_scheme">com.mojahid.onlinenewspaper</string>
+</resources>

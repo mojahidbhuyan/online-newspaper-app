@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>অনলাইন পত্রিকা - সব পত্রিকা একসাথে</title>
+<style>
+:root{--bg:#150a26;--surface:#221340;--wash:#2e1a52;--border:#3a2566;--text:#f5f0ff;--dim:#b9aec9;--purple:#6d28d9;--pink:#db2777;--deep:#2e1065;--yellow:#facc15;--yellowtext:#3b0764;--headline:#f9a8d4}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Noto Sans Bengali","SolaimanLipi",sans-serif;background:var(--bg);color:var(--text);min-height:100vh}
+button{font-family:inherit;cursor:pointer}
+input,select{font-family:inherit}
+header{background:linear-gradient(135deg,#2e1065 0%,#6d28d9 45%,#db2777 100%);color:#fff;padding:calc(12px + env(safe-area-inset-top)) 16px 0}
+.hwrap{max-width:960px;margin:0 auto}
+.pills{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.pill{background:#facc15;color:#3b0764;border-radius:999px;padding:5px 12px;font-size:12px;font-weight:700}
+.pill.ghost{background:rgba(255,255,255,.2);color:#fff;font-weight:600}
+.refresh{margin-left:auto;background:rgba(255,255,255,.2);color:#fff;border:0;border-radius:999px;padding:7px 12px;font-size:12px;font-weight:600}
+h1{margin-top:14px;font-size:30px;line-height:1.25}
+h1 span{color:#facc15}
+.sub{margin-top:4px;font-size:13px;color:rgba(255,255,255,.85);max-width:560px}
+.search{display:flex;align-items:center;gap:8px;background:#221340;border-radius:16px;padding:2px 14px;margin-top:14px;box-shadow:0 6px 18px rgba(0,0,0,.2)}
+.search span{font-size:18px;color:#6d28d9}
+.search input{flex:1;border:0;outline:0;padding:11px 0;font-size:16px;color:#f5f0ff;background:transparent}
+.search input::placeholder{color:#b9aec9}
+.search button{border:0;background:none;font-size:16px;color:#6d6480;padding:4px}
+.ticker{overflow:hidden;border-top:1px solid rgba(255,255,255,.2);background:rgba(0,0,0,.25);margin-top:16px;padding:8px 0}
+.ticker-track{display:flex;width:max-content;gap:40px;white-space:nowrap;animation:tick 90s linear infinite;font-size:13px}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.ticker-track b{background:#facc15;color:#3b0764;border-radius:4px;padding:2px 6px;font-size:11px;margin-right:6px}
+main{max-width:960px;margin:0 auto;padding:0 16px 110px}
+.chips{position:sticky;top:30px;z-index:20;background:linear-gradient(120deg,#6d28d9,#db2777);padding:14px;border-radius:0 0 20px 20px;display:flex;flex-wrap:wrap;gap:8px;box-shadow:0 4px 14px rgba(109,40,217,.3)}
+.chip{border:0;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:600;background:rgba(255,255,255,.18);color:#fff}
+.chip.on{background:#facc15;color:#3b0764;box-shadow:0 3px 10px rgba(0,0,0,.25)}
+.chip i{font-style:normal;background:rgba(255,255,255,.25);color:#fff;border-radius:999px;padding:1px 6px;font-size:11px;font-weight:700;margin-left:4px}
+.chip.on i{background:#facc15;color:#3b0764}
+.chip:not(.on) i{color:#fff;background:rgba(255,255,255,.15)}
+.sec{margin-top:28px}
+.sec h2{font-size:20px;display:flex;align-items:center;gap:8px;color:var(--headline)}
+.sec h2 .cnt{background:#facc15;color:#3b0764;border-radius:999px;padding:2px 8px;font-size:11px;font-weight:700}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+@media(min-width:640px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:900px){.grid{grid-template-columns:repeat(4,1fr)}}
+.card{position:relative;background:var(--surface);border:1px solid var(--border);border-radius:16px;box-shadow:0 1px 4px rgba(30,16,51,.06);overflow:hidden}
+.card a.logo{display:block;text-align:center;padding:16px 10px 12px;text-decoration:none}
+.card .nm{font-size:20px;font-weight:700;line-height:1.3;display:block}
+.card .en{font-size:12px;color:var(--dim);display:block;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card .dom{display:inline-block;margin-top:8px;background:var(--wash);color:var(--dim);border-radius:999px;padding:4px 10px;font-size:11px;font-weight:600}
+.card .meta{display:block;margin-top:8px;font-size:11px;color:var(--dim)}
+.fav{position:absolute;top:6px;right:6px;z-index:2;border:0;background:none;font-size:19px;line-height:1;padding:6px;color:#b9aec9}
+.fav.on{color:#db2777}
+.recent{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.recent a{display:flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:6px 12px 6px 6px;font-size:13px;font-weight:600;color:var(--text);text-decoration:none;box-shadow:0 1px 3px rgba(30,16,51,.05)}
+.recent .dot{width:28px;height:28px;border-radius:50%;color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700}
+.hlist{margin-top:12px;background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;box-shadow:0 1px 4px rgba(30,16,51,.06)}
+.hlist a{display:block;padding:13px 16px;text-decoration:none;color:var(--text);border-bottom:1px solid var(--border)}
+.hlist a:last-child{border-bottom:0}
+.hlist .src{display:inline-block;background:linear-gradient(120deg,#6d28d9,#db2777);color:#fff;border-radius:999px;padding:2px 9px;font-size:11px;font-weight:700}
+.hlist .tm{font-size:12px;color:var(--dim);margin-left:8px}
+.hlist .ti{display:block;margin-top:5px;font-size:15px;font-weight:600;line-height:1.5;color:var(--headline)}
+.note{font-size:12px;color:var(--dim);margin-top:8px}
+.empty{text-align:center;padding:48px 16px;color:var(--dim)}
+.empty .big{font-size:36px}
+.empty p{margin-top:8px;font-weight:600;color:var(--text)}
+.btn{display:inline-block;border:0;border-radius:999px;padding:10px 20px;font-size:14px;font-weight:700;color:#fff;background:linear-gradient(120deg,#6d28d9,#db2777)}
+.btn.ghost{background:var(--wash);color:var(--text);box-shadow:none}
+nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(34,19,64,.97);border-top:1px solid var(--border);box-shadow:0 -4px 20px rgba(59,7,100,.12);padding-bottom:env(safe-area-inset-bottom)}
+nav.tabs .in{max-width:960px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr)}
+body.mgmt header,body.mgmt nav.tabs{display:none}
+body.mgmt main{padding-bottom:24px}
+nav.tabs button{border:0;background:none;padding:10px 0 9px;font-size:12px;font-weight:600;color:var(--dim);display:flex;flex-direction:column;align-items:center;gap:2px}
+nav.tabs button .ic{font-size:20px;padding:2px 14px;border-radius:999px}
+nav.tabs button.on{color:#db2777}
+nav.tabs button.on .ic{background:#3a2566}
+.mgmt-hero{margin-top:20px;background:linear-gradient(135deg,#2e1065,#6d28d9 55%,#db2777);color:#fff;border-radius:24px;padding:20px;box-shadow:0 4px 16px rgba(109,40,217,.3)}
+.mgmt-hero h2{font-size:22px}
+.mgmt-hero p{font-size:13px;color:rgba(255,255,255,.85);margin-top:4px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+@media(min-width:640px){.stats{grid-template-columns:repeat(6,1fr)}}
+.stat{background:rgba(255,255,255,.15);border-radius:14px;padding:10px;text-align:center}
+.stat b{display:block;font-size:19px;color:#facc15}
+.stat span{font-size:11px;color:rgba(255,255,255,.85)}
+.rowbtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.form{background:var(--surface);border:1px solid var(--border);border-top:5px solid #7c3aed;border-radius:20px;padding:18px;margin-top:16px;box-shadow:0 2px 8px rgba(30,16,51,.08)}
+.form h3{font-size:17px}
+.form .f2{display:grid;gap:12px;margin-top:12px}
+@media(min-width:640px){.form .f2{grid-template-columns:1fr 1fr}}
+.form label{font-size:13px;font-weight:600;display:block}
+.form input[type=text],.form input[type=url],.form select{width:100%;margin-top:5px;border:1px solid var(--border);background:var(--bg);border-radius:12px;padding:11px 12px;font-size:15px;outline:0;color:var(--text)}
+.form input:focus,.form select:focus{border-color:#db2777}
+.form .err{color:#dc2626;font-size:13px;font-weight:600;margin-top:10px}
+.form .fbtns{display:flex;gap:8px;margin-top:14px}
+.mlist{list-style:none;margin-top:8px}
+.mlist li{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:13px 16px;margin-top:8px;box-shadow:0 1px 3px rgba(30,16,51,.05)}
+.mlist .t{font-size:17px;font-weight:700}
+.mlist .m{font-size:12px;color:var(--dim);margin-top:2px}
+.mlist .acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.mlist .acts button{border:0;background:var(--wash);color:var(--text);border-radius:999px;padding:7px 12px;font-size:13px;font-weight:600}
+.mlist .acts button.danger{background:#fef2f2;color:#b91c1c}
+.badge{display:inline-block;border-radius:999px;padding:2px 8px;font-size:11px;font-weight:700}
+.badge.y{background:#facc15;color:#3b0764}
+.badge.g{background:var(--wash);color:var(--dim)}
+.hsec{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.hsec button{border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:999px;padding:7px 13px;font-size:13px;font-weight:600}
+.hsec button.on{background:linear-gradient(120deg,#6d28d9,#db2777);color:#fff;border-color:transparent}
+.tophead{margin-top:16px;background:linear-gradient(135deg,#2e1065,#6d28d9 55%,#db2777);border-radius:20px;padding:16px;box-shadow:0 4px 16px rgba(109,40,217,.3)}
+.tophead h2{color:#fff;font-size:19px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.tophead h2 .cnt{background:#facc15;color:#3b0764;border-radius:999px;padding:2px 8px;font-size:11px;font-weight:700}
+.tophead .hlist{background:#221340;margin-top:12px}
+.tophead .note{color:rgba(255,255,255,.85)}
+.tophead .btn.ghost{background:rgba(255,255,255,.2);color:#fff}
+.trendnote{margin-top:10px;background:rgba(250,204,21,.12);border:1px solid #facc15;color:#fde68a;border-radius:12px;padding:10px 12px;font-size:13px;font-weight:600}
+.datecard{margin-top:4px;background:linear-gradient(135deg,#2e1065,#6d28d9 55%,#db2777);border-radius:20px;padding:14px 16px 12px;box-shadow:0 4px 16px rgba(109,40,217,.3)}
+.dc-row{display:flex;gap:10px}
+.dc-col{flex:1;min-width:0}
+.dc-label{display:block;font-size:11px;font-weight:700;color:rgba(255,255,255,.75)}
+.dc-date{display:block;font-size:14px;color:#fff;white-space:nowrap;margin-top:2px}
+.dc-sub{display:block;font-size:11px;color:rgba(255,255,255,.85);margin-top:2px}
+.dc-hijri-ord{color:#facc15;font-weight:700}
+.dc-note{margin-top:8px;font-size:11px;color:rgba(255,255,255,.7)}
+.toast{position:fixed;left:50%;bottom:86px;transform:translateX(-50%);background:#1e1033;color:#fff;padding:11px 18px;border-radius:999px;font-size:13px;font-weight:600;z-index:50;box-shadow:0 6px 20px rgba(0,0,0,.3);display:none;max-width:92vw;text-align:center}
+@media(prefers-color-scheme:dark){:root{--bg:#150a26;--surface:#221340;--wash:#2e1a52;--border:#3a2566;--text:#f5f0ff;--dim:#b9aec9;--headline:#f9a8d4}nav.tabs{background:rgba(34,19,64,.97)}nav.tabs button.on .ic{background:#3a2566}.chip:not(.on){color:var(--text)}.search{background:#221340}.search input{color:#f5f0ff}.search input::placeholder{color:#b9aec9}}
+</style>
+</head>
+<body>
+<header>
+  <div class="hwrap">
+    <div class="datecard" id="dateCard">
+      <div class="dc-row">
+        <div class="dc-col"><span class="dc-label">বাংলা তারিখ</span><b class="dc-date" id="bnDate"></b><span class="dc-sub" id="bnSeason"></span></div>
+        <div class="dc-col"><span class="dc-label">আরবি তারিখ</span><b class="dc-date" id="hijriDate"></b><span class="dc-sub dc-hijri-ord" id="hijriOrd"></span></div>
+      </div>
+      <div class="dc-note">হিজরি · চাঁদ দেখার উপর নির্ভরশীল</div>
+    </div>
+    <div class="pills">
+      <span class="pill" id="todayPill"></span>
+      <span class="pill ghost" id="countPill"></span>
+      <button class="refresh" id="refreshBtn" type="button">↻ সর্বশেষ শিরোনাম</button>
+    </div>
+    <h1>আজকের পত্রিকা <span>এক ক্লিকেই</span></h1>
+    <p class="sub">জাতীয় দৈনিক, অনলাইন পোর্টাল, ইংরেজি পত্রিকা, টিভি নিউজ, আঞ্চলিক পত্রিকা ও ই-পেপার - লোগোতে ক্লিক করলেই সেই পত্রিকার অফিসিয়াল ওয়েবসাইট খুলবে।</p>
+    <label class="search"><span>🔍</span><input id="searchInput" type="text" placeholder="পত্রিকার নাম লিখে খুঁজুন… যেমন: প্রথম আলো" autocomplete="off"><button id="clearSearch" type="button" style="display:none">✕</button></label>
+  </div>
+  <div class="ticker"><div class="ticker-track" id="ticker"></div></div>
+</header>
+<main id="main"></main>
+<nav class="tabs" aria-label="প্রধান মেনু"><div class="in">
+  <button type="button" data-view="home" class="on"><span class="ic">🏠</span>পত্রিকা</button>
+  <button type="button" data-view="headlines"><span class="ic">📰</span>শিরোনাম</button>
+  <button type="button" data-view="favorites"><span class="ic">❤️</span>পছন্দের</button>
+</div></nav>
+<div class="toast" id="toast"></div>
+<script>
+var CATS=["জাতীয় দৈনিক","অনলাইন পোর্টাল","ইংরেজি পত্রিকা","টিভি নিউজ","আঞ্চলিক পত্রিকা","ই-পেপার"];
+// [id, nameBn, nameEn, url, catIndex, language, color, featured]
+var DEFAULT_PAPERS=[
+[1,"প্রথম আলো","Prothom Alo","https://www.prothomalo.com",0,"বাংলা","#d9232d",1],
+[2,"বাংলাদেশ প্রতিদিন","Bangladesh Pratidin","https://www.bd-pratidin.com",0,"বাংলা","#c8102e",1],
+[3,"যুগান্তর","Jugantor","https://www.jugantor.com",0,"বাংলা","#b91c1c",1],
+[4,"কালের কণ্ঠ","Kaler Kantho","https://www.kalerkantho.com",0,"বাংলা","#7c3aed",1],
+[5,"ইত্তেফাক","The Daily Ittefaq","https://www.ittefaq.com.bd",0,"বাংলা","#047857",1],
+[6,"সমকাল","Samakal","https://samakal.com",0,"বাংলা","#dc2626",1],
+[7,"জনকণ্ঠ","Janakantha","https://www.dailyjanakantha.com",0,"বাংলা","#991b1b",0],
+[8,"মানবজমিন","Manab Zamin","https://mzamin.com",0,"বাংলা","#db2777",0],
+[9,"নয়া দিগন্ত","Daily Naya Diganta","https://www.dailynayadiganta.com",0,"বাংলা","#15803d",0],
+[10,"বণিক বার্তা","Bonik Barta","https://bonikbarta.com",0,"বাংলা","#0369a1",0],
+[11,"আজকের পত্রিকা","Ajker Patrika","https://www.ajkerpatrika.com",0,"বাংলা","#1d4ed8",0],
+[12,"কালবেলা","Kalbela","https://www.kalbela.com",0,"বাংলা","#e11d48",0],
+[13,"আমার দেশ","Amar Desh","https://dailyamardesh.com",0,"বাংলা","#7f1d1d",0],
+[14,"দেশ রূপান্তর","Desh Rupantor","https://www.deshrupantor.com",0,"বাংলা","#7c3aed",0],
+[15,"দৈনিক বাংলা","Dainik Bangla","https://dainikbangla.com.bd",0,"বাংলা","#b91c1c",0],
+[16,"আমার সংবাদ","Amar Sangbad","https://www.amarsangbad.com",0,"বাংলা","#ea580c",0],
+[17,"সময়ের আলো","Shomoyer Alo","https://www.shomoyeralo.com",0,"বাংলা","#f59e0b",0],
+[18,"ভোরের কাগজ","Bhorer Kagoj","https://www.bhorerkagoj.com",0,"বাংলা","#0891b2",0],
+[19,"ইনকিলাব","Daily Inqilab","https://www.dailyinqilab.com",0,"বাংলা","#166534",0],
+[20,"সংবাদ","The Sangbad","https://sangbad.net.bd",0,"বাংলা","#b45309",0],
+[21,"যায়যায়দিন","Jai Jai Din","https://www.jaijaidinbd.com",0,"বাংলা","#dc2626",0],
+[22,"আমাদের সময়","Amader Shomoy","https://www.dainikamadershomoy.com",0,"বাংলা","#c2410c",0],
+[23,"আলোকিত বাংলাদেশ","Alokito Bangladesh","https://www.alokitobangladesh.com",0,"বাংলা","#0369a1",0],
+[24,"সংগ্রাম","Daily Sangram","https://www.dailysangram.com",0,"বাংলা","#14532d",0],
+[25,"মানবকণ্ঠ","Manob Kantha","https://manobkantha.com.bd",0,"বাংলা","#be123c",0],
+[26,"দিনকাল","Daily Dinkal","https://www.dailydinkal.net",0,"বাংলা","#9f1239",0],
+[27,"খোলা কাগজ","Khola Kagoj","https://kholakagojbd.com",0,"বাংলা","#0e7490",0],
+[28,"গণকণ্ঠ","Gonokantho","https://www.gonokantho.com",0,"বাংলা","#b45309",0],
+[29,"বাংলাদেশের খবর","Bangladesher Khabor","https://www.bangladesherkhabor.net",0,"বাংলা","#065f46",0],
+[30,"প্রতিদিনের সংবাদ","Protidiner Sangbad","https://www.protidinersangbad.com",0,"বাংলা","#6d28d9",0],
+[31,"বিডিনিউজ২৪","bdnews24.com","https://bangla.bdnews24.com",1,"বাংলা","#b91c1c",1],
+[32,"বাংলানিউজ২৪","Banglanews24","https://www.banglanews24.com",1,"বাংলা","#15803d",1],
+[33,"জাগোনিউজ২৪","Jagonews24","https://www.jagonews24.com",1,"বাংলা","#ea580c",1],
+[34,"বাংলা ট্রিবিউন","Bangla Tribune","https://www.banglatribune.com",1,"বাংলা","#c026d3",1],
+[35,"ঢাকা পোস্ট","Dhaka Post","https://www.dhakapost.com",1,"বাংলা","#1e40af",1],
+[36,"রাইজিংবিডি","RisingBD","https://www.risingbd.com",1,"বাংলা","#0891b2",0],
+[37,"বার্তা২৪","Barta24","https://www.barta24.com",1,"বাংলা","#dc2626",0],
+[38,"বিডি২৪লাইভ","BD24Live","https://www.bd24live.com",1,"বাংলা","#7c2d12",0],
+[39,"ডেইলি বাংলাদেশ","Daily Bangladesh","https://www.daily-bangladesh.com",1,"বাংলা","#166534",0],
+[40,"এশিয়া পোস্ট","Asia Post","https://www.asia-post.com",1,"বাংলা","#9a3412",0],
+[41,"নিউজবাংলা২৪","NewsBangla24","https://www.newsbangla24.com",1,"বাংলা","#0f766e",0],
+[42,"সময়ের কণ্ঠস্বর","Somoyer Konthosor","https://www.somoyerkonthosor.com",1,"বাংলা","#a16207",0],
+[43,"ঢাকা মেইল","Dhaka Mail","https://dhakamail.com",1,"বাংলা","#3730a3",0],
+[44,"সারাবাংলা","Sarabangla","https://www.sarabangla.net",1,"বাংলা","#be185d",0],
+[45,"বিবিসি বাংলা","BBC Bangla","https://www.bbc.com/bengali",1,"বাংলা","#b80000",0],
+[46,"দ্য ডেইলি স্টার","The Daily Star","https://www.thedailystar.net",2,"English","#1d4ed8",1],
+[47,"ঢাকা ট্রিবিউন","Dhaka Tribune","https://www.dhakatribune.com",2,"English","#c2410c",1],
+[48,"দ্য বিজনেস স্ট্যান্ডার্ড","The Business Standard","https://www.tbsnews.net",2,"English","#0f766e",0],
+[49,"নিউ এজ","New Age","https://www.newagebd.net",2,"English","#0f766e",0],
+[50,"ফিন্যান্সিয়াল এক্সপ্রেস","The Financial Express","https://thefinancialexpress.com.bd",2,"English","#1e3a8a",0],
+[51,"ডেইলি সান","Daily Sun","https://www.daily-sun.com",2,"English","#ea580c",0],
+[52,"ডেইলি অবজারভার","The Daily Observer","https://observerbd.com",2,"English","#0369a1",0],
+[53,"দ্য ইন্ডিপেনডেন্ট","The Independent","https://www.theindependentbd.com",2,"English","#991b1b",0],
+[54,"প্রথম আলো ইংরেজি","Prothom Alo English","https://en.prothomalo.com",2,"English","#d9232d",0],
+[55,"বিএসএস নিউজ","BSS News","https://www.bssnews.net",2,"English","#065f46",0],
+[56,"সময় টিভি","Somoy TV","https://www.somoynews.tv",3,"বাংলা","#dc2626",1],
+[57,"যমুনা টিভি","Jamuna TV","https://www.jamuna.tv",3,"বাংলা","#1d4ed8",1],
+[58,"একাত্তর টিভি","Ekattor TV","https://www.ekattor.tv",3,"বাংলা","#b91c1c",0],
+[59,"চ্যানেল ২৪","Channel 24","https://www.channel24bd.tv",3,"বাংলা","#ea580c",0],
+[60,"ইন্ডিপেনডেন্ট টেলিভিশন","Independent Television","https://www.itvbd.com",3,"বাংলা","#c8102e",0],
+[61,"এটিএন নিউজ","ATN News","https://www.atnnewstv.com",3,"বাংলা","#7c2d12",0],
+[62,"নিউজ২৪","News24","https://www.news24bd.tv",3,"বাংলা","#ea580c",0],
+[63,"ডিবিসি নিউজ","DBC News","https://www.dbcnews.tv",3,"বাংলা","#0e7490",0],
+[64,"চ্যানেল আই","Channel i","https://www.channelionline.com",3,"বাংলা","#15803d",0],
+[65,"এনটিভি","NTV","https://www.ntvbd.com",3,"বাংলা","#166534",0],
+[66,"বাংলাভিশন","Banglavision","https://www.bvnews24.com",3,"বাংলা","#6d28d9",0],
+[67,"দৈনিক আজাদী","Dainik Azadi (Chattogram)","https://dainikazadi.net",4,"বাংলা","#991b1b",0],
+[68,"দৈনিক পূর্বকোণ","Dainik Purbokone (Chattogram)","https://dainikpurbokone.net",4,"বাংলা","#1e40af",0],
+[69,"সুপ্রভাত বাংলাদেশ","Suprobhat Bangladesh (Chattogram)","https://www.suprobhat.com",4,"বাংলা","#f59e0b",0],
+[70,"চট্টগ্রাম প্রতিদিন","Chattogram Pratidin","https://www.ctgpratidin.com",4,"বাংলা","#0f766e",0],
+[71,"সোনালী সংবাদ","Sonali Sangbad (Rajshahi)","https://www.sonalisangbad.com",4,"বাংলা","#b45309",0],
+[72,"সোনার দেশ","Sonar Desh (Rajshahi)","https://www.sonardesh.com",4,"বাংলা","#a16207",0],
+[73,"দৈনিক করতোয়া","Daily Karatoa (Bogura)","https://www.dailykaratoa.com",4,"বাংলা","#0369a1",0],
+[74,"দৈনিক পূর্বাঞ্চল","Daily Purbanchal (Khulna)","https://www.purbanchal.com",4,"বাংলা","#065f46",0],
+[75,"সিলেটের ডাক","Sylheter Dak (Sylhet)","https://www.sylheterdak.com.bd",4,"বাংলা","#15803d",0],
+[76,"ডেইলি কক্সবাজার","Daily Cox's Bazar","https://www.dailycoxsbazar.com",4,"বাংলা","#0891b2",0],
+[77,"একুশে পত্রিকা","Ekushey Patrika (Chattogram)","https://ekushey-patrika.com",4,"বাংলা","#be123c",0],
+[78,"পদ্মা টাইমস২৪","Padma Times24 (Rajshahi)","https://padmatimes24.com",4,"বাংলা","#3730a3",0],
+[79,"দৈনিক স্পন্দন","Daily Spandan (Jashore)","https://www.dailyspandan.com",4,"বাংলা","#9f1239",0],
+[80,"ই-প্রথম আলো","E-Prothom Alo","https://epaper.prothomalo.com",5,"বাংলা","#d9232d",1],
+[81,"ই-যুগান্তর","E-Jugantor","https://epaper.jugantor.com",5,"বাংলা","#b91c1c",0],
+[82,"ই-সমকাল","E-Samakal","https://epaper.samakal.com",5,"বাংলা","#dc2626",0],
+[83,"ই-ইত্তেফাক","E-Ittefaq","https://epaper.ittefaq.com.bd",5,"বাংলা","#047857",0],
+[84,"ই-কালের কণ্ঠ","E-Kaler Kantho","https://www.kalerkantho.com/epaper",5,"বাংলা","#7c3aed",0],
+[85,"ই-নয়া দিগন্ত","E-Naya Diganta","https://enayadiganta.com",5,"বাংলা","#15803d",0],
+[86,"ই-বণিক বার্তা","E-Bonik Barta","https://epaper.bonikbarta.net",5,"বাংলা","#0369a1",0],
+[87,"ডেইলি স্টার ই-পেপার","Daily Star ePaper","https://epaper.thedailystar.net",5,"English","#1d4ed8",0]
+];
+// [source, title, url, publishedAt, section]
+var DEFAULT_HEADLINES=[
+["ডেইলি বাংলাদেশ","প্রাথমিকে ৫০ হাজার শিক্ষক নিয়োগের পরিকল্পনা","https://daily-bangladesh.com/national/544353","2026-12-07T18:45:00.000Z","সর্বশেষ"],
+["ডেইলি বাংলাদেশ","বাংলাদেশ-চীনের তিস্তা পরিকল্পনা নস্যাৎ করতে ভারতের উদ্যোগ","https://daily-bangladesh.com/national/544351","2026-12-07T18:18:00.000Z","সর্বশেষ"],
+["ডেইলি বাংলাদেশ","পোষ্য কোটা বাতিল না হলে ভর্তি পরীক্ষা হতে দেবেন না চবি শিক্ষার্থীরা","https://daily-bangladesh.com/campus/544350","2026-12-07T18:15:00.000Z","সর্বশেষ"],
+["ডেইলি বাংলাদেশ","নালিতাবাড়ীতে পাক হানাদার মুক্ত দিবস পালিত","https://daily-bangladesh.com/country/544349","2026-12-07T18:12:00.000Z","সর্বশেষ"],
+["ডেইলি বাংলাদেশ","লিড প্ল্যাটিনাম সনদ পেল গাজীপুরের ডিঅ্যান্ডএস প্রিটি ফ্যাশনস","https://daily-bangladesh.com/country/544348","2026-12-07T17:55:00.000Z","সর্বশেষ"],
+["ডেইলি বাংলাদেশ","তিন দফা চিঠির পর গঙ্গা চুক্তি নবায়নে ঢাকাকে জবাব দিল্লির","https://daily-bangladesh.com/national/544347","2026-12-07T17:49:00.000Z","সর্বশেষ"],
+["ডেইলি বাংলাদেশ","ভৈরবে বিআরটিসি বাসে মিলল ৩ হাজার ৯৭০ ইয়াবা, নারী আটক","https://daily-bangladesh.com/country/544345","2026-12-07T17:40:00.000Z","সর্বশেষ"],
+["ডেইলি বাংলাদেশ","ফারজানা ইয়াসমিন-এর দুটি কবিতা","https://daily-bangladesh.com/art-and-culture/544346","2026-12-07T17:39:00.000Z","সর্বশেষ"],
+["ডেইলি বাংলাদেশ","এক সপ্তাহের মধ্যে ৫০তম বিসিএসের চূড়ান্ত ফল","https://daily-bangladesh.com/national/544344","2026-12-07T17:12:00.000Z","সর্বশেষ"],
+["ডেইলি বাংলাদেশ","ইউপি নির্বাচনে পোস্টার নিষিদ্ধ, আচরণবিধি লঙ্ঘনে বাতিল হতে পারে প্রার্থিতা","https://daily-bangladesh.com/national/544343","2026-12-07T16:58:00.000Z","সর্বশেষ"],
+["প্রথম আলো","চিত্ত মিডিয়ার জুয়েল রানা কেন চাকরি ছেড়ে প্রকৃতির গল্প বলেন","https://www.prothomalo.com/video/bangladesh/pkwwdk25ro","2026-12-07T13:00:00.000Z","সর্বশেষ"],
+["প্রথম আলো","নূতনের হাতে জোড় সাপের মৃত্যু...","https://www.prothomalo.com/entertainment/dhallywood/hmyxv7d0pz","2026-12-07T13:00:00.000Z","সর্বশেষ"],
+["প্রথম আলো","ভ্রমণে প্রযুক্তি ও আস্থায় গোযায়ান","https://www.prothomalo.com/business/industry/4s9ty4jef2","2026-12-07T13:00:00.000Z","সর্বশেষ"],
+["প্রথম আলো","মাদকবিরোধী অভিযানের পর তুরাগ নদে মিলল আরও তিন মরদেহ, মোট মরদেহ পাঁচ","https://www.prothomalo.com/video/bangladesh/2ufm9hw4rg","2026-12-07T12:56:49.000Z","সর্বশেষ"],
+["প্রথম আলো","ইরানে হামলা চালানোর বিকল্প খোলা রাখছেন ইসরায়েলের সম্ভাব্য নতুন প্রধানমন্ত্রী আইজেনকট","https://www.prothomalo.com/world/middle-east/zhnh65xfgx","2026-12-07T12:56:10.000Z","সর্বশেষ"],
+["প্রথম আলো","ইরানের সঙ্গে সম্পর্ক জোরদার করতে চায় সৌদি আরব, তবে...","https://www.prothomalo.com/world/asia/gh4zg1xwm0","2026-12-07T12:55:28.000Z","সর্বশেষ"],
+["চ্যানেল আই","শুটিংয়ের ভোগান্তি কমাতে ফিল্ম সিটি নির্মাণের দাবি ফারিণের","https://www.channelionline.com/faruk-urges-film-city-construction/","2026-12-07T12:53:46.000Z","সর্বশেষ"],
+["প্রথম আলো","সন্ধ্যায় সারা দিনের খবর","https://www.prothomalo.com/bangladesh/bxomrc0m8o","2026-12-07T12:53:29.000Z","সর্বশেষ"],
+["চ্যানেল আই","ব্রিটিশ হাইকমিশনে মাসে ২ লাখ ৪৭ হাজার টাকা বেতনে চাকরির সুযোগ","https://www.channelionline.com/british-high-commission-dhaka-job/","2026-12-07T12:49:47.000Z","সর্বশেষ"],
+["প্রথম আলো","দুবাইয়ে রোনালদো–নেইমারের সঙ্গে কী কথা হলো গিলের","https://www.prothomalo.com/sports/football/feyfl7pcmf","2026-12-07T12:49:45.000Z","সর্বশেষ"],
+["চ্যানেল আই","গত ছয় মাসে প্রাণিসম্পদ পণ্য রপ্তানি থেকে আয় বেড়েছে ২১৭ শতাংশ","https://www.channelionline.com/livestock-progress-hampered-propaganda/","2026-12-07T12:49:36.000Z","সর্বশেষ"],
+["প্রথম আলো","পানি নিরাপদ কি না জানাবে ‘অ্যাকুয়াট্র্যাপ-এআই’","https://www.prothomalo.com/lifestyle/l7qdkhy8ka","2026-12-07T12:48:05.000Z","সর্বশেষ"],
+["প্রথম আলো","হুম্মাম কাদেরকে ছাড়তে হাসিনাকে দুবার অনুরোধ করেছিলেন সাবেক ডিজিএফআইপ্রধান","https://www.prothomalo.com/video/bangladesh/pk0lwdxdr3","2026-12-07T12:46:23.000Z","সর্বশেষ"],
+["প্রথম আলো","চট্টগ্রামে সাবেক ওসিকে ঘিরে রাখেন লোকজন, উদ্ধার করে থানায় নেয় পুলিশ","https://www.prothomalo.com/bangladesh/district/zwmdd7vqsz","2026-12-07T12:45:40.000Z","সর্বশেষ"],
+["চ্যানেল আই","ব্রিস্টল থিংক বিগ স্কলারশিপে সর্বোচ্চ ২৬ হাজার পাউন্ড","https://www.channelionline.com/bristol-think-big-scholarship-2027/","2026-12-07T12:45:27.000Z","সর্বশেষ"],
+["চ্যানেল আই","আমিরাতে বৃষ্টি ও ৬০ কিমি বেগের ঝড়ো বাতাসের পূর্বাভাস","https://www.channelionline.com/uae-winter-rain-strong-winds/","2026-12-07T12:29:34.000Z","সর্বশেষ"],
+["চ্যানেল আই","নেপচুনে শোষিত সূর্যালোক কমেছে","https://www.channelionline.com/neptune-energy-budget-study-2026/","2026-12-07T12:28:02.000Z","সর্বশেষ"],
+["চ্যানেল আই","থাইল্যান্ডের পার্লামেন্টে প্রধানমন্ত্রীর বিরুদ্ধে অনাস্থা প্রস্তাব নিয়ে বিতর্ক শুরু","https://www.channelionline.com/thailand-parliament-debates-no-confidence-motion-against/","2026-12-07T12:26:28.000Z","সর্বশেষ"],
+["Prothom Alo English","GDP figures high, but what does inequality data tell us?","https://en.prothomalo.com/opinion/op-ed/lt5ssur1sl","2026-12-07T12:14:47.000Z","সর্বশেষ"],
+["চ্যানেল আই","বক্স অফিসে সালমানকে টেক্কা দিচ্ছেন শ্রদ্ধা কাপুর!","https://www.channelionline.com/even-third-day-release-shraddhas-itha-leading-box/","2026-12-07T12:09:29.000Z","সর্বশেষ"],
+["Prothom Alo English","TOP SHOTS (7 December 2026)","https://en.prothomalo.com/photo/bangladesh/kbnbp47uqx","2026-12-07T12:07:27.000Z","সর্বশেষ"],
+["চ্যানেল আই","থাইল্যান্ডের সঙ্গে স্বাস্থ্য খাতে মানবিক সহযোগিতা অব্যাহত থাকবে: স্বাস্থ্যমন্ত্রী","https://www.channelionline.com/thailand-humanitarian-cooperation-continue/","2026-12-07T11:56:32.000Z","সর্বশেষ"],
+["Prothom Alo English","'Hunger Games' prequel tops box office for third week running","https://en.prothomalo.com/entertainment/movies/1zbo3jzk00","2026-12-07T11:50:39.000Z","সর্বশেষ"],
+["চ্যানেল আই","সালমানের মন্দ সময়, তিন দিনে কত আয় করল ‘মাতৃভূমি’?","https://www.channelionline.com/earning-210-million-three-days-yet-salmans-motherland/","2026-12-07T11:50:39.000Z","সর্বশেষ"],
+["চ্যানেল আই","গুচ্ছভুক্ত বিশ্ববিদ্যালয়ে ভর্তি পরীক্ষার আবেদনের তারিখ পরিবর্তন","https://www.channelionline.com/cluster-admission-application-date-changed-exam-march/","2026-12-07T11:50:35.000Z","সর্বশেষ"],
+["চ্যানেল আই","রটারডাম বন্দরে হাইড্রোজেন পাইপলাইনে আগুন","https://www.channelionline.com/rotterdam-hydrogen-pipeline-port-fire/","2026-12-07T11:48:34.000Z","সর্বশেষ"],
+["Prothom Alo English","Bangladesh choose to bat first against South Africa","https://en.prothomalo.com/sports/cricket/gt5cwre432","2026-12-07T11:28:02.000Z","সর্বশেষ"],
+["DW বাংলা","নেতানিয়াহুর বিদায়ের সম্ভাবনা বাড়িয়ে আইজেনকটের সরকার গঠনের ঘোষণা","https://www.dw.com/bn/নেতানিয়াহুর-বিদায়ের-সম্ভাবনা-বাড়িয়ে-আইজেনকটের-সরকার-গঠনের-ঘোষণা/a-80157482?maca=ben-rss-ben-all-3197-rdf","2026-12-07T11:21:00.000Z","সর্বশেষ"],
+["Prothom Alo English","Prime NOW: A new dimension to personalised digital banking","https://en.prothomalo.com/corporate/local/ox13bxqdnc","2026-12-07T10:53:00.000Z","সর্বশেষ"],
+["বিবিসি বাংলা","কেএনএফ-এর সাথে আলোচনা কীভাবে হচ্ছে, কী জানা যাচ্ছে","https://www.bbc.com/bengali/articles/cqe9kmdy7zgxo?at_medium=RSS&at_campaign=rss","2026-12-07T10:44:45.000Z","সর্বশেষ"],
+["Prothom Alo English","Banned Chhatra League blocks roads in Gopalganj by burning tyres and placing trees","https://en.prothomalo.com/bangladesh/9i82mpvphs","2026-12-07T10:40:57.000Z","সর্বশেষ"],
+["Prothom Alo English","No one will be allowed to disrupt peace in Bangladesh: PM","https://en.prothomalo.com/bangladesh/9loo01wovh","2026-12-07T09:49:41.000Z","সর্বশেষ"],
+["Prothom Alo English","Army has full mandate to conduct operations in Chittagong Hill Tracts: Home minister","https://en.prothomalo.com/bangladesh/srjgyzi2pr","2026-12-07T09:44:25.000Z","সর্বশেষ"],
+["Prothom Alo English","Magura bus collision: 2 drivers killed, at least 15 injured","https://en.prothomalo.com/bangladesh/local-news/qaefb6j89c","2026-12-07T09:07:54.000Z","সর্বশেষ"],
+["DW বাংলা","গঙ্গা চুক্তি : মেয়াদ শেষের আগে ভারতের সঙ্গে আলোচনার অপেক্ষায় বাংলাদেশ","https://www.dw.com/bn/গঙ্গা-চুক্তি-মেয়াদ-শেষের-আগে-ভারতের-সঙ্গে-আলোচনার-অপেক্ষায়-বাংলাদেশ/a-80154768?maca=ben-rss-ben-all-3197-rdf","2026-12-07T07:35:00.000Z","সর্বশেষ"],
+["Prothom Alo English","DNA test ‘positive’ in colleague’s rape attempt case against DNA lab employee","https://en.prothomalo.com/bangladesh/zz7cabpwpd","2026-12-07T07:18:01.000Z","সর্বশেষ"],
+["Prothom Alo English","Sheikh Hasina said ‘let’s see what can be done’ when ex-DGFI chief sought Humam's release","https://en.prothomalo.com/bangladesh/b5xrvd9paw","2026-12-07T06:52:43.000Z","সর্বশেষ"],
+["বিবিসি বাংলা","শেখ হাসিনার দেশে ফেরার প্রশ্নে ভারতের সাথে সমঝোতায় যেতে চায় না বিএনপি সরকার","https://www.bbc.com/bengali/articles/cq8j4x44lmp1o?at_medium=RSS&at_campaign=rss","2026-12-07T05:35:13.000Z","সর্বশেষ"],
+["বিবিসি বাংলা","নেতানিয়াহু বাদ,  ইসরায়েলে সরকার গঠনের ঘোষণা আইজেনকোটের","https://www.bbc.com/bengali/articles/cmx28rx02x7zo?at_medium=RSS&at_campaign=rss","2026-12-07T03:11:34.000Z","সর্বশেষ"],
+["বিবিসি বাংলা","পত্রিকা: 'জিম্মিদের মিয়ানমারে নিয়ে গেছে কেএনএফ'","https://www.bbc.com/bengali/articles/c6y801edpk97o?at_medium=RSS&at_campaign=rss","2026-12-07T02:45:49.000Z","সর্বশেষ"],
+["বিবিসি বাংলা","সম্রাট শাহজাহান কীভাবে তাজমহল তৈরি করেছিলেন?","https://www.bbc.com/bengali/articles/crk53rg26y4o?at_medium=RSS&at_campaign=rss","2026-12-07T01:47:16.000Z","সর্বশেষ"],
+["বিবিসি বাংলা","কেএনএফ যেভাবে বারবার আলোচনায় এসেছে","https://www.bbc.com/bengali/articles/c9gkl2r543vgo?at_medium=RSS&at_campaign=rss","2026-12-06T06:25:58.000Z","সর্বশেষ"],
+["বিবিসি বাংলা","ফায়ারিং স্কোয়াডে গুলি করে সেই নিদাল হাসানের মৃত্যুদণ্ড কার্যকর করল মার্কিন সামরিক বাহিনী","https://www.bbc.com/bengali/articles/c6wy482zl8w2o?at_medium=RSS&at_campaign=rss","2026-12-06T03:55:27.000Z","সর্বশেষ"],
+["বিবিসি বাংলা","পাকিস্তানের যে গুরুদুয়ারা প্রায় ৮০ বছর ধরে রক্ষণাবেক্ষণ করেছেন মুসলিমরা","https://www.bbc.com/bengali/articles/c62l5g24vlezo?at_medium=RSS&at_campaign=rss","2026-12-06T01:50:12.000Z","সর্বশেষ"],
+["বিবিসি বাংলা","ওয়ারেন বাফেটের বিনিয়োগ কৌশল কি বাংলাদেশের শেয়ারবাজারে কাজ করবে?","https://www.bbc.com/bengali/articles/cwg5rg9z2qd6o?at_medium=RSS&at_campaign=rss","2026-12-05T01:50:44.000Z","সর্বশেষ"],
+["বিবিসি বাংলা","রিজাল আল-ফজর: আলজেরিয়া থেকে মুসলিম বিশ্বে দ্রুত ছড়িয়ে পড়া এই আন্দোলন কিছু দেশে কেন বিতর্কিত হয়ে উঠেছে?","https://www.bbc.com/bengali/articles/cq1md7974n27o?at_medium=RSS&at_campaign=rss","2026-12-03T10:37:09.000Z","সর্বশেষ"],
+["বিবিসি বাংলা","কেএনএফ-এর সাথে আলোচনা করতে টিম গঠন করেছে সরকার","https://www.bbc.co.uk/bengali/live/cqwy038dn6n0t?at_medium=RSS&at_campaign=rss",null,"সর্বশেষ"],
+["বিবিসি বাংলা","অপহৃতদের উদ্ধারে কেএনএফ-এর সাথে সরকারের আলোচনা শুরু হয়েছে","https://www.bbc.co.uk/bengali/live/cm7427p17yd7t?at_medium=RSS&at_campaign=rss",null,"সর্বশেষ"],
+["ডেইলি বাংলাদেশ","প্রাথমিকে ৫০ হাজার শিক্ষক নিয়োগের পরিকল্পনা","https://daily-bangladesh.com/national/544353","2026-12-07T18:45:00.000Z","বাংলাদেশ"],
+["ডেইলি বাংলাদেশ","বাংলাদেশ-চীনের তিস্তা পরিকল্পনা নস্যাৎ করতে ভারতের উদ্যোগ","https://daily-bangladesh.com/national/544351","2026-12-07T18:18:00.000Z","বাংলাদেশ"],
+["ডেইলি বাংলাদেশ","নালিতাবাড়ীতে পাক হানাদার মুক্ত দিবস পালিত","https://daily-bangladesh.com/country/544349","2026-12-07T18:12:00.000Z","বাংলাদেশ"],
+["ডেইলি বাংলাদেশ","লিড প্ল্যাটিনাম সনদ পেল গাজীপুরের ডিঅ্যান্ডএস প্রিটি ফ্যাশনস","https://daily-bangladesh.com/country/544348","2026-12-07T17:55:00.000Z","বাংলাদেশ"],
+["ডেইলি বাংলাদেশ","তিন দফা চিঠির পর গঙ্গা চুক্তি নবায়নে ঢাকাকে জবাব দিল্লির","https://daily-bangladesh.com/national/544347","2026-12-07T17:49:00.000Z","বাংলাদেশ"],
+["Bangladesh Sangbad Sangstha (BSS)","যুদ্ধকালীন মানবাধিকার লঙ্ঘনের তদন্ত ও দোষীদের বিচারের আহ্বান রাষ্ট্রপতির | শিরোনাম | বাংলাদেশ সংবাদ সংস্থা (বাসস)","https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tNURzeUkxTjZSYmxfQzFLYWFDb3RVeWpKQnhFQkJDQzZVdWltekxONDgxN1FNNVNudEdjT3YtaDhWcFg4VXJjeEMyREtnNUNUVE1pU1lPdHZ3ZU5F?oc=5","2026-12-07T11:10:00.000Z","বাংলাদেশ"],
+["BBC","কেএনএফ এর সাথে আলোচনা কীভাবে হচ্ছে, কী জানা যাচ্ছে","https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uN1FzeFVCcWUxdE1Md04tSXJaZGRYM015UG55bWpublJJY0ZuNVRfalZBbGVqQmxONzlyUkRmNU9Xc0JiQVZiX0t4N2NpZTI2cVdTQUdYYTJoYTJGNzZz0gFkQVVfeXFMT0ZvQnBpU095MzRtbndxc3lRM1Zydm1WNlpnS1FjNjZRUGQtNVBTdFlUWXJ5QjBNb3JMejJITmpEU00yU0h2SUpUMDhHaDJVa0NSS2hON3JRRWpKNF9wVlFhR0wyTg?oc=5","2026-12-07T10:47:06.000Z","বাংলাদেশ"],
+["The Daily Ittefaq","‘এই বাংলাদেশ আর আগের বাংলাদেশ নয়’, দখলের হুমকির জবাবে পররাষ্ট্র প্রতিমন্ত্রী","https://news.google.com/rss/articles/CBMipwRBVV95cUxNQ1hOWTEzRXB5S0QxNlJuZlcxRk9SaG9WZGlDN0NDZWNQY1F1dXRuT3RlZDZzeVc1WTYzdGNuaEI3TzRSZ2oxYjlsT1Bha1RsZzZyQTFCOEdidWYzWDRzVEQxMmlsUllqbEZfMllDYXBmZllFVnJsNVlmVlVzSVNLU1RIMGxFdUJ4OWg3dllqUFZOWjBFSzZEN2thNGg4d2t4dFZpXy1uX1ZrTzlvUjFyRFpNaVBNVWhwLUtRTGVKUkFwOW5uYVd2QUk2NjFsQWlQRHFlaFFtODRtNGZtUElwei02dDdiUmxVa1lxaDRNM2psNzh3d1czRmxQaU9ZeXd0YmVSb0NfcFNYc2RYY0wxOVZaRTNvcGhVWFZldy1SZlpwM0IwN3pLRC1ocF9GQ3dxbzZnVUJPYllNUzNoaTFYM2U4ZDdYYmNzSzhBdXRLOVEtVTMyWmpIemNidmdQeWRIQ3RqV0hhMUNGWTVDVlhlc3pmWjFieHZORjFtZjh2d1ZBeElHMkNRU3dlMG1IS3d3X0d3OVBIbjlLMFFqLTZoVDhnTm1aZzBQbklDMTRNaHM3SWJ0MHlmRXAwcjJpOXBiOUlTZ0IyQ01RTGM1RTB4eUtMUzN1Y2tLcEdjMnpPM3BOQ01xcjBEdzB6c21nTUJWNUNFbXJMWGJUU0ZMakwzN3BNWmZNZWtxMTVrM2VOTV9OZUxuMkk3ZExJUjkzb0NzNmhnUF8wVdIBrARBVV95cUxQSUhFcUQ0ZUZwSU5UWUhwRkNwMUV2QWZ0Tlk1T3lpeTZXZG9ZZjJaZzdGdnpFc2VUUl9OZ3VraWR6dmRfVHBvVEVNVGpyUjNqZVc2RFA4QmlYUXQtakZ3QV9HNGprMWRFV3d6MkxIRmJ4NmJNV2xRS0dyYi13VDJLUnVpbzJRRHlNbE5jU1ZEOFJ5R0I3R0xDbUh1MGZKU2ZFcGpPbHVEVWRTdktxdXJwWTA5dDlTZjBLRnlsVzB4N29xS3hDSmh4YVJNTGl2M01XTnMyQXg4ZWNpc1prZ1dqMDF0TnNoemc3WWZfTmRtMkYzVW9PTVhsRTVlYTk0aXplenVtdXZ5aFZJRW5yUjZQcVl3djgySGdpQ3V3WVRrbE5LTXFTSmY5M2U3a2taNFNsbEY4dW0zLXdNZkRaUVlDaEJ5OXBIWENfZ2FoX1V4TVhpdTY1a0hXdGVDNTBQV0xHZllocGZKWWZZcGJod1pfR2xZc2VWbFIwOGZNNFMzRXBmeXZYTzV2NXVrX1NLRzFqLXBKYUZmWVBVbkJhbXl4YWlWUnRaZnRuM00yeG9WNmJORGY2b0JpeHFIOHM2SFktRUZfM0Rsa1l1dkhFMFpNb0RCV2lUTWNiRXVWdW9jeHF5Wk42Y295M1gzVWxHMkp2b0pOX29wQ2NUTG00eFd0a2pPaWZhbkxLWEpBdVdxdG5oSFZjTEJMOW5tRlFmWFlvNnl6ckR0NGtySWdI?oc=5","2026-12-07T10:01:56.000Z","বাংলাদেশ"],
+["The Daily Ittefaq","গঙ্গা পানি বণ্টন চুক্তি নবায়ন: বাংলাদেশের চিঠির জবাব দিল ভারত","https://news.google.com/rss/articles/CBMivgRBVV95cUxOWVZocTFYcklKSXN1T2ZHZzZYVFg0aTNTOWxDV2FRQngxVG1HdXJiRU01XzJJazM0NEJjOHJTcXlHdG1TYkJ0Qm9NbGNXbWdQbkZncHZ6TnBENFRiS25lS3lhQTgyNnRHT04weHN1ZmxSeDBmZ1ZiWWhRRDE2bEdNRzhMVXRka051aklQTDR4MkhLMUpBRjA1SHc3RjVoX2ZZajhmMWIwMXB2aTRyOGhCSG5FdmIwNjFfUGg0TzA2T1pYbDZLSW9URS1Zd2ZJNlFxR3RuZGJveVFka0pLNFF2NFVoMG1pV1VxbkxFRUlCbjd3ZlctODJsS2N5QnNlMHBfalBBS2lyZjVsNG5tQkJFZ3g3eDRaZE1wR0RWWVgzdV9TT3pjVlROc1dXcTVMa0F1N1JYQU9JVlNFRkZqc1psRm9ETUduMl93TDZuNHQtV2hxVXFodnlfNzV2Tmg5TXlUY2QzODJ0SmM1aEM5alVmTjJMbjVHUEhiTnY3OHdWVDBNb1lhQ05GVHoyME1tYldBaklwTW41M0s2SFlJMUl4bmNGaGtqZ214cm9vRGZjR3hWVWRJY3AxZXQ0ZTFpcGJyQ1g5R0hobXN5VDRJblhXQkNBWWxvRFRtVmdlMUVlb0t4RnE3emV4ZnFuZS1jdm5QVU04c04zd0lLUUlkNWZwajlicExqMGhLZ0N6czNldk56ZkVhVlZUSlE1Z3dQQjF5dW1YVWFVTFQ2bXloX0FDNjRBeXNDU0FqRmVQWERR0gHDBEFVX3lxTE1NamFHcGlpWDdkOGd4Q1BOcGE1MElEb0pUdWRNMTF3SGp5Y2piMll3dklrdDFWRjlIdXlXTWJKb2pfQ00yeTcwczY1UWlpUHByeXB0dUFXRlh5WGRYMWdDSXFlWDVfMjdEd0g0OVo2MzlNbEphdzhMamJiQlo3a1I3ZHl3SGdvcUxGbnN6Y21Qei1BbER5YVo4Tmk1dVZ5U2t0RjlHSEw2VlpDS0hOTTBWT2N3Vlg3Uzh1OWlfcmJLN2czR0Q0dzZxMHg2c2pZVElGS2FmY0dRWFAtTExTTHFzTlBrbkstMjlmM3JNMG1TV0NaVEZGOHJCdWdlLTBwc0pKZERDTHA0cTg1SmFQckxUQlIzeld6YjMyTWhjODRFVUNsekVRaW5CMzZFcGFFVmRYMVlSYnhTQkoxUENtWjJXaWR5cFRRX21nUGtaUU5CRGZ4cDFqTzFyZ2ZvVlJaUExBYWlPNEtyakpyVWpLQ2ZDVUdrTEoyU2ZGMTJhNXhiV2dfSUtUVTduS0JUczczQlI3WXlrR3pmWUxwRU5XNF9iTTY1OW5wU3Y1b3NYclpSaG10VGRfeF9OQ3FZckJrSlZEZEtEXzBoRDdhc1pybjhhXzF2QmR0bnp6TWZnME5OOWhCWXhsMTg1czUxMGNtbXMxODNBeUdrU1dVM3lfQ05BNFJlZzVrSTQyZmg5OVF2bzBXMDRPQWRCb0k2UjUtU1hpQ0M1Q3o1bjRhNVV5aWlyM2ZQNDkxbUhtWmpIRm5nX0FKZw?oc=5","2026-12-07T10:01:43.000Z","বাংলাদেশ"],
+["প্রথম আলো","মাদকবিরোধী অভিযানকালে সাঁতরে পালানোর পর তুরাগ নদ থেকে দুই দিনে পাঁচ মরদেহ উদ্ধার","https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DbWpIeldOd2tXVWNRQm1QSGR2NnktejNOdXY0cVljQkZRN01LMXFZVFRmU2ZQajRsMVZ5SEtTZ0gzNU1IaTNvSjBwS2FQRnFIa2FVdzBxQmpMMmoxa1pDMmVycEXSAXJBVV95cUxQbEFwVFBNSkRjbW4zb0kwQXJTcU9Za0JrX3VmdHlhcUpJWTBMNFVPM01RRUlUYVhBRm83Q3hjWVd2RFFQNnc2RF9EVEdKRmpxdFZTdEZjLXBIZkNILXVKUDRaeHdwYm5vaXNTM2FCWUQyWUE?oc=5","2026-12-07T09:37:55.000Z","বাংলাদেশ"],
+["BBC","বিবিসি বাংলা লাইভ: কেএনএফ-এর সাথে আলোচনা করতে টিম গঠন করেছে সরকার - BBC News বাংলা","https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YSlZGTHZVeDdEWXh2dndZOVd5VlhvMWE4bGk5TjlMYWRmN1dvMC01UGZMdWlCSDhINlI0cGJ3ZWJmM1hqR1Npc3pFa2VwUjNGcTViZjFzb1ppQQ?oc=5","2026-12-07T09:24:31.000Z","বাংলাদেশ"],
+["প্রথম আলো","গোপালগঞ্জে সড়কে টায়ার জ্বালিয়ে, গাছ ফেলে গাড়ি চলাচল বন্ধ করে দিয়েছে নিষিদ্ধ ছাত্রলীগ","https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBS2g0Tk5sTnhaQktHRTlxSkFRa1JmVm5XR3gyUWoza2JvaHZfOHBlcXdVempQN0xOejF2cGdTVEdmQkpIdC1mLXpRTmFleENSZERtbDdFZ2RYb2RDT1prbWlCQk84QjVJ0gF2QVVfeXFMUGtUb3RMXzNaZHFzQ0JyVFVBVU5XTWZlUi1MT1J5RW5tN3dDaGk5eVhIZ0hRU1hsQWhLaDIyNGFwcFl3N05xZEtRRFg4V0dPa1NCa0piQ1FRcEVWR2VVbjhScU9hZTVDMU83VC0xZFpSUnF3OUZSZw?oc=5","2026-12-07T08:04:11.000Z","বাংলাদেশ"],
+["কালের কণ্ঠ","২ বিভাগের জন্য বড় দুঃসংবাদ","https://news.google.com/rss/articles/CBMib0FVX3lxTE42R3B3dW5ta3pwVkJBRjhxUFhsWEFFeHpMamhaN2ZycVVobFRzMTBYdnZQV2tlclpGMXduN3FSeTZ0U3QtZVM4M3F4NllyaUVuTElyeV9FeDZhRDJJTWtpUmUtYjdMVDdFT0V6OEpjcw?oc=5","2026-12-07T07:12:33.000Z","বাংলাদেশ"],
+["কালের কণ্ঠ","ফজলুর রহমান হয়তো বিএনপি থেকে পদত্যাগ করে আ. লীগের দায়িত্ব নেবেন","https://news.google.com/rss/articles/CBMidEFVX3lxTE9TY3psaENHNkFtSlR3V28tZjh5ekVNejFIc1NDejZXVmhVZC1KcjFXTXVXOUhJNGZOcWNtSktsazJZMkc4ekp3SU5iNTQzTkpmM0cxQmRGRk9KcWxPcU5mcFBEMklmYmxGT01yVHV3MGlOdHdx?oc=5","2026-12-07T06:52:43.000Z","বাংলাদেশ"],
+["Banglanews24","ইউপি নির্বাচনের আইনশৃঙ্খলা বৈঠক চলছে","https://news.google.com/rss/articles/CBMie0FVX3lxTE5GejkySFd5bUZ3UUdld3pCOWNHTktSaDNWNXVsZnZNeXhpWVVSbS1BaWt4QzY0NXhJclFJczlwRlp2WXViVU5wSV91YlhZZUZTVTZCMVNKQ2hhRDgzSC1qMm9hRmYxenlGeXRIWWpVVy1EUXJoTllfZTJMUQ?oc=5","2026-12-07T05:39:41.000Z","বাংলাদেশ"],
+["BBC","শেখ হাসিনার দেশে ফেরার প্রশ্নে ভারতের সাথে সমঝোতায় যেতে চায় না বিএনপি সরকার","https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DQnE1VnByNktxUlBReUtpLU1oRnZVRjN5LUNOZmlPa1d5Rnl1Mld1bTNVamozd19xcXJ2UnJsbE9STk1QQjVKSU0tcHltUWZOOFEtWFl0ZV9OX1F5RGVz0gFkQVVfeXFMTXpUazBuWkNtMmtJWm45VVQxTGFFa1JWZkdLSzAyQklKdmJ2ZDZwOXFhYTQ5MkFlTjBEemtTeUJBUDBQNmZSdU5TMUFzRm9TWFMwNHRQMWxwQ0NWajRSaTU3VVFuSA?oc=5","2026-12-07T05:37:48.000Z","বাংলাদেশ"],
+["Bangla Tribune","রাষ্ট্রপতি কুচকাওয়াজে যোগ দিতে চট্টগ্রামে পৌঁছেছেন প্রধানমন্ত্রী","https://news.google.com/rss/articles/CBMi_ARBVV95cUxNLU5rbXNPWXhuMm92Nzl0RFJabXhXWkNtQ3VDbExaZXJ1dW4zZnhrd09tMHZTSXkzT0lET19TdWZvX1ZSZFVITWlBamZJNEt5Wk9HNXBBLU1uQS11d2Faa2JGZDVUZ1NtX2phaE1YSmxPcGFRV0dDd2NaQ1llajFRQzNqeUhBOVp3bFRtVEtXTTJpb0VGVElXMDdCNEpMY0w1SVNDS1dIUlYtS1EtakhwRGthcHhQWl9jTXhOM0Q1Sm15cEdwY2YxY1E5WkdkZWRhbjhzU0w3ZW5TYXV3RVZEUEhkSkNKS0JNbjJaTnBJRTBtSUdPcFRHVVhyRDZiS3dFYWdjSEgwUjZKUHdHZHRoR3kxVFNUTmhpNzAtSnBFbGdweFpHY0lfNkliM09zUHdFOHU3cnBDZ3JBVFhZYkFiZTFqaVZIQ0t6MVpXMzBraXhnVF9vTFpsMmVOY3REWDJ2bEZudGdlb2l5V2J6UEVCN0RUSGx1R2FxcW8wYkdCRTBqWW1Eb1FkZGZqV2tnMUxhZWc0U3pHU1dreUJVX1ZTM2Fob3VjQjdiQ1BNb1gwVkdwZzMxdHFVU3EzMTdJck1jWHliNi03TXJFbGtwanp2UlhYU19DQV91aDRScVVZRmNHWDhhbmhCNVExNi1GNnB3Y1M1dUczNHlCY0ItdUozV1o5VFc3ZGZ2WU1CVU9KUnVlMXdabmhkU0tEOUhyRDVOSlJNNEcxSUlIc21odE04OXZpckZlaEx4aC1pYXc0RFFyRTVHOWJKenQ5UGNCNmhVaVAxYVBBNDV2cmNqY2JzczZVQ2NlZFRHUGkwTWV6bE5FYVVfYU53blZpZzXSAYIFQVVfeXFMTlNINFhidnhJZG5Dd0lmODZkSEtkV1U4YktVRVN6VS1ZWGZJZnJibnFfdy1SOE5JM1I3Z0FCRUVnSWNobW42YU0xaWFxYkZQRUZCci1UVTdTYWxFRHFMTjJXNGF6NFZQb0JoWGd2akRoUGs5TEF6eVdOSXNSV3ZCTm9TVGhwQkhIZC1HY1dxWUJFVlY5cmFsUG51MkcyVWlady1mM2VYLXhkYm5WS29rZW1qWDJoenBEVDQ3NFRYakptLUhoVWhnWEh3SFB2TUxja200cnlnd05aMVQ4TFNHVE5XUkptMlBjNExHZnVQSTJyZjN6d3JqU0VGd3NWanRILVNjZ3JDY1RfeTV0TFRzVVhURlJ2Si1WZkNPTU9adTdXN0VmT1BuQXcwQjlxZ1FBc1VMaHE5MWNIQzhTbk5ibzN0M2R3SWhsa1ozR3BCdEFIWjRXNXIwUktNaU9QVDE4Y2d3Nk1oOFd1SzZCaFhIVGJhMHNCZnpvak9VaEdCLTVpQkcwcmkwZ1lsUUdSemNrSmM3Q1dPVTFqM1I1QnZ0cW1IYjZsWTV5NTBkRy1vbU13dDJ5ZUxKcUpJYzJKdnpFeUoyZElBOVpQN1dDUEJkZ1hNN1oya2dtVWtMZVNGZElSLXN5aU56cmxFb3VmYV9CV2VsM1BOVms5emNNc2tvTWZ1Y1FadTZBRlpfU1pYa0dyQkhnT3MweUN4Z2tjMGdtNy1NVVNuTGgtUWN3UGpVeWhVbUhGS2U5WmRVMFJyUzdmSi0yQVBmLU5VcXFRQ0xQNVZSVFpYQlQwYkZwMzFqMFNkV0M0X241b3hFX3BtRXFfWFJKWWNXaXc2aW1YNWZ5Y0p3?oc=5","2026-12-07T05:05:47.000Z","বাংলাদেশ"],
+["কালের কণ্ঠ","খুলনায় গুলিবিদ্ধ যুবদল নেতা তুহিন মারা গেছেন","https://news.google.com/rss/articles/CBMidEFVX3lxTE5Hd0dRRjREV013Q2tSeXMydlJ0TWc4VVoxdGIxRkE5SWlTWmJPRnlVREpQTEhNblBHOENTb1YtU0pKSUlwN3RVUzJOMHhuNjQtR3ZFUkpqYWxvWjUyQWl6T3Uzem1kMFJkNk1aek9QRWdCN3pI?oc=5","2026-12-06T20:04:48.000Z","বাংলাদেশ"],
+["Jugantor","বাংলাদেশ নিয়ে ফের আপত্তিকর মন্তব্য শুভেন্দুর","https://news.google.com/rss/articles/CBMiWEFVX3lxTE02M0Y4bDdRM01kc3A3a2dnQXBVbEFQdWhKMU5fcVFuWUtUVEFkcVpGNlJpYjBfdDM0QzlVS19RNUo1N3lGeUxyRWU3NEFyckI1WnJjUTF1OWE?oc=5","2026-12-06T18:00:00.000Z","বাংলাদেশ"],
+["Jugantor","গহিন পাহাড়ে কেএনএফের ‘ডিজিটাল দুর্গ’","https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QcXVxZ1d2Y04wc2VXaHNkVVI2VG04YnI5QnBIeFdzd3YtV3UxVlJsNTdMWTUxMVQ4UXNhSnVxUUNZYlJNMVYxT0wyeE1Lc0FtS1Z1bEx6Rlk?oc=5","2026-12-06T07:57:59.000Z","বাংলাদেশ"],
+["প্রথম আলো","ইরানে হামলা চালানোর বিকল্প খোলা রাখছেন ইসরায়েলের সম্ভাব্য নতুন প্রধানমন্ত্রী আইজেনকট","https://www.prothomalo.com/world/middle-east/zhnh65xfgx","2026-12-07T12:56:10.000Z","আন্তর্জাতিক"],
+["প্রথম আলো","ইরানের সঙ্গে সম্পর্ক জোরদার করতে চায় সৌদি আরব, তবে...","https://www.prothomalo.com/world/asia/gh4zg1xwm0","2026-12-07T12:55:28.000Z","আন্তর্জাতিক"],
+["চ্যানেল আই","থাইল্যান্ডের পার্লামেন্টে প্রধানমন্ত্রীর বিরুদ্ধে অনাস্থা প্রস্তাব নিয়ে বিতর্ক শুরু","https://www.channelionline.com/thailand-parliament-debates-no-confidence-motion-against/","2026-12-07T12:26:28.000Z","আন্তর্জাতিক"],
+["প্রথম আলো","আরেকটি মার্কিন বিমান থেকে ভুলবশত হামলায় হরমুজে এফ-১৬ যুদ্ধিবমান বিধ্বস্ত: সেন্টকম","https://www.prothomalo.com/world/usa/bdmxcanbbj","2026-12-07T12:16:30.000Z","আন্তর্জাতিক"],
+["প্রথম আলো","নেতানিয়াহুর রাজনৈতিক জীবন কি শেষ হয়ে গেল, কী বলছেন বিশ্লেষকেরা","https://www.prothomalo.com/world/middle-east/0yn6z0vm5p","2026-12-07T12:00:00.000Z","আন্তর্জাতিক"],
+["চ্যানেল আই","রটারডাম বন্দরে হাইড্রোজেন পাইপলাইনে আগুন","https://www.channelionline.com/rotterdam-hydrogen-pipeline-port-fire/","2026-12-07T11:48:34.000Z","আন্তর্জাতিক"],
+["প্রথম আলো","নেতানিয়াহুকে সরিয়ে ইসরায়েলে সরকার গঠনের ঘোষণা আইজেনকটের","https://www.prothomalo.com/video/international/g3jv5qokii","2026-12-07T11:23:07.000Z","আন্তর্জাতিক"],
+["DW বাংলা","নেতানিয়াহুর বিদায়ের সম্ভাবনা বাড়িয়ে আইজেনকটের সরকার গঠনের ঘোষণা","https://www.dw.com/bn/নেতানিয়াহুর-বিদায়ের-সম্ভাবনা-বাড়িয়ে-আইজেনকটের-সরকার-গঠনের-ঘোষণা/a-80157482?maca=ben-rss-ben-all-3197-rdf","2026-12-07T11:21:00.000Z","আন্তর্জাতিক"],
+["প্রথম আলো","গুজরাটের সংঘবদ্ধ ধর্ষণের শিকার বিলকিসের আবেদন শুনবেন সুপ্রিম কোর্ট","https://www.prothomalo.com/world/india/l8apziioiv","2026-12-07T11:15:08.000Z","আন্তর্জাতিক"],
+["প্রথম আলো","দুবাইয়ে রোনালদো–নেইমারের সঙ্গে কী কথা হলো গিলের","https://www.prothomalo.com/sports/football/feyfl7pcmf","2026-12-07T12:49:45.000Z","খেলাধুলা"],
+["প্রথম আলো","চতুর্থ চেষ্টায় প্রথম জয় ইস্টার্নের, জয়ী ব্র্যাক ও ইউরোপিয়ান ইউনিভার্সিটিও","https://www.prothomalo.com/sports/football/is27uh217y","2026-12-07T12:45:24.000Z","খেলাধুলা"],
+["Somoy News","শ্রীলঙ্কা ক্রিকেটে বড় সংস্কার, সংসদে পাস নতুন গঠনতন্ত্র","https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMZDd0ajJvcUgzU184Qlh2c3JRcTR1eE5YLUp1cVNCLWlNYXZqZFBnU0dWQk9HSjFudHh3YzNPZ2k0bGU3eFJiZExua0ZYcmk1clgzOVhjb1BTYzYwUHc?oc=5","2026-12-07T11:45:00.000Z","খেলাধুলা"],
+["Prothom Alo English","Bangladesh choose to bat first against South Africa","https://en.prothomalo.com/sports/cricket/gt5cwre432","2026-12-07T11:28:02.000Z","খেলাধুলা"],
+["thenews24.com","হোয়াইটওয়াশ এড়ানোর লড়াইয়ে বাংলাদেশ, টস জিতে ব্যাটিংয়ে লিটনরা","https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5cFZad2ZHS2dfZ2F4NzJ0ZWo4a2Y5WF9DdXJLbUtaTE1ZYlllS25CWk1GQjg3aGo4SE9ldFVfLVpLR3NsTzlCNktIbGhUaWR4ejhfR1R3?oc=5","2026-12-07T11:22:17.000Z","খেলাধুলা"],
+["প্রথম আলো","ব্যাটিংয়ে বাংলাদেশ, একাদশে ৪ পরিবর্তন, অভিষেক রিপনের","https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGMGhPNExnQzhxTU1xUXFzLXdVemVKTjluUjVBd0VmY1ZtM2c5X3BBYWdOem9CS01XVE1HTHRyNW5sQmFTR09WNDBYVTZhcmE3YlIyVkpXem16akU4V1dkNUZB0gFvQVVfeXFMT0N0SjJuOVlvZVFpY3J3YWx4N0xablFSYUx5TjFSd3EtbzZuUW5lQi1XVUxmaGNSQmRFb0dMcWJYbVZoTVJIU0oyWmUzcmhtSTR6clBmdU9ONm5ZWTdreFNXT1Vzb0VYcm04elNoVzdj?oc=5","2026-12-07T10:55:13.000Z","খেলাধুলা"],
+["প্রথম আলো","৯ বলে ৫ রান করে আউট হৃদয়ও, ১৮ রানে ৩ উইকেট হারাল বাংলাদেশ","https://www.prothomalo.com/sports/cricket/dfp74p3w10","2026-12-07T10:54:58.000Z","খেলাধুলা"],
+["Somoy News","ব্রাদার্স-চট্টগ্রাম ম্যাচে ফিক্সিংয়ের সত্যতা, সর্বোচ্চ শাস্তির সুপারিশ","https://news.google.com/rss/articles/CBMiXkFVX3lxTE54QW5oUm1mUWZINnJ6R2R1aVdnTTBOQkp4RU5lOEkzaWJaUExkM29mY0V2TXpRWXMtN1QwSmpQMHg1VEVaSGhpb2xoRHZLMlJsaDJ6Slp5ZTVyNk9neWc?oc=5","2026-12-07T10:11:00.000Z","খেলাধুলা"],
+["প্রথম আলো","খাজার নতুন বোমা: লায়নের এক চুমুতে অস্বস্তিতে পড়েছিল অস্ট্রেলিয়া দল","https://news.google.com/rss/articles/CBMiYkFVX3lxTFAyVGVlSzJ6SHlvLWpBZ3hKWkZVN2x5Mmg4dFdNbTYtRERKSnZNWnZhN1lMMk1xZjY0XzFzX09FSjFzMUZvSlNiU1hGQ0QwNEFEUWFpRHBUVkw3cDBTcGphXzJR0gFvQVVfeXFMT0ZWdkdEaUxyaVpGYXBYSXQtYmhwX2VBLUctN09SakZRTkxRYkFOa3o4OWJRcDdCVDdkVGNpa0ZHUXc0RFRQSU1paG1UMzlVSm56QWFSRkNTZFY4UWpOVVFBeDJfN3NyUzdsYTVGc3kw?oc=5","2026-12-07T09:38:10.000Z","খেলাধুলা"],
+["Tsports","অপরাজিত থেকে শেষ ষোলোয় চ্যানেল আই","https://news.google.com/rss/articles/CBMipgNBVV95cUxNRHdPTlRXYkJLbWxUaVN5ZE1SR2hyaGpvY2hPS2pBaUNkMXhWQlRrTEtxd04yRUFCNlo2YklXcmpzUl9HZ3Rwc1cwbkVSZGM4elVYY0VyM2oyZmpna1NMU1BMZDl0ZHNjLVFYd0FGT3ROc2U3Sl95S0FFSlVRcE5ZQldMaGx1NlpITjVuOS1VWTJxWTlWR24wMElQSDg2bWtxZ1JMeHZ1VmdFdC1KNHNaOF9ES1hUTWFRVUFRSzdsVUxvQ2pwNGgyWnZIUTloX0xZQ3pxTzNvdXBWa0hpV1lNVTctXzhYTTRia2N4a25KUk13aXJOS1Z3enJ4TWdmdnVtNjVDN1YzWFhzSjFTRWdQaUVEc1BMZUVLS3ByRk9XZDhMMmJZcF9GSVlPTk1ScUV4U3gySDlJbW16c2hfdGVoaEJmQjlwMGdwejJ3TmNyY2ROUnAzM013VE13cGJpZTlxZVBOdlFwc0Q4cnFmSUc4ZGktN1hINFhzZk44VjRpdmVUd2ctVTY2enlibkh2R3lWMjgtS1NERVNiQWNKYk81VDBRbVFwUQ?oc=5","2026-12-07T09:22:29.000Z","খেলাধুলা"],
+["karatoa.com.bd","ম্যানসিটি’র বিরুদ্ধে ৯৫৮ পৃষ্ঠার পূর্ণাঙ্গ রায় প্রকাশ, যা জানা গেল","https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HUUhYQlpPWVVhMC1EN21IenNPOS01djVVRHZkR0hkT0JNclpXbEliVTZERE4wR05XTzVaMEkxRFppcE51emZxTmVEUVdTZXBRUXg3NVpR?oc=5","2026-12-07T09:05:00.000Z","খেলাধুলা"],
+["ATN News","১১ গোলের রোমাঞ্চ, ৯৯ মিনিটে জয়: লা লিগার ইতিহাস গড়া ম্যাচে অ্যাতলেটিকোকে হারাল বেতিস :: এটিএন নিউজ","https://news.google.com/rss/articles/CBMiUEFVX3lxTFBYOGllZ2dwX3dCWUxnMzFBY2VaTWE0bWJKZjZsUU1TcVN0Zl91TXdydnVSVEdKSDM1SFNUMEZNUDZZWV9VR1N1SHdTNDFjbElP?oc=5","2026-12-07T05:48:14.000Z","খেলাধুলা"],
+["বাংলার আলো নিউজ","মোজা ধার করে লন্ডনের রাজকীয় ডিনারে কোহলি, না খেয়ে ছুটেছিলেন ন্যান্ডোজে","https://news.google.com/rss/articles/CBMiVEFVX3lxTE9adnQtRFFBTlh6NWZJU05rSkRBa1FMZmlkYjJJendZaW03QUpDWHN3TW1lSm5FamZaVnVTRmQ3elVvMC1sV3QzdTMyaW85VUtIV0ptNA?oc=5","2026-12-07T00:00:05.000Z","খেলাধুলা"],
+["প্রথম আলো","ফিক্সিং সন্দেহে ৬ ক্রিকেটারের এনওসি বাতিল","https://news.google.com/rss/articles/CBMijAFBVV95cUxNaE40Sk9fZE5MbkF4czBybGFuc1NpdGxLREltSjlvTmNmd2FFRnYyYzJIeEhudzlJWDNiV193bzJzbVRNUERBX1I2OVZrQnRNc0FnaThNSGk3Ujdzblh0VjJiYVR1YVJQVWpnekVNSVFsWWZkS3I2eVVZX1ozMGhSd1h2QUh4WFdjZjhQT9IBmgFBVV95cUxPTUJBVHgxV2E3a1Z5cDhRWWFWYnhsb0drSTl0Z2hiYm5YcW9Zb3YwS0J2V19BSWZYc1BsSy13dFhmS1BBNGlxMXRha3NGZ0FWcm1FVkVNTmprUXQ0aWhCQlZBSFZTLXRKSTd5SVlCZnNabXJPc3l2WG11X0Q5U1loWXZaa21mbkpVVTZVYmhQMFppUVlHOU8xZGV3?oc=5","2026-12-06T20:20:19.000Z","খেলাধুলা"],
+["Shomoyer Alo","রাফিনহার শততম গোলে বার্সার বড় জয়","https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Rc29OOEM3VURoU3JYZGdoSENTYWdKV0NOdEY2b243Uk5uYlg0d0FsTkFfUGl3WXBiNEdvd3BMNmx4bWhDLXk4dktQNS1MaGZJ?oc=5","2026-12-06T17:46:11.000Z","খেলাধুলা"],
+["খেলা ৭১","চ্যাম্পিয়নস লিগে উড়ছে মাদ্রিদ, অথচ লা লিগায় ছন্দহীন","https://news.google.com/rss/articles/CBMibkFVX3lxTE5tbkhPUjBGUjF2aHVPZWlndkhOMG1UVWVDRzMzOURJeHd3ZUlieF9WRkRqQUpWVGhndnVxWUtrODYyZ0xsdkxRNi1ta05YVk5QNG00T0NWYmYySWVjYmdkZUg4bUZQNDZ6aG1Vakhn?oc=5","2026-12-06T17:40:15.000Z","খেলাধুলা"],
+["প্রথম আলো","গোপীবাগে হোন্ডা চালানো শিখে গুলশানে শুটিং, নায়ক পেছন ফিরে দেখেন নায়িকা মাটিতে","https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Bb3ZBb3NtVGdkSEI2cUtkNmQ5ZW10VjBMMkdUZVhBcG50T1Q3dVBScS1yVC1CNzF3UXpQMWx5SVpPb2swcE5QcDBtOTFZc0VCOHMxaEpsZTZHNTNiSGNnREJqc9IBcEFVX3lxTFAzU2ZXYjJxeVh5ckZ0ZmZUZmZ3YVBnbEZxYXdtWEwtaENiTnZwZDhRd1Q0dUI5RXVXODNQeGVveXRMdXl6ZkxaRGRiMTNnVklObkI4TmREZ1VETXFZRHBpLS0zZDc5RmdOX0szbjlXTi0?oc=5","2026-12-06T01:45:00.000Z","খেলাধুলা"],
+["ডেইলি বাংলাদেশ","ফারজানা ইয়াসমিন-এর দুটি কবিতা","https://daily-bangladesh.com/art-and-culture/544346","2026-12-07T17:39:00.000Z","বিনোদন"],
+["প্রথম আলো","নূতনের হাতে জোড় সাপের মৃত্যু...","https://www.prothomalo.com/entertainment/dhallywood/hmyxv7d0pz","2026-12-07T13:00:00.000Z","বিনোদন"],
+["চ্যানেল আই","শুটিংয়ের ভোগান্তি কমাতে ফিল্ম সিটি নির্মাণের দাবি ফারিণের","https://www.channelionline.com/faruk-urges-film-city-construction/","2026-12-07T12:53:46.000Z","বিনোদন"],
+["চ্যানেল আই","বক্স অফিসে সালমানকে টেক্কা দিচ্ছেন শ্রদ্ধা কাপুর!","https://www.channelionline.com/even-third-day-release-shraddhas-itha-leading-box/","2026-12-07T12:09:29.000Z","বিনোদন"],
+["bdnews24.com","সড়ক দুর্ঘটনায় প্রাণ গেল ব্যান্ড সংগীত শিল্পী পারভেজ সেতুর","https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MMDJ3aDBDald1bnd0VENpM1pSU2JKaEExN1J0MGVBZDJXNkJteDhTajlCTHJBM0wzOEQtMXlYU0xSa25nWk81aFZSdGJWUDZRR1VmcnVEcw?oc=5","2026-12-07T11:53:00.000Z","বিনোদন"],
+["চ্যানেল আই","সালমানের মন্দ সময়, তিন দিনে কত আয় করল ‘মাতৃভূমি’?","https://www.channelionline.com/earning-210-million-three-days-yet-salmans-motherland/","2026-12-07T11:50:39.000Z","বিনোদন"],
+["Prothom Alo English","'Hunger Games' prequel tops box office for third week running","https://en.prothomalo.com/entertainment/movies/1zbo3jzk00","2026-12-07T11:50:39.000Z","বিনোদন"],
+["প্রথম আলো","বাংলাদেশ বংশোদ্ভূত বিগ বসের বিজয়ী রাজবীর","https://www.prothomalo.com/video/entertainment/6dtse3aoo7","2026-12-07T11:36:01.000Z","বিনোদন"],
+["Daily Bhorer Dak","অভিনয়ের সুযোগের আড়ালে আপত্তিকর প্রস্তাব, ক্ষুব্ধ কঙ্গনা","https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qWE5IUmUyUWEydXoxOGEzdXlJSDhKUHNJT1RZeHQ3NnczRHJEZ0dJS0E3TDFid3VJdEswYy1FVE94S1p0TkwybjVrQW9CTFhZUXJVSQ?oc=5","2026-12-07T11:31:15.000Z","বিনোদন"],
+["প্রথম আলো","স্ত্রীর পরকীয়ায় স্বামীর অদ্ভুত প্রতিক্রিয়া, ‘ও সাথী রে’ নিয়ে বিতর্ক","https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0Vk9Lc1BvTzZxa3hULU5KNDlxZS1BVFBHQmFLeThwSmM0U0R1elNnMWstd3pidWlmSm96dFl4ZTRaZjBjVWVmUWlOaVVUbXRlNGhTZ2s1amhSLXBDWHhfY0pKTF9HUdIBc0FVX3lxTE4yVTNfX1JOaHUtQVB6bS1tMF9KWEVFOWhmQWt2VHJib2RKNFQxajhJb1FDZ3g2S0FzcE9TSzR6MHhCcVE1ZFlNTGdhTEFnbkVkX1k1alBqckY5TkZuc3FnX2NTVlI5SFRmcUZQTnNmMUx6Y3M?oc=5","2026-12-07T10:45:00.000Z","বিনোদন"],
+["প্রথম আলো","বাবার কথায় কষ্ট পেলেও গাড়িটি ফেরত দিয়েছিলেন কাজী মারুফ","https://www.prothomalo.com/entertainment/dhallywood/hzjsf5utxt","2026-12-07T09:45:00.000Z","বিনোদন"],
+["Somoy News","আব্বা আমাকে পাঁচটা গুলি করে: আগুন","https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yWTRNbzVtX3d3ZXJPZ184Z1o1T2F6QzBaS1FNTmFuRk9leHUzYk1jN3ZjdGVXbk13WkpydlZ4UzdMUEp2SDUwdFlQQ1NhMjhwV3BTY0doaWFMUk92OF9UTzhlNE1TOVk?oc=5","2026-12-07T09:14:00.000Z","বিনোদন"],
+["দেশ রূপান্তর","ভারত-চীন যুদ্ধ: সালমানের সিনেমা মুক্তি পেল, কিন্তু জগনের পেল না কেন?","https://news.google.com/rss/articles/CBMiwgRBVV95cUxNVWR0SlhJRm5WYzRXTkx2bl82R2o0eTExSG01bmhHNldkdHNPUmNnX3IzakM5YmVtdUlBenM1YktFQmpvUWdxcXhKOC1NaU82QUR4aG9YY00tNnE2UnhsTDRTa2FLOGtMMWI4MGZhVU1TTUtRbFBZZkVHNTdOWTk4eVZueUNqVHJFT3ZLRzRvNGdpRThXZVZOQkdSTUFrdnhzMXV2cVlIN0l5Ym0tNndlUWgzczdnY0lWN2t1d255b201dExyWVpnd1NQZWV0Y01tc3hCZzRWTk9wNGh3X3Y2Mk9qWTV6S284bXVpTjRBbnBJR3BIMVBVQVI4TnV2YmpFNnhOa0JUOGpGUG9yaFFWdTZIdmVZSnI5ZXRMZFkyby1RVlV5Yjh1UHBFeG5JUUstQzVEbTlXbGxtclROSThQTlRGeEtkeVRPREpZemNjUlJhVmtFVUJLcUNmVU5sczFiTUE4d2xwWWk0VUUtd2dFOFdtUDVzNDdmdnJZbkFxSGwtSFBwS1Rtd3A1UFhHeC0yQld4d2trcjR2eGEtWmk5TFF5czJWZHZPN0MwdDc0TldqMnVtY042SEdMMnRxdlVxUTlMVmVJWUVDU2xYUzg0NjdiM2VHTXRvVkNXQTJDTkVtcnZudGg4cHdRMlp2eDhmVng1UFF5NzJZQjhtUnlYZ3AxMVpCWjRBbkZVTHJBY09YaVR1d0xMNU5XNE5KU1ZFazZ1Z05kQlF4bDdyMkJmRnh5SFRSWUVTdjBGd3JITXhlQdIBxwRBVV95cUxOcjROcElISVV4a18tSFFLU2h1V0R4dGF1T3hLblY5TjB0bkoxTWRKdTh4c1NSMEZocHhoWFF5MVZUdHZZRlRTRzhkd0VhUlIxVWpHZWoxMUlsX3pFUHBpekRjZ243bWhBOE1jdU5qd0l4am8tRVJySmlmWHpPeHBMXzN1aEZVRWFhUTNYdXRFSlZHRk9KcVJmTEc4LVBnenh4RTVwMGVRTE1tRTBVSFY0dU92T2lYcGFtSUx6VGJTWHp0SWwwdEVOaW9fczdsaWxuSnNBWjFRZmV3OHFGUmVBQmtXU1hIV1B5LTUxMGxHWWUxOVVNdXdfZk5paV9pb09DNlRkSUVWeExFZk9oME9HSVZQdElDc0EzcTdKMllDUms3THFZT190Y3NoWFdMam45WFNWTDVVNlVBWUxRZDY3YmpnNUJOaVljZFYydWlyTFkzYjF4Y0ktVU9YZ3JyU1U3dmNjZHJRNkpVRGVVc0R0U3ZNUDRhRFNmVGtKSW5reTczQXl2a2dCVFlITUV3dDhqcEtnMXFQMzQ4Ulp2bW5LU0ZhQmFheUM0X1FqQ1g0czlTSHJlekhfaFdjMWEtajNhbnJZVlUyUTFlQldlbGJWTUx3MXJzU0JvU1lVUVV6Q3ZzQ1NDSzh2MW1JdVJjWjlua2Z0UjVWYzFFWGZwSzlqblBGYTlEVGtyVUpaeUVJQWozMGhTV1c1MWpnb3c2U1RhVnFhcjBCYWV4YXROTlBDZ3BMREE0bWZ1bjU5XzUzc3pVemFyVFpn?oc=5","2026-12-07T06:52:22.000Z","বিনোদন"],
+["প্রথম আলো","প্যাস্টেল পিংক থেকে অফ হোয়াইট, ৯ ছবিতে মাধুরীর বৈচিত্র্যময় শাড়ির সাজ","https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QRU5WRDlQRGF3cXd3SmI4TGw4ZnUzT290R21aV05peGx2dl93d19VRk9jRlJKUGlrQ0ZOcGRlQXFjN0ZlNWFacjNCeE1SZnJ3d1dhSkJfWGJLMGEyS2JmdzVoWVowZ9IBc0FVX3lxTE45V29kS2FKRndQWDlvRk5pVkNiVkxEWkp1S1VsTHFkckxLTlluSEhfanNLN1lkeU9FekpIQklsWEhDQWNJMEdFSDJPNk5YbWFvYndJVEVPYzZyVjR0TUt3b1h1NEVsS2NvWU5UZDNkYm9heEk?oc=5","2026-12-07T06:37:46.000Z","বিনোদন"],
+["বাংলা টেলিগ্রাফ","ক্যারিয়ার ধ্বংসের চেষ্টার অভিযোগ, আইনি লড়াইয়ে নামছেন তনুশ্রী","https://news.google.com/rss/articles/CBMiWkFVX3lxTE84OXd0amIyWE5fY0FYNDFyWnVmbTBBX29rYjJUdnNUX24zeHVpWC14NU1vRzBOd0o4YjJmaGQ5NV9GeTBidzlpOENxZ3BKYWFnTHp3THFERWRoQQ?oc=5","2026-12-07T06:00:43.000Z","বিনোদন"],
+["প্রথম আলো","সময় বদলেছে, প্রজন্ম বদলেছে, ফুরায়নি শাহরুখের সেই গানের আবেদন","https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xOXV5T1R1RkNXRVBhVDZaX055WTd0U2d3bE4xSVNqSndUbTAyeE1na0FGZFBLYTJCOEVMZlM3TEg4WlpmWThzekcwVmhfZzRmMTBMcFhPVmpNLVh6dkhneHdTSWVOWlQt?oc=5","2026-12-07T06:00:00.000Z","বিনোদন"],
+["Manab Zamin","শিল্পীদের অসম্মান নিয়ে সরব কাজী মারুফ","https://news.google.com/rss/articles/CBMi1ANBVV95cUxOTXYwMFhUQ1NZb2RMX0Y5UjJ5V1JfMEJXcXMyODUwTVZaTUJLX2FOR1RRSTRBUDAwaVl3STQzdi1JV3MxMEViSWo2Znp4Y3R1c1lWdnZpMUJVU09Cb2xuaG1GUW9fd0J1bU44TzBXTWpFS2lrOWY1bjFNeVRkNlRtM1JfbEY4NlhGYzBkb2tBRVhuamVXWVJVRnNNUk9YVXN6RjRDRkFfdEd1dVcyUGt0ci1keWNnb1ZDY0hUcl9TamR0amxfZzRXYXI4YkxqZ3NGYmdlUmFnRnNCalpzVnBWUWhyM2RNNmNkRTNWbDBKTHd5RXc1N3FybU03SFVMTXZFTVlOblRSdkpGY3dRb3NpYXZKNXVnR2tYQk1qeU9IbzBYNUNaaFFvRDhNVWVYckpBR0ZqQmZmdUJReWFjaFlfWlJjV0xGZGpvU2Rhb25sdE5mMXljRFhGRkNGaDNHZjBZMUtnTGYzQUg2WlNLUjhvNjlsVVBobzduQmdUdWVIOW5rUUQ3RXM0SkJPMjlQa3dsQ0VTR1dGNEhLSF84NE53N1NCZ1piMXRGOEd3T3hKNDhTc1RYT0M1aXdBYm1EbGE0Rnk2R0NQc3NoNlh5Wmp6eFBVb3c?oc=5","2026-12-06T21:56:07.000Z","বিনোদন"],
+["Banglanews24","পাত্র খুঁজছেন কেয়া পায়েল, বিয়ের বিষয়ে যা বললেন","https://news.google.com/rss/articles/CBMidEFVX3lxTE5GZXVFUXRnREU0VncwVG1ETmdBMjBaX2xLR0dxZ09pR21PVmNkTlF6UEJhUllEMy00VmxPME9yb1ZSd1pBYzVmenZTbzBDQWZMR3lVYnpXRjFTUEdZSVlUaExPM2F0Q1NlUDZGY0pMTi05dXNU?oc=5","2026-12-06T12:17:17.000Z","বিনোদন"],
+["প্রথম আলো","ভ্রমণে প্রযুক্তি ও আস্থায় গোযায়ান","https://www.prothomalo.com/business/industry/4s9ty4jef2","2026-12-07T13:00:00.000Z","বিজনেস ও বিজ্ঞান"],
+["চ্যানেল আই","ব্রিটিশ হাইকমিশনে মাসে ২ লাখ ৪৭ হাজার টাকা বেতনে চাকরির সুযোগ","https://www.channelionline.com/british-high-commission-dhaka-job/","2026-12-07T12:49:47.000Z","বিজনেস ও বিজ্ঞান"],
+["চ্যানেল আই","গত ছয় মাসে প্রাণিসম্পদ পণ্য রপ্তানি থেকে আয় বেড়েছে ২১৭ শতাংশ","https://www.channelionline.com/livestock-progress-hampered-propaganda/","2026-12-07T12:49:36.000Z","বিজনেস ও বিজ্ঞান"],
+["চ্যানেল আই","নেপচুনে শোষিত সূর্যালোক কমেছে","https://www.channelionline.com/neptune-energy-budget-study-2026/","2026-12-07T12:28:02.000Z","বিজনেস ও বিজ্ঞান"],
+["প্রথম আলো","রোমার্স হাব লিমিটেড: ভ্রমণের প্রতিটি ধাপে বিশ্বস্ত সহযোগী","https://www.prothomalo.com/business/industry/32o3ssexy6","2026-12-07T12:18:18.000Z","বিজনেস ও বিজ্ঞান"],
+["Jagonews24","ফোনের ব্যাটারি দ্রুত শেষ হলে যে সেটিংস পরিবর্তন করবেন","https://news.google.com/rss/articles/CBMiY0FVX3lxTFBMUFdFWGV2ZEdWa1g1MnQ3Vk5XVWFSOUNHVGRmYldNWDZ2bEItWHA2YjJBaWNqay1NaEQ5eDEyWkZmNko3eHdXdHNmLWJJSFJlN3diVC1mWERZZlUwMDVfeGY4MA?oc=5","2026-12-07T12:09:39.000Z","বিজনেস ও বিজ্ঞান"],
+["প্রথম আলো","সুখের খামার এগ্রো ভিলেজ: শেয়ার নিলে যে সুযোগ–সুবিধা পাবেন","https://www.prothomalo.com/business/industry/b3i6invz2a","2026-12-07T12:04:06.000Z","বিজনেস ও বিজ্ঞান"],
+["প্রথম আলো","প্রত্যয় প্রবৃদ্ধির ১৫ বছর: ছুটির অঙ্গীকার ও আগামীর স্বপ্ন","https://www.prothomalo.com/business/industry/ibkorn1yfx","2026-12-07T12:00:22.000Z","বিজনেস ও বিজ্ঞান"],
+["প্রথম আলো","৫২ মাসের মধ্যে নভেম্বরে সর্বনিম্ন মূল্যস্ফীতি, জীবনযাত্রায় প্রভাব কী","https://www.prothomalo.com/business/economics/8l2f0qmq2m","2026-12-07T11:46:55.000Z","বিজনেস ও বিজ্ঞান"],
+["Jagonews24","অনলাইনে প্রিয়জনকে চিঠি লিখতে পারেন যেসব অ্যাপের মাধ্যমে","https://news.google.com/rss/articles/CBMiY0FVX3lxTFBGNjVWVFBDUFUzbHVqNkFUbi1NemJxWTRsOElxbzBqeTJWNXN2a2lPYUplaGoyVEVrMjR6NXJlNU02Y0pGb1RZNnh0YlA2ODJBOXA5aUVkMGhfNEJjRGFRV2Rvdw?oc=5","2026-12-07T11:31:56.000Z","বিজনেস ও বিজ্ঞান"],
+["প্রথম আলো","এমি: গন্তব্যে পৌঁছানোর আগেও একটা যাত্রা থাকে","https://www.prothomalo.com/business/industry/hc2uom7rgt","2026-12-07T10:55:07.000Z","বিজনেস ও বিজ্ঞান"],
+["প্রথম আলো","ভ্রমণ পরিকল্পনা থেকে গন্তব্য: ভ্রমণের সব সমাধান দিচ্ছে প্যাক মাই ব্যাগ","https://www.prothomalo.com/business/industry/30yeplxvcx","2026-12-07T10:47:09.000Z","বিজনেস ও বিজ্ঞান"],
+["bd-pratidin.com","বিশ্বের চিপবাজারে পরাশক্তি হতে চায় ভারত, কিন্তু বাধা কোথায়?","https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LenhFR1FpRDFnZzU5MzFNVFZCa0FQWU0tRmZUMWNDNjRhM015WGx2NERucmtTMGhSYktjLVgzWjlJMmZVbWJHT2xhcjNPejliT0lxUDZRbXJmek5iWm5GRHhUelR0a01E?oc=5","2026-12-07T10:41:17.000Z","বিজনেস ও বিজ্ঞান"],
+["কালবেলা","রিজার্ভের ৯১ শতাংশই স্বর্ণ, কেন এত মজুত করছে উজবেকিস্তান?","https://news.google.com/rss/articles/CBMiV0FVX3lxTE5rXzJaY3VMSEZtcFdGckZmSS1hZkdwek00RXZNZkRPOWtUZlNvQ01KLW42bXkwSU9NSTh0VEdybEZackhYU0xZd2JCSE9maDFFUjhvVEZEYw?oc=5","2026-12-07T08:37:50.000Z","বিজনেস ও বিজ্ঞান"],
+["Techworld Bangladesh","মাইক্রোফোন ও উন্নত প্রসেসর নিয়ে আসছে গুগল টিভি স্ট্রিমার","https://news.google.com/rss/articles/CBMiT0FVX3lxTE80dzJ0c0NIT1RjMVJXdDJpN1FrV0VmVkxhM2pBaHZiczBVaWxaV1cxblFyWFpQZ0Q3SVBIdG1LWXlMZTY0amVYNV9oaTZNWFE?oc=5","2026-12-07T08:19:41.000Z","বিজনেস ও বিজ্ঞান"],
+["Bangladesh Sangbad Sangstha (BSS)","মূল্যস্ফীতির চাপে যুক্তরাষ্ট্রে আবারও সুদের হার বাড়াতে পারে ফেডারেল রিজার্ভ | বাণিজ্য | বাংলাদেশ সংবাদ সংস্থা (বাসস)","https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zazJxQ3dYaXBvSWZQOGJTOExpLWZfOVZoUWNOVzNDbjVuaW1TaExqLWYtT2JWMWp6OV84WGtWdmkyS2NvTEJacFNDU3JmeDhsSHRVdkxR?oc=5","2026-12-07T06:49:00.000Z","বিজনেস ও বিজ্ঞান"],
+["CNI | CREATIVE NEWS INTERNATIONAL","‎চ্যাটজিপিটি প্লাস ব্যবহারকারীদের জন্য আসছে ওপেনএআইয়ের এআই এজেন্ট ‘ডটস’","https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSWUJCN2FLYm1NeVk5eWdGdUZyNGZQRlVwRkdGMWQtT085OEktQWdndkxZNHBXbVFBV1BpbmV6NWEwalJ1OGFzVl9xeUtGNUROdVE?oc=5","2026-12-07T06:20:49.000Z","বিজনেস ও বিজ্ঞান"],
+["https://channeleurope.tv/","পিক্সেল ফোনে এলো অ্যান্ড্রয়েড ১৮, নতুন যেসব সুবিধা থাকছে","https://news.google.com/rss/articles/CBMiY0FVX3lxTFBrckhDallDSVdnQnFYZXBET2JzenhWdng1Qk9tVXBiMmJIZTN3dmcxWG1iTzRsYmdSaVoxUk1ibVVIdXpjblN2U2lYNXJjUGZCcDc0aWRxV3JXNlJjaEV1NUYyQQ?oc=5","2026-12-07T06:13:25.000Z","বিজনেস ও বিজ্ঞান"],
+["Channel i Online","এআই শেয়ারে ভর করে এশিয়ার বাজারে সতর্ক উত্থান | চ্যানেল আই অনলাইন","https://news.google.com/rss/articles/CBMibEFVX3lxTE1oWWIxdzNyZ21sb0NuV1oyMm9EblVyaXM5cVY2ckd0NGFxaFNTbE5GckFVcGhkUnpHUkJoN3RnLTVxWnBLdkJZMm9xMThsOXVRUTZnVGNlR29sbDlMS01uQ0pLaC1DV3dLSktiZA?oc=5","2026-12-03T23:43:25.000Z","বিজনেস ও বিজ্ঞান"],
+["চ্যানেল আই","থাইল্যান্ডের সঙ্গে স্বাস্থ্য খাতে মানবিক সহযোগিতা অব্যাহত থাকবে: স্বাস্থ্যমন্ত্রী","https://www.channelionline.com/thailand-humanitarian-cooperation-continue/","2026-12-07T11:56:32.000Z","স্বাস্থ্য"],
+["bdnews24.com","ডেঙ্গু মোকাবিলায়‘ মসনোডেনভির’ যেভাবে হতে পারে বাংলাদেশের আশীর্বাদ","https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zX3EwbFdZb1RtQU45X0NUTUlGdkpJZGhHTUt1S1l0VGJORExjUkJNREZhSXhYNm1Cd1kyU0trbjJKc3dYVFU0b3pqcUdnSEREZlFtcngyb0lQdw?oc=5","2026-12-07T11:22:00.000Z","স্বাস্থ্য"],
+["প্রথম আলো","ডায়াবেটিসে কিডনি ক্ষতিগ্রস্ত হচ্ছে কি না, আগেভাগে বুঝবেন কীভাবে","https://www.prothomalo.com/lifestyle/health/ajwf1ffegp","2026-12-07T11:20:07.000Z","স্বাস্থ্য"],
+["Dhaka Tribune Bangla","স্মৃতিশক্তি বাড়াতে চীনাবাদাম? নতুন গবেষণা যা বলছে","https://news.google.com/rss/articles/CBMi2gRBVV95cUxNUnRqNG44SzA3UGdsQW0zQjJENXRJUzhfYmVJeUhvbkZRYm8yNEpQcXRQbDR3aXQtcEgzNFdDeXpTMFg3dEJnZlZHX28tMERpa1lpTW95eGpWQ3BWLUh3T1dXY1B0VVMxeGhZSTVpUE5JTjRvR0ZiTDJzUlJhcjEtQmw4a191QXZwVXhpbTJCc0hPYXFPZXdGTXVaMzNvS0txRmVXR1k4bF8zOFZTNFpjZzBTVmd3VWRTSmtiTVE2UTJkc0x2dFR2U0RURkhGMGkwRVNENlctTTJVM2tpZ214N285eXdpazFxUFZYazA0UWk4b0hGNU0zczIzdnJxUi1NeS0zZEk3ZElQMU1rRVJVMF9Jb2hXMWg2aXBrZ3V5OWd0TFJZbXN5UXFQNHFfWll6Yk9uTFF4MU5RS0ZKNkVaUHRBM3h2OUkyTVJKamZ1YXc2cVJlcUZPTnZ0YmRRYVZyZktyekYzaHVuWHpHbDhQRF9TeUxCVVJ3b3VaX1htQjllZklVb0w3MjlqSGNHeW52QWlPMTJFREFqYWg4U1NCa3hVY296UHppeXhoV0syV3lITEp3ZDRvcXR6R0RvNF94UlBFZnljUEdBd0ppdV9zOGJaVUNxQ0d4UldOOThVQ1ZuSEotUXdQV2ZQUG5yRjVQeDFoM296Y285ejlkTklramVXaWlDb29tczVuT0pjWV9wTkx3NGZRZ0RrbEJ2NjVDQXFJanVtLTEwVFREQ0Jfa1hWenZ2WUVVd1FqRU5uVWdBa0lsdnNRU21WV2dpYno1YzdfRnJIcnVGQdIB3wRBVV95cUxObXV5MkJTTVMxdmI0SGxMNjUtYnAtNlZwbGFfV2RTTUd1QlM1TkF6alJUa3dMc1ZmTEN1bDROTmJoRmtGNFgxbFIxN0QwWmNMYVF5QzRCbmc1YXAxbXNmd25IT3I3WTVBNjFPY09fMGx5a2dHZGRNR1FGU2hTYndtTGh6TjNKYk5GeU1Icl9pQl9lZG5rRnFnY3ZENHc3R01XVGk5aXh6eXRVM1Y4SklsSGpsNU9XUXRWZVVwQ295NkoxaEJWR3VZdzFuUW1heXc4WFd6U3RBRml0V01iUFhUcGtJMmdTSWpUSExKWEpiLTRHTXg5aEdxTUdwakx5ek9UQU45LUJ5cnk3VjVYWlVabzlIdnJxd2ZrZ0R5QUswWFZzcS1fZFl1M0ZDZ2w4dUI4TkhpdEwySnM3V09Mc0s1Z18xSE9qYktjcl9zSmxDMkQtUkJmVTRUYURsUG55c1ZfanZkd1VDdEZWZ2tzNFhWRkZyUndSTURIMzF0cWI1NU9EYm8weHlJUjQySjRiajdKVlBlek5TeXVObGw4ZVVTSHQ1OWZ4eTBWZGlNd3kyS04zZklZNy0yY1Z6aEYwNld6Zl9vZUp6cGQ5Nm01dnNlTGVGYTEtMjFRNGtkT0YzaVZmVkpDT3BaWXlxWldPcDhpWlFPZ0REZnBnSURvd1AyMW9CLUZrYkowTTZkT0l2SWNvQzJPVlIwQmVYWkRfMWlCZ2NZUTVMS3RaWVczUFlucmxKNHcyRHNnVWdfTFlKSG4wb3dmakpEUFFsS3E3U3JScHNMSlh4cFpJcVMyamNv?oc=5","2026-12-07T10:08:05.000Z","স্বাস্থ্য"],
+["- publichealth24.com","পরীক্ষায় ধরা পড়ছে না দুই ম্যালেরিয়া পরজীবী, নীরব সংক্রমণের শঙ্কা! -","https://news.google.com/rss/articles/CBMiyAJBVV95cUxOV2RwaUlGelNIdTlTaGZPYVlIVkVocXNITFJ6cmJDSlkzVHpYVWhHSnBZQW1oaThBbzlIX0FoYkhzaGNqak9LbzM0bkdLel9iRjRXWVVtaDNFUHFrMS1OcWc1SzZ5aXBUckJ5ejdxWlhGM3I2YmcxSmE4NHJqYzRYallfbXZnQi1IdzA1VFdJQXB3VlQ3YWJwNk1jSmUxeXhMWTZFOG1ubmdYZXJDYzF5RGQ2dW03b1RPTWE3S0hQZHhmQ2tfcVRxc3NreGVZQmhpMzZpb1ZCVmhUMzlkUklkQ25yWW1jc1U5YUJEN18zU0NUbkxtOXZDaC14c0RpUk1HZHNxbXB2V2t2UG1CQzJjWmxQUUt2YXFBYkl0TC16ZGhpUmRPRzlCWEw1YW1KWWhpTG5Bd0NYRFBXeWI3RENHVzV1Y1Q1X3No?oc=5","2026-12-07T05:37:00.000Z","স্বাস্থ্য"],
+["দ্য ডেইলি স্টার বাংলা","শীতে বাইকারদের জন্য পরামর্শ | শীতে বাইক নিয়ে বের হলে যে ৫ বিষয়ে সতর্ক থাকবেন","https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hYzVXN3M0ZDNkTW05WnhITGxJM2ZBTjZWZ1NMakNFQ1pPV2VrajNmb29Ya3NVemVJNTAyeTR1RlZ5RjNDZk41bnRkSmoyN05NMHpMUl9uZU5KZ2t4N2Q3b0hYQnR4RUE?oc=5","2026-12-06T12:15:58.000Z","স্বাস্থ্য"],
+["Channel i Online","বিশ্রামেও শ্বাসকষ্ট হতে পারে স্থূলতায়, কীভাবে চিনবেন ওএইচএস","https://news.google.com/rss/articles/CBMidkFVX3lxTE16TjFmLXo2ZFpWREU3cmk1dGVzOTYtVDQxLWhVUE0weFpGQWduQzF2Z29PNmRmNklnX2lYWEQxa0dvdWlTbnQ5cDk0Wk8tZ1NqQy12ZHZMeVFjY0RkcGdwT0tfT2JhOHZIUHlpUEJXV1BLSnpfN2c?oc=5","2026-12-06T10:27:51.000Z","স্বাস্থ্য"],
+["কালের কণ্ঠ","ঠাণ্ডা বাতাসে বাড়ছে অ্যাজমার ঝুঁকি, সতর্ক থাকতে চিকিৎসকের পরামর্শ","https://news.google.com/rss/articles/CBMicEFVX3lxTE9iUmY4ekxubktPanMwaXFaYmV6Q2xyb1RiSWlTUjA0dDQ4dzF3RnpVNW9YYkdHN2dDVlExbGZiSWpmTGM1M1dMVHBEYTVIQjRVd3ZmOURHdzRqVkhJbEtRSTk2R3hXWkpQTnBkOTFIUGk?oc=5","2026-12-06T09:57:52.000Z","স্বাস্থ্য"],
+["Shomoyer Alo","হুপিং কাশি : লক্ষণ, চিকিৎসা ও প্রতিরোধে যা জানা জরুরি","https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4X1l1NjJObkU2NjJWMnIzdndMUTVTcE1yc2p1UFRsNEZaQjRNT0FxTVVhcWNfTTcyRjQzNGVoMVd0T0lnTFhzal9hUmFfMEJ3?oc=5","2026-12-06T08:48:03.000Z","স্বাস্থ্য"],
+["Channel i Online","ইগুয়ানা প্রোটিনে ডেঙ্গু ভাইরাসের দুর্বলতা শনাক্ত | চ্যানেল আই অনলাইন","https://news.google.com/rss/articles/CBMid0FVX3lxTFAydzJoSDJrWkUyWkJPOWpNaXZuTWFmaFh5SkEtYmRidFhHREtGTnV6S0FNSVN1aUxEMHE1S2ExNk5nZnBOT1JZelZtZUZHLVhrWkNFN1h4YkVGQTIwZ1ZFaklBUEVNMXB1b0VvalNlX1picnlyWVAw?oc=5","2026-12-06T03:55:28.000Z","স্বাস্থ্য"],
+["Puber Kalom","ভারতে কেন বাড়ছে ভিটামিন-ডি ঘাটতি? জেনে নিন এর লক্ষণ ও প্রতিকার","https://news.google.com/rss/articles/CBMifkFVX3lxTE5PNWRkVTJMbEhfb09aVkpZS0x0aG5xTU9UMGxNVDRvZ3RaYUUxenFsVEdlYU1acHdIc2U1dzhTOUtIY2duM0NkRmtqMzd5cFR1V3FXZGxMYXhFU2tfa3FoYUFmQUFZTWp6Q3BoS2RKV21WV3l0NldIb3R3N0JuQQ?oc=5","2026-12-06T01:40:19.000Z","স্বাস্থ্য"],
+["Channel i Online","হিমায়িত বাদুড়ের ১৯ নমুনায় ভাইরাসের জিনচিহ্ন, যা জানা গেল","https://news.google.com/rss/articles/CBMidEFVX3lxTE51T0FzNGhPT3RDdzFQZDRDTGpXLUhaem5ucVNNTldHTUZVN2lzZlNRZVNEU0hHY3h2d1FlbTZQTU95aDVuUUVUWXR0QXJHb3lIMncwS0xqcnVIaE9xTDJmcERseGtySVZmXzNpTmFZaGk4VWR5?oc=5","2026-12-05T21:36:50.000Z","স্বাস্থ্য"],
+["Channel i Online","আমেরিকায় সিফিলিস সংক্রমণ বাড়ছেই, এক বছরে আক্রান্ত প্রায় ৩৬ লাখ","https://news.google.com/rss/articles/CBMiekFVX3lxTE9Yc1NqQ09OaGw4a3VTNnc2blY5V19sZ2NINUIyX01YSmktRWNCLW94cHlwM29CYlI5ZUk3MGdHM3JfczcwXzBkTVhrQU1na0ljcjVISmhVUjBTbmV1VU1UMnV2TVdBaGtaZU5pMkNsV01ERHE3NlVWN3ZB?oc=5","2026-12-05T18:58:48.000Z","স্বাস্থ্য"],
+["Amar Barta","ব্যক্তিত্ব গঠনে জিনের চেয়ে পরিবেশের প্রভাব বেশি, বলছে গবেষণা","https://news.google.com/rss/articles/CBMiTkFVX3lxTE1EWHdHVFFKbldKUGNodVhQc2xGalJ2VDdBVXN0SkZ2dTR3QlYtcnZPM3pGMWZMSlkyT0xNclhaZWhhcjc5SVVtRXZVdG5Rdw?oc=5","2026-12-04T16:37:17.000Z","স্বাস্থ্য"],
+["Channel i Online","উলবাকিয়া মশায় পাঁচ বছর ধরে ডেঙ্গু কমেছে ৭৭ শতাংশ","https://news.google.com/rss/articles/CBMifkFVX3lxTE5COHA2YURabVlaSDVLWE13YWNVMjVIQzUweldoWjJ3Y1lnUmlaSi1XdmFZMGZyRXRtNjZyajZrZldQekpfNmNwc0Q2d2t5bml6RkNWbTZ2d21jZkVvazJpZV9nUjVNbk1UQzVTVTVQR0pQN09maTBsOVJQUDl3UQ?oc=5","2026-12-04T12:57:37.000Z","স্বাস্থ্য"],
+["Jugantor","চিনির বিকল্প সুক্রালোজ কি স্বাস্থ্যের জন্য ঝুঁকিপূর্ণ?","https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vdENPS05uMHJUVG0tUWd4MU9nYXRDTDRQX0JFeVNtQnZHZmdzdm43RFhocllHaUVQNmhxUTRIcGZEZF9HWjAxUlJrc2dkVXdtc0FPYw?oc=5","2026-12-03T10:07:04.000Z","স্বাস্থ্য"],
+["BBC","কেএনএফ এর সাথে আলোচনা কীভাবে হচ্ছে, কী জানা যাচ্ছে","https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uN1FzeFVCcWUxdE1Md04tSXJaZGRYM015UG55bWpublJJY0ZuNVRfalZBbGVqQmxONzlyUkRmNU9Xc0JiQVZiX0t4N2NpZTI2cVdTQUdYYTJoYTJGNzZz0gFkQVVfeXFMT0ZvQnBpU095MzRtbndxc3lRM1Zydm1WNlpnS1FjNjZRUGQtNVBTdFlUWXJ5QjBNb3JMejJITmpEU00yU0h2SUpUMDhHaDJVa0NSS2hON3JRRWpKNF9wVlFhR0wyTg?oc=5","2026-12-07T10:47:06.000Z","ট্রেন্ডিং-বাংলাদেশ"],
+["The Daily Ittefaq","গঙ্গা পানি বণ্টন চুক্তি নবায়ন: বাংলাদেশের চিঠির জবাব দিল ভারত","https://news.google.com/rss/articles/CBMivgRBVV95cUxOWVZocTFYcklKSXN1T2ZHZzZYVFg0aTNTOWxDV2FRQngxVG1HdXJiRU01XzJJazM0NEJjOHJTcXlHdG1TYkJ0Qm9NbGNXbWdQbkZncHZ6TnBENFRiS25lS3lhQTgyNnRHT04weHN1ZmxSeDBmZ1ZiWWhRRDE2bEdNRzhMVXRka051aklQTDR4MkhLMUpBRjA1SHc3RjVoX2ZZajhmMWIwMXB2aTRyOGhCSG5FdmIwNjFfUGg0TzA2T1pYbDZLSW9URS1Zd2ZJNlFxR3RuZGJveVFka0pLNFF2NFVoMG1pV1VxbkxFRUlCbjd3ZlctODJsS2N5QnNlMHBfalBBS2lyZjVsNG5tQkJFZ3g3eDRaZE1wR0RWWVgzdV9TT3pjVlROc1dXcTVMa0F1N1JYQU9JVlNFRkZqc1psRm9ETUduMl93TDZuNHQtV2hxVXFodnlfNzV2Tmg5TXlUY2QzODJ0SmM1aEM5alVmTjJMbjVHUEhiTnY3OHdWVDBNb1lhQ05GVHoyME1tYldBaklwTW41M0s2SFlJMUl4bmNGaGtqZ214cm9vRGZjR3hWVWRJY3AxZXQ0ZTFpcGJyQ1g5R0hobXN5VDRJblhXQkNBWWxvRFRtVmdlMUVlb0t4RnE3emV4ZnFuZS1jdm5QVU04c04zd0lLUUlkNWZwajlicExqMGhLZ0N6czNldk56ZkVhVlZUSlE1Z3dQQjF5dW1YVWFVTFQ2bXloX0FDNjRBeXNDU0FqRmVQWERR0gHDBEFVX3lxTE1NamFHcGlpWDdkOGd4Q1BOcGE1MElEb0pUdWRNMTF3SGp5Y2piMll3dklrdDFWRjlIdXlXTWJKb2pfQ00yeTcwczY1UWlpUHByeXB0dUFXRlh5WGRYMWdDSXFlWDVfMjdEd0g0OVo2MzlNbEphdzhMamJiQlo3a1I3ZHl3SGdvcUxGbnN6Y21Qei1BbER5YVo4Tmk1dVZ5U2t0RjlHSEw2VlpDS0hOTTBWT2N3Vlg3Uzh1OWlfcmJLN2czR0Q0dzZxMHg2c2pZVElGS2FmY0dRWFAtTExTTHFzTlBrbkstMjlmM3JNMG1TV0NaVEZGOHJCdWdlLTBwc0pKZERDTHA0cTg1SmFQckxUQlIzeld6YjMyTWhjODRFVUNsekVRaW5CMzZFcGFFVmRYMVlSYnhTQkoxUENtWjJXaWR5cFRRX21nUGtaUU5CRGZ4cDFqTzFyZ2ZvVlJaUExBYWlPNEtyakpyVWpLQ2ZDVUdrTEoyU2ZGMTJhNXhiV2dfSUtUVTduS0JUczczQlI3WXlrR3pmWUxwRU5XNF9iTTY1OW5wU3Y1b3NYclpSaG10VGRfeF9OQ3FZckJrSlZEZEtEXzBoRDdhc1pybjhhXzF2QmR0bnp6TWZnME5OOWhCWXhsMTg1czUxMGNtbXMxODNBeUdrU1dVM3lfQ05BNFJlZzVrSTQyZmg5OVF2bzBXMDRPQWRCb0k2UjUtU1hpQ0M1Q3o1bjRhNVV5aWlyM2ZQNDkxbUhtWmpIRm5nX0FKZw?oc=5","2026-12-07T10:01:43.000Z","ট্রেন্ডিং-বাংলাদেশ"],
+["প্রথম আলো","গোপালগঞ্জে সড়কে টায়ার জ্বালিয়ে, গাছ ফেলে গাড়ি চলাচল বন্ধ করে দিয়েছে নিষিদ্ধ ছাত্রলীগ","https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBS2g0Tk5sTnhaQktHRTlxSkFRa1JmVm5XR3gyUWoza2JvaHZfOHBlcXdVempQN0xOejF2cGdTVEdmQkpIdC1mLXpRTmFleENSZERtbDdFZ2RYb2RDT1prbWlCQk84QjVJ0gF2QVVfeXFMUGtUb3RMXzNaZHFzQ0JyVFVBVU5XTWZlUi1MT1J5RW5tN3dDaGk5eVhIZ0hRU1hsQWhLaDIyNGFwcFl3N05xZEtRRFg4V0dPa1NCa0piQ1FRcEVWR2VVbjhScU9hZTVDMU83VC0xZFpSUnF3OUZSZw?oc=5","2026-12-07T08:04:11.000Z","ট্রেন্ডিং-বাংলাদেশ"],
+["কালের কণ্ঠ","২ বিভাগের জন্য বড় দুঃসংবাদ","https://news.google.com/rss/articles/CBMib0FVX3lxTE42R3B3dW5ta3pwVkJBRjhxUFhsWEFFeHpMamhaN2ZycVVobFRzMTBYdnZQV2tlclpGMXduN3FSeTZ0U3QtZVM4M3F4NllyaUVuTElyeV9FeDZhRDJJTWtpUmUtYjdMVDdFT0V6OEpjcw?oc=5","2026-12-07T07:12:33.000Z","ট্রেন্ডিং-বাংলাদেশ"],
+["কালের কণ্ঠ","ফজলুর রহমান হয়তো বিএনপি থেকে পদত্যাগ করে আ. লীগের দায়িত্ব নেবেন","https://news.google.com/rss/articles/CBMidEFVX3lxTE9TY3psaENHNkFtSlR3V28tZjh5ekVNejFIc1NDejZXVmhVZC1KcjFXTXVXOUhJNGZOcWNtSktsazJZMkc4ekp3SU5iNTQzTkpmM0cxQmRGRk9KcWxPcU5mcFBEMklmYmxGT01yVHV3MGlOdHdx?oc=5","2026-12-07T06:52:43.000Z","ট্রেন্ডিং-বাংলাদেশ"],
+["Banglanews24","ইউপি নির্বাচনের আইনশৃঙ্খলা বৈঠক চলছে","https://news.google.com/rss/articles/CBMie0FVX3lxTE5GejkySFd5bUZ3UUdld3pCOWNHTktSaDNWNXVsZnZNeXhpWVVSbS1BaWt4QzY0NXhJclFJczlwRlp2WXViVU5wSV91YlhZZUZTVTZCMVNKQ2hhRDgzSC1qMm9hRmYxenlGeXRIWWpVVy1EUXJoTllfZTJMUQ?oc=5","2026-12-07T05:39:41.000Z","ট্রেন্ডিং-বাংলাদেশ"],
+["BBC","শেখ হাসিনার দেশে ফেরার প্রশ্নে ভারতের সাথে সমঝোতায় যেতে চায় না বিএনপি সরকার","https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DQnE1VnByNktxUlBReUtpLU1oRnZVRjN5LUNOZmlPa1d5Rnl1Mld1bTNVamozd19xcXJ2UnJsbE9STk1QQjVKSU0tcHltUWZOOFEtWFl0ZV9OX1F5RGVz0gFkQVVfeXFMTXpUazBuWkNtMmtJWm45VVQxTGFFa1JWZkdLSzAyQklKdmJ2ZDZwOXFhYTQ5MkFlTjBEemtTeUJBUDBQNmZSdU5TMUFzRm9TWFMwNHRQMWxwQ0NWajRSaTU3VVFuSA?oc=5","2026-12-07T05:37:48.000Z","ট্রেন্ডিং-বাংলাদেশ"],
+["Bangla Tribune","রাষ্ট্রপতি কুচকাওয়াজে যোগ দিতে চট্টগ্রামে পৌঁছেছেন প্রধানমন্ত্রী","https://news.google.com/rss/articles/CBMi_ARBVV95cUxNLU5rbXNPWXhuMm92Nzl0RFJabXhXWkNtQ3VDbExaZXJ1dW4zZnhrd09tMHZTSXkzT0lET19TdWZvX1ZSZFVITWlBamZJNEt5Wk9HNXBBLU1uQS11d2Faa2JGZDVUZ1NtX2phaE1YSmxPcGFRV0dDd2NaQ1llajFRQzNqeUhBOVp3bFRtVEtXTTJpb0VGVElXMDdCNEpMY0w1SVNDS1dIUlYtS1EtakhwRGthcHhQWl9jTXhOM0Q1Sm15cEdwY2YxY1E5WkdkZWRhbjhzU0w3ZW5TYXV3RVZEUEhkSkNKS0JNbjJaTnBJRTBtSUdPcFRHVVhyRDZiS3dFYWdjSEgwUjZKUHdHZHRoR3kxVFNUTmhpNzAtSnBFbGdweFpHY0lfNkliM09zUHdFOHU3cnBDZ3JBVFhZYkFiZTFqaVZIQ0t6MVpXMzBraXhnVF9vTFpsMmVOY3REWDJ2bEZudGdlb2l5V2J6UEVCN0RUSGx1R2FxcW8wYkdCRTBqWW1Eb1FkZGZqV2tnMUxhZWc0U3pHU1dreUJVX1ZTM2Fob3VjQjdiQ1BNb1gwVkdwZzMxdHFVU3EzMTdJck1jWHliNi03TXJFbGtwanp2UlhYU19DQV91aDRScVVZRmNHWDhhbmhCNVExNi1GNnB3Y1M1dUczNHlCY0ItdUozV1o5VFc3ZGZ2WU1CVU9KUnVlMXdabmhkU0tEOUhyRDVOSlJNNEcxSUlIc21odE04OXZpckZlaEx4aC1pYXc0RFFyRTVHOWJKenQ5UGNCNmhVaVAxYVBBNDV2cmNqY2JzczZVQ2NlZFRHUGkwTWV6bE5FYVVfYU53blZpZzXSAYIFQVVfeXFMTlNINFhidnhJZG5Dd0lmODZkSEtkV1U4YktVRVN6VS1ZWGZJZnJibnFfdy1SOE5JM1I3Z0FCRUVnSWNobW42YU0xaWFxYkZQRUZCci1UVTdTYWxFRHFMTjJXNGF6NFZQb0JoWGd2akRoUGs5TEF6eVdOSXNSV3ZCTm9TVGhwQkhIZC1HY1dxWUJFVlY5cmFsUG51MkcyVWlady1mM2VYLXhkYm5WS29rZW1qWDJoenBEVDQ3NFRYakptLUhoVWhnWEh3SFB2TUxja200cnlnd05aMVQ4TFNHVE5XUkptMlBjNExHZnVQSTJyZjN6d3JqU0VGd3NWanRILVNjZ3JDY1RfeTV0TFRzVVhURlJ2Si1WZkNPTU9adTdXN0VmT1BuQXcwQjlxZ1FBc1VMaHE5MWNIQzhTbk5ibzN0M2R3SWhsa1ozR3BCdEFIWjRXNXIwUktNaU9QVDE4Y2d3Nk1oOFd1SzZCaFhIVGJhMHNCZnpvak9VaEdCLTVpQkcwcmkwZ1lsUUdSemNrSmM3Q1dPVTFqM1I1QnZ0cW1IYjZsWTV5NTBkRy1vbU13dDJ5ZUxKcUpJYzJKdnpFeUoyZElBOVpQN1dDUEJkZ1hNN1oya2dtVWtMZVNGZElSLXN5aU56cmxFb3VmYV9CV2VsM1BOVms5emNNc2tvTWZ1Y1FadTZBRlpfU1pYa0dyQkhnT3MweUN4Z2tjMGdtNy1NVVNuTGgtUWN3UGpVeWhVbUhGS2U5WmRVMFJyUzdmSi0yQVBmLU5VcXFRQ0xQNVZSVFpYQlQwYkZwMzFqMFNkV0M0X241b3hFX3BtRXFfWFJKWWNXaXc2aW1YNWZ5Y0p3?oc=5","2026-12-07T05:05:47.000Z","ট্রেন্ডিং-বাংলাদেশ"],
+["SAMAKAL","ভারতের নতুন বিলের অভিসন্ধি কী","https://news.google.com/rss/articles/CBMihwNBVV95cUxNaS1vQlBoYzJqS0xKVEU3VWlXOW1xOFNXSU5jWHc3RUo2eW9ueEhzbVMtd3N3YlFWUzBOb3ZqN0tuZ3NtWjhIZ3JJcW9uUHM2ei0ycDhfOU5yX1RNV3lPc2ptcnZPSnJoZ3ozMGVHaEJDVmlhZTlUbXRvdFhkN05xS0dHdW9DODNacGRwY2M5UmhQYzlHNk1uOV9QbGVrSFNNcnVzd3NJMk5kb0YtMXZObGZFUk8tY0hoWDhnTUs1UU1RMjdESExtekU2UTlmZi1KYnpoa3BodEJ5NWw1Q1Q2c1VxYS1UenNWbXU1enltd3NSd3pzMW15eTE3NXNWR1otMkR5dzhHN2JTbjZ0b21ZbUh3U0Jrc2pnUi0wS0dMWnVUOXVMUDJ0WTFzZE5DdVVyUDk4NVIxWF8yM01aTDZBWE5Sb1pmN043eFVnYzJUSlBVTVFKSGdzTTBVYUQtSUtNbFpFb1FHM1E0WVpUaFVPUnRrX2p4TTFaR1lPNUMtQl9nRWhvVDBn?oc=5","2026-12-07T04:23:00.000Z","ট্রেন্ডিং-বাংলাদেশ"],
+["Jugantor","বাংলাদেশ নিয়ে ফের আপত্তিকর মন্তব্য শুভেন্দুর","https://news.google.com/rss/articles/CBMiWEFVX3lxTE02M0Y4bDdRM01kc3A3a2dnQXBVbEFQdWhKMU5fcVFuWUtUVEFkcVpGNlJpYjBfdDM0QzlVS19RNUo1N3lGeUxyRWU3NEFyckI1WnJjUTF1OWE?oc=5","2026-12-06T18:00:00.000Z","ট্রেন্ডিং-বাংলাদেশ"],
+["প্রথম আলো","ইরানে হামলা চালানোর বিকল্প খোলা রাখছেন ইসরায়েলের সম্ভাব্য নতুন প্রধানমন্ত্রী আইজেনকট","https://www.prothomalo.com/world/middle-east/zhnh65xfgx","2026-12-07T12:56:10.000Z","ট্রেন্ডিং-আন্তর্জাতিক"],
+["প্রথম আলো","ইরানের সঙ্গে সম্পর্ক জোরদার করতে চায় সৌদি আরব, তবে...","https://www.prothomalo.com/world/asia/gh4zg1xwm0","2026-12-07T12:55:28.000Z","ট্রেন্ডিং-আন্তর্জাতিক"],
+["চ্যানেল আই","থাইল্যান্ডের পার্লামেন্টে প্রধানমন্ত্রীর বিরুদ্ধে অনাস্থা প্রস্তাব নিয়ে বিতর্ক শুরু","https://www.channelionline.com/thailand-parliament-debates-no-confidence-motion-against/","2026-12-07T12:26:28.000Z","ট্রেন্ডিং-আন্তর্জাতিক"],
+["প্রথম আলো","আরেকটি মার্কিন বিমান থেকে ভুলবশত হামলায় হরমুজে এফ-১৬ যুদ্ধিবমান বিধ্বস্ত: সেন্টকম","https://www.prothomalo.com/world/usa/bdmxcanbbj","2026-12-07T12:16:30.000Z","ট্রেন্ডিং-আন্তর্জাতিক"],
+["প্রথম আলো","নেতানিয়াহুর রাজনৈতিক জীবন কি শেষ হয়ে গেল, কী বলছেন বিশ্লেষকেরা","https://www.prothomalo.com/world/middle-east/0yn6z0vm5p","2026-12-07T12:00:00.000Z","ট্রেন্ডিং-আন্তর্জাতিক"],
+["চ্যানেল আই","রটারডাম বন্দরে হাইড্রোজেন পাইপলাইনে আগুন","https://www.channelionline.com/rotterdam-hydrogen-pipeline-port-fire/","2026-12-07T11:48:34.000Z","ট্রেন্ডিং-আন্তর্জাতিক"],
+["প্রথম আলো","নেতানিয়াহুকে সরিয়ে ইসরায়েলে সরকার গঠনের ঘোষণা আইজেনকটের","https://www.prothomalo.com/video/international/g3jv5qokii","2026-12-07T11:23:07.000Z","ট্রেন্ডিং-আন্তর্জাতিক"],
+["DW বাংলা","নেতানিয়াহুর বিদায়ের সম্ভাবনা বাড়িয়ে আইজেনকটের সরকার গঠনের ঘোষণা","https://www.dw.com/bn/নেতানিয়াহুর-বিদায়ের-সম্ভাবনা-বাড়িয়ে-আইজেনকটের-সরকার-গঠনের-ঘোষণা/a-80157482?maca=ben-rss-ben-all-3197-rdf","2026-12-07T11:21:00.000Z","ট্রেন্ডিং-আন্তর্জাতিক"],
+["প্রথম আলো","গুজরাটের সংঘবদ্ধ ধর্ষণের শিকার বিলকিসের আবেদন শুনবেন সুপ্রিম কোর্ট","https://www.prothomalo.com/world/india/l8apziioiv","2026-12-07T11:15:08.000Z","ট্রেন্ডিং-আন্তর্জাতিক"]
+];
+var KEY="onlinenewspaper_state_v1";
+function toPaper(a){return{id:a[0],nameBn:a[1],nameEn:a[2],url:a[3],cat:a[4],lang:a[5],color:a[6],featured:!!a[7],hidden:false};}
+function loadState(){
+  try{var s=JSON.parse(localStorage.getItem(KEY)||"null");if(s&&s.papers&&s.papers.length){if(s.headlines&&s.headlines.length&&!s.headlines[0].section){s.headlines=DEFAULT_HEADLINES.map(function(h){return{source:h[0],title:h[1],url:h[2],publishedAt:h[3],section:h[4]||"সর্বশেষ"};});s.headlinesFetchedAt="2026-12-07T13:06:08.600Z";}return s;}}catch(e){}
+  return{papers:DEFAULT_PAPERS.map(toPaper),favs:{},clicks:{},lastClicked:{},headlines:DEFAULT_HEADLINES.map(function(h,i){return{source:h[0],title:h[1],url:h[2],publishedAt:h[3],section:h[4]||"সর্বশেষ"}}),headlinesFetchedAt:"2026-12-07T13:06:08.600Z"};
+}
+var S=loadState();
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+var view="home",category=-1,mgmtSearch="",editId=null,confirmDeleteId=null,confirmClear=false;
+var HSECTIONS=["সর্বশেষ","বাংলাদেশ","আন্তর্জাতিক","খেলাধুলা","বিনোদন","বিজনেস ও বিজ্ঞান","স্বাস্থ্য","ট্রেন্ডিং-বাংলাদেশ","ট্রেন্ডিং-আন্তর্জাতিক"];
+var hsection="সর্বশেষ";
+function bn(n){return Number(n).toLocaleString("bn-BD");}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
+function domainOf(u){try{return new URL(u).hostname.replace(/^www\./,"");}catch(e){return u;}}
+function rel(iso){if(!iso)return"";var d=Date.now()-new Date(iso).getTime();var m=Math.floor(d/60000);if(m<1)return"এইমাত্র";if(m<60)return bn(m)+" মিনিট আগে";var h=Math.floor(m/60);if(h<24)return bn(h)+" ঘণ্টা আগে";return bn(Math.floor(h/24))+" দিন আগে";}
+function openUrl(url){
+  if(window.Capacitor&&Capacitor.Plugins&&Capacitor.Plugins.Browser){Capacitor.Plugins.Browser.open({url:url});return;}
+  window.open(url,"_blank");
+}
+function toast(msg){var t=document.getElementById("toast");t.textContent=msg;t.style.display="block";clearTimeout(t._h);t._h=setTimeout(function(){t.style.display="none";},2600);}
+function visible(){return S.papers.filter(function(p){return!p.hidden;});}
+function recordClick(p){S.clicks[p.id]=(S.clicks[p.id]||0)+1;S.lastClicked[p.id]=new Date().toISOString();save();}
+function cardHTML(p,large){
+  var fav=S.favs[p.id]?"on":"";
+  return '<article class="card" style="border-top:5px solid '+p.color+'">'
+  +'<button type="button" class="fav '+fav+'" data-fav="'+p.id+'" aria-label="পছন্দের তালিকা">♥</button>'
+  +'<a class="logo" href="javascript:void(0)" data-open="'+p.id+'">'
+  +'<span class="nm" style="color:'+p.color+';font-size:'+(large?"24px":"20px")+'">'+esc(p.nameBn)+'</span>'
+  +'<span class="en">'+esc(p.nameEn)+'</span>'
+  +'<span class="dom">'+esc(domainOf(p.url))+' ↗</span>'
+  +'<span class="meta">'+esc(CATS[p.cat])+' · '+esc(p.lang)+((S.clicks[p.id]||0)>0?' · '+bn(S.clicks[p.id])+' বার পড়েছেন':'')+'</span>'
+  +'</a></article>';
+}
+function headlineHTML(h){
+  return '<a href="javascript:void(0)" data-headline="'+esc(h.url)+'"><span class="src">'+esc(h.source)+'</span>'+(h.publishedAt?'<span class="tm">'+rel(h.publishedAt)+'</span>':'')+'<span class="ti">'+esc(h.title)+'</span></a>';
+}
+function renderTicker(){
+  var items=S.headlines.slice(0,12);if(!items.length){document.getElementById("ticker").innerHTML="";return;}
+  var html=items.map(function(h){return '<span><b>'+esc(h.source)+'</b>'+esc(h.title)+'</span>';}).join("");
+  document.getElementById("ticker").innerHTML=html+html;
+}
+function renderHome(){
+  var q=document.getElementById("searchInput").value.trim().toLowerCase();
+  var vis=visible();
+  var filtered=vis.filter(function(p){
+    if(category>=0&&p.cat!==category)return false;
+    if(!q)return true;
+    return p.nameBn.toLowerCase().indexOf(q)>=0||p.nameEn.toLowerCase().indexOf(q)>=0||domainOf(p.url).toLowerCase().indexOf(q)>=0;
+  });
+  var h='';
+  if(!q&&category<0&&S.headlines.length){
+    var latest=S.headlines.filter(function(x){return x.section==="সর্বশেষ";}).slice(0,6);
+    h+='<section class="tophead"><h2>📈 সর্বশেষ শিরোনাম <span class="cnt">'+bn(S.headlines.length)+'টি</span><button type="button" class="btn ghost" style="margin-left:auto;padding:6px 14px;font-size:12px" data-goto="headlines">সব শিরোনাম ›</button></h2><div class="hlist">'+latest.map(headlineHTML).join("")+'</div><p class="note" style="margin-top:10px">শিরোনাম আপডেট: '+(S.headlinesFetchedAt?rel(S.headlinesFetchedAt):"")+' · <a href="javascript:void(0)" data-hsec="ট্রেন্ডিং-বাংলাদেশ" style="color:#facc15;font-weight:700">🔥 ট্রেন্ডিং শিরোনাম দেখুন ›</a></p></section>';
+  }
+  h+='<div class="chips">';
+  var cats=[-1].concat([0,1,2,3,4,5]);
+  cats.forEach(function(c){
+    var n=c<0?vis.length:vis.filter(function(p){return p.cat===c;}).length;
+    h+='<button type="button" class="chip'+(category===c?' on':'')+'" data-cat="'+c+'">'+(c<0?'সব পত্রিকা':CATS[c])+'<i>'+bn(n)+'</i></button>';
+  });
+  h+='</div>';
+  if(q)h+='<p class="note">“'+esc(document.getElementById("searchInput").value.trim())+'” খুঁজে '+bn(filtered.length)+'টি পত্রিকা পাওয়া গেছে</p>';
+  if(!filtered.length){
+    h+='<div class="empty"><div class="big">🔍</div><p>কোনো পত্রিকা পাওয়া যায়নি</p><span>অন্য নামে খুঁজুন।</span></div>';
+  }else{
+    if(category<0&&!q){
+      var feat=filtered.filter(function(p){return p.featured;});
+      if(feat.length){h+='<section class="sec"><h2>⭐ জনপ্রিয় পত্রিকা</h2><div class="grid">'+feat.map(function(p){return cardHTML(p,true);}).join("")+'</div></section>';}
+      var rec=vis.filter(function(p){return S.lastClicked[p.id];}).sort(function(a,b){return new Date(S.lastClicked[b.id])-new Date(S.lastClicked[a.id]);}).slice(0,8);
+      if(rec.length){
+        h+='<section class="sec"><h2>🕐 সাম্প্রতিক পড়া</h2><div class="recent">'+rec.map(function(p){return '<a href="javascript:void(0)" data-open="'+p.id+'"><span class="dot" style="background:'+p.color+'">'+esc(p.nameBn.charAt(0))+'</span>'+esc(p.nameBn)+' ↗</a>';}).join("")+'</div></section>';
+      }
+    }
+    var catsToShow=category>=0?[category]:[0,1,2,3,4,5];
+    catsToShow.forEach(function(c){
+      var inCat=filtered.filter(function(p){return p.cat===c;});
+      if(!inCat.length)return;
+      h+='<section class="sec"><h2>▦ '+CATS[c]+' <span class="cnt">'+bn(inCat.length)+'টি</span></h2><div class="grid">'+inCat.map(function(p){return cardHTML(p,false);}).join("")+'</div></section>';
+    });
+  }
+  document.getElementById("main").innerHTML=h;
+}
+function renderHeadlines(){
+  var counts={};HSECTIONS.forEach(function(s){counts[s]=0;});S.headlines.forEach(function(x){if(counts[x.section]!==undefined)counts[x.section]++;});
+  var list=S.headlines.filter(function(x){return x.section===hsection;});
+  var isTrend=hsection.indexOf("ট্রেন্ডিং")===0;
+  var h='<section class="sec"><h2>📈 শিরোনাম <span class="cnt">'+bn(S.headlines.length)+'টি</span></h2>';
+  if(S.headlinesFetchedAt)h+='<p class="note">শেষ আপডেট: '+rel(S.headlinesFetchedAt)+' - শিরোনামে ক্লিক করলে মূল খবর খুলবে</p>';
+  h+='<div class="hsec">'+HSECTIONS.map(function(s){return '<button type="button" data-hsec="'+s+'" class="'+(hsection===s?'on':'')+'">'+(s.indexOf("ট্রেন্ডিং")===0?'🔥 ':'')+s+' <span style="font-size:11px;opacity:.8">('+bn(counts[s]||0)+')</span></button>';}).join("")+'</div>';
+  if(isTrend)h+='<p class="trendnote">🔥 '+hsection+' - আজকের সবচেয়ে আলোচিত খবর। ২৪ ঘণ্টা থাকবে, প্রতি ঘণ্টায় আপডেট হয়।'+(hsection==="ট্রেন্ডিং-বাংলাদেশ"?' শুধু বাংলাদেশের খবর।':'')+'</p>';
+  h+='<div style="margin-top:12px"><button type="button" class="btn" id="refreshBtn2">↻ রিফ্রেশ করুন</button></div>';
+  if(!list.length){h+='<div class="empty"><div class="big">📰</div><p>এই বিভাগে এখনো শিরোনাম আসেনি</p><span>রিফ্রেশ বোতামে ক্লিক করে সর্বশেষ শিরোনাম আনুন।</span></div>';}
+  else{h+='<div class="hlist">'+list.map(headlineHTML).join("")+'</div>';}
+  h+='</section>';
+  document.getElementById("main").innerHTML=h;
+  var b=document.getElementById("refreshBtn2");if(b)b.onclick=function(){refreshHeadlines();};
+}
+function renderFavorites(){
+  var vis=visible();var favs=vis.filter(function(p){return S.favs[p.id];});
+  var most=vis.filter(function(p){return(S.clicks[p.id]||0)>0;}).sort(function(a,b){return(S.clicks[b.id]||0)-(S.clicks[a.id]||0);}).slice(0,5);
+  var h='<section class="sec"><h2>❤️ আমার পছন্দের পত্রিকা <span class="cnt">'+bn(favs.length)+'টি</span></h2>';
+  if(!favs.length){h+='<div class="empty"><div class="big">❤️</div><p>এখনো পছন্দের পত্রিকা নেই</p><span>যেকোনো পত্রিকার কার্ডে হার্ট চিহ্নে ক্লিক করলে তা এখানে থাকবে।</span><div style="margin-top:16px"><button type="button" class="btn" data-goto="home">পত্রিকা দেখুন</button></div></div>';}
+  else{h+='<div class="grid">'+favs.map(function(p){return cardHTML(p,false);}).join("")+'</div>';}
+  if(most.length){
+    h+='<div class="sec"><h2>📊 সবচেয়ে বেশি পড়া</h2><ol style="list-style:none;margin-top:12px">';
+    most.forEach(function(p,i){
+      h+='<li style="margin-top:8px"><a href="javascript:void(0)" data-open="'+p.id+'" style="display:flex;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--border);border-top:4px solid '+p.color+';border-radius:16px;padding:12px 16px;text-decoration:none;color:var(--text)"><span style="width:32px;height:32px;border-radius:50%;background:#facc15;color:#3b0764;display:flex;align-items:center;justify-content:center;font-weight:700">'+bn(i+1)+'</span><b style="color:'+p.color+';font-size:17px">'+esc(p.nameBn)+'</b><span style="margin-left:auto;font-size:13px;color:var(--dim)">'+bn(S.clicks[p.id])+' বার খোলা হয়েছে</span></a></li>';
+    });
+    h+='</ol></div>';
+  }
+  h+='</section>';
+  document.getElementById("main").innerHTML=h;
+}
+function renderManagement(){
+  var total=S.papers.length, hidden=S.papers.filter(function(p){return p.hidden;}).length;
+  var favN=Object.keys(S.favs).filter(function(k){return S.favs[k];}).length;
+  var clicks=0;Object.keys(S.clicks).forEach(function(k){clicks+=S.clicks[k];});
+  var h='<div style="margin-top:16px"><button type="button" class="btn ghost" id="backToAppBtn">← অ্যাপে ফিরুন</button></div><div class="mgmt-hero"><h2>⚙️ ম্যানেজমেন্ট সিস্টেম</h2><p>পত্রিকা যোগ, সম্পাদনা, লুকানো, সাজানো ও হিসাব - সব এখান থেকে নিয়ন্ত্রণ করুন।</p><div class="stats">'
+  +[['মোট পত্রিকা',total],['দেখানো হচ্ছে',total-hidden],['লুকানো',hidden],['পছন্দের',favN],['মোট ক্লিক',clicks],['শিরোনাম',S.headlines.length]].map(function(s){return '<div class="stat"><b>'+bn(s[1])+'</b><span>'+s[0]+'</span></div>';}).join("")
+  +'</div></div>';
+  h+='<div class="rowbtns"><button type="button" class="btn" id="addPaperBtn">＋ নতুন পত্রিকা যোগ করুন</button>'
+  +'<button type="button" class="btn ghost" id="refreshBtn3">↻ শিরোনাম রিফ্রেশ'+(S.headlinesFetchedAt?' ('+rel(S.headlinesFetchedAt)+')':'')+'</button>'
+  +'<button type="button" class="btn ghost" id="restoreBtn">⟲ ডিফল্ট পত্রিকা ফিরিয়ে আনুন</button>'
+  +(confirmClear?'<span style="display:flex;align-items:center;gap:8px;background:#fef2f2;border-radius:999px;padding:6px 12px"><b style="font-size:13px;color:#b91c1c">হিসাব মুছবেন?</b><button type="button" class="btn" style="background:#dc2626;padding:6px 14px" id="clearYes">হ্যাঁ, মুছুন</button><button type="button" class="btn ghost" style="padding:6px 14px" id="clearNo">বাতিল</button></span>':'<button type="button" class="btn ghost" id="clearBtn">🗑 পড়ার হিসাব মুছুন</button>')
+  +'</div>';
+  if(editId!==null){
+    var f=editId===0?{id:0,nameBn:"",nameEn:"",url:"",cat:0,lang:"বাংলা",color:"#7c3aed",featured:false}:S.papers.filter(function(p){return p.id===editId;})[0];
+    if(f){
+      h+='<form class="form" id="paperForm" style="border-top-color:'+f.color+'"><h3>'+(f.id?'পত্রিকা সম্পাদনা করুন':'নতুন পত্রিকা যোগ করুন')+'</h3><div class="f2">'
+      +'<label>বাংলা নাম *<input type="text" id="fNameBn" value="'+esc(f.nameBn)+'" placeholder="যেমন: প্রথম আলো"></label>'
+      +'<label>ইংরেজি নাম *<input type="text" id="fNameEn" value="'+esc(f.nameEn)+'" placeholder="যেমন: Prothom Alo"></label>'
+      +'<label style="grid-column:1/-1">অফিসিয়াল ওয়েবসাইট লিংক *<input type="url" id="fUrl" value="'+esc(f.url)+'" placeholder="যেমন: https://www.example.com"></label>'
+      +'<label>বিভাগ *<select id="fCat">'+CATS.map(function(c,i){return '<option value="'+i+'"'+(f.cat===i?' selected':'')+'>'+c+'</option>';}).join("")+'</select></label>'
+      +'<label>ভাষা<select id="fLang">'+["বাংলা","English","বাংলা + English"].map(function(l){return '<option'+(f.lang===l?' selected':'')+'>'+l+'</option>';}).join("")+'</select></label>'
+      +'<label>লোগোর রঙ <span style="display:flex;gap:10px;align-items:center;margin-top:6px"><input type="color" id="fColor" value="'+f.color+'" style="width:56px;height:40px;border:1px solid var(--border);border-radius:8px;background:none;padding:2px"><b id="fColorPreview" style="font-size:20px;color:'+f.color+'">'+(esc(f.nameBn)||'পত্রিকার নাম')+'</b></span></label>'
+      +'<label style="display:flex;align-items:center;gap:10px;padding-top:8px"><input type="checkbox" id="fFeat" style="width:20px;height:20px;accent-color:#db2777"'+(f.featured?' checked':'')+'> জনপ্রিয় পত্রিকা হিসেবে উপরে দেখান</label>'
+      +'</div><p class="err" id="fErr" style="display:none"></p><div class="fbtns"><button type="submit" class="btn">সংরক্ষণ করুন</button><button type="button" class="btn ghost" id="fCancel">বাতিল</button></div></form>';
+    }
+  }
+  h+='<label class="search" style="margin-top:20px"><span>🔍</span><input id="mgmtSearchInput" type="text" placeholder="ম্যানেজমেন্টে পত্রিকা খুঁজুন…" value="'+esc(mgmtSearch)+'"></label>';
+  var q=mgmtSearch.trim().toLowerCase();
+  var list=S.papers.filter(function(p){return !q||p.nameBn.toLowerCase().indexOf(q)>=0||p.nameEn.toLowerCase().indexOf(q)>=0||CATS[p.cat].toLowerCase().indexOf(q)>=0;});
+  h+='<p class="note">'+bn(list.length)+'টি পত্রিকা'+(mgmtSearch?' (“'+esc(mgmtSearch)+'” অনুযায়ী)':'')+'</p>';
+  h+='<ul class="mlist">'+list.map(function(p){
+    var s='<li style="border-top:4px solid '+p.color+';'+(p.hidden?'opacity:.55':'')+'"><div><span class="t" style="color:'+p.color+'">'+esc(p.nameBn)+'</span> '
+    +(p.featured?'<span class="badge y">জনপ্রিয়</span> ':'')+(p.hidden?'<span class="badge g">লুকানো</span> ':'')
+    +'<div class="m">'+esc(CATS[p.cat])+' · '+esc(domainOf(p.url))+' · '+bn(S.clicks[p.id]||0)+' ক্লিক</div></div>';
+    if(confirmDeleteId===p.id){
+      s+='<div class="acts"><b style="font-size:13px;color:#b91c1c">“'+esc(p.nameBn)+'” মুছে ফেলবেন?</b><button type="button" data-del-yes="'+p.id+'" style="background:#dc2626;color:#fff">হ্যাঁ, মুছুন</button><button type="button" data-del-no>বাতিল</button></div>';
+    }else{
+      s+='<div class="acts"><button type="button" data-edit="'+p.id+'">✏️ সম্পাদনা</button><button type="button" data-hide="'+p.id+'">'+(p.hidden?'👁 দেখান':'🙈 লুকান')+'</button><button type="button" data-move="'+p.id+'|up">↑ উপরে</button><button type="button" data-move="'+p.id+'|down">↓ নিচে</button><button type="button" class="danger" data-del="'+p.id+'">🗑 মুছুন</button></div>';
+    }
+    return s+'</li>';
+  }).join("")+'</ul>';
+  if(!list.length)h+='<p class="empty">এই নামে কোনো পত্রিকা নেই।</p>';
+  document.getElementById("main").innerHTML=h;
+  var bb=document.getElementById("backToAppBtn");if(bb)bb.onclick=function(){window.location.hash="";view="home";render();window.scrollTo({top:0});};
+  document.getElementById("addPaperBtn").onclick=function(){editId=0;confirmDeleteId=null;render();window.scrollTo({top:0,behavior:"smooth"});};
+  document.getElementById("refreshBtn3").onclick=function(){refreshHeadlines();};
+  document.getElementById("restoreBtn").onclick=function(){
+    var have={};S.papers.forEach(function(p){have[p.id]=1;});var added=0;
+    DEFAULT_PAPERS.forEach(function(a){if(!have[a[0]]){S.papers.push(toPaper(a));added++;}});
+    S.papers.sort(function(a,b){return a.id-b.id;});save();render();
+    toast(added>0?bn(added)+'টি ডিফল্ট পত্রিকা ফিরিয়ে আনা হয়েছে।':'সব ডিফল্ট পত্রিকা ইতিমধ্যে আছে।');
+  };
+  var cb=document.getElementById("clearBtn");if(cb)cb.onclick=function(){confirmClear=true;render();};
+  var cy=document.getElementById("clearYes");if(cy)cy.onclick=function(){S.clicks={};S.lastClicked={};confirmClear=false;save();render();toast("পড়ার হিসাব মুছে ফেলা হয়েছে।");};
+  var cn=document.getElementById("clearNo");if(cn)cn.onclick=function(){confirmClear=false;render();};
+  var mi=document.getElementById("mgmtSearchInput");if(mi)mi.oninput=function(){mgmtSearch=mi.value;var pos=mi.selectionStart;render();var n=document.getElementById("mgmtSearchInput");if(n){n.focus();n.setSelectionRange(pos,pos);}};
+  var form=document.getElementById("paperForm");
+  if(form){
+    var col=document.getElementById("fColor"),prev=document.getElementById("fColorPreview"),nb=document.getElementById("fNameBn");
+    if(col)col.oninput=function(){form.style.borderTopColor=col.value;prev.style.color=col.value;};
+    if(nb)nb.oninput=function(){prev.textContent=nb.value||"পত্রিকার নাম";};
+    document.getElementById("fCancel").onclick=function(){editId=null;render();};
+    form.onsubmit=function(e){
+      e.preventDefault();
+      var err=document.getElementById("fErr");
+      function fail(m){err.textContent=m;err.style.display="block";}
+      var nameBn=document.getElementById("fNameBn").value.trim();
+      var nameEn=document.getElementById("fNameEn").value.trim();
+      var url=document.getElementById("fUrl").value.trim();
+      var cat=parseInt(document.getElementById("fCat").value,10);
+      var lang=document.getElementById("fLang").value;
+      var color=document.getElementById("fColor").value;
+      var feat=document.getElementById("fFeat").checked;
+      if(!nameBn)return fail("পত্রিকার বাংলা নাম লিখুন।");
+      if(!nameEn)return fail("পত্রিকার ইংরেজি নাম লিখুন।");
+      if(!url||url.indexOf(".")<0)return fail("সঠিক ওয়েবসাইট লিংক লিখুন। যেমন: example.com");
+      if(url.indexOf("http")!==0)url="https://"+url;
+      if(editId===0){
+        var nid=1;S.papers.forEach(function(p){if(p.id>=nid)nid=p.id+1;});
+        S.papers.push({id:nid,nameBn:nameBn,nameEn:nameEn,url:url,cat:cat,lang:lang,color:color,featured:feat,hidden:false});
+        toast("নতুন পত্রিকা যোগ হয়েছে।");
+      }else{
+        var p=S.papers.filter(function(x){return x.id===editId;})[0];
+        if(p){p.nameBn=nameBn;p.nameEn=nameEn;p.url=url;p.cat=cat;p.lang=lang;p.color=color;p.featured=feat;}
+        toast("পত্রিকা আপডেট হয়েছে।");
+      }
+      editId=null;save();render();
+    };
+  }
+}
+function isMgmt(){return window.location.hash==="#management";}
+function render(){
+  var mgmt=isMgmt();
+  document.body.classList.toggle("mgmt",mgmt);
+  document.querySelectorAll("nav.tabs button").forEach(function(b){b.classList.toggle("on",!mgmt&&b.getAttribute("data-view")===view);});
+  var vis=visible();
+  document.getElementById("countPill").textContent=bn(vis.length)+"টি পত্রিকা একসাথে";
+  if(mgmt){renderManagement();return;}
+  if(view==="home")renderHome();
+  else if(view==="headlines")renderHeadlines();
+  else if(view==="favorites")renderFavorites();
+  else renderHome();
+}
+var FEEDS=[
+["প্রথম আলো","https://www.prothomalo.com/feed"],
+["Prothom Alo English","https://en.prothomalo.com/feed"],
+["বিবিসি বাংলা","https://feeds.bbci.co.uk/bengali/rss.xml"],
+["দ্য ডেইলি স্টার","https://www.thedailystar.net/rss.xml"],
+["দ্য বিজনেস স্ট্যান্ডার্ড","https://www.tbsnews.net/rss.xml"],
+["চ্যানেল আই","https://www.channelionline.com/rss.xml"],
+["এনটিভি","https://www.ntvbd.com/rss.xml"],
+["ডেইলি বাংলাদেশ","https://www.daily-bangladesh.com/rss.xml"]
+];
+function parseFeed(xml,source){
+  var out=[];
+  try{
+    var doc=new DOMParser().parseFromString(xml,"text/xml");
+    var items=doc.getElementsByTagName("item");
+    for(var i=0;i<items.length&&i<7;i++){
+      var t=items[i].getElementsByTagName("title")[0];
+      var l=items[i].getElementsByTagName("link")[0];
+      var d=items[i].getElementsByTagName("pubDate")[0];
+      if(t&&l)out.push({source:source,title:t.textContent.trim(),url:l.textContent.trim(),publishedAt:d?new Date(d.textContent).toISOString():null});
+    }
+  }catch(e){}
+  return out;
+}
+var refreshing=false;
+function fetchFeedOnce(f){
+  return fetch(f[1]).then(function(r){if(!r.ok)throw new Error("http "+r.status);return r.text();}).then(function(x){return parseFeed(x,f[0]);}).catch(function(){return null;});
+}
+function refreshHeadlines(quiet){
+  if(refreshing)return;refreshing=true;
+  var btn=document.getElementById("refreshBtn");if(btn)btn.textContent="আপডেট হচ্ছে…";
+  render();
+  if(typeof navigator!=="undefined"&&navigator.onLine===false){
+    if(btn)btn.textContent="↻ সর্বশেষ শিরোনাম";refreshing=false;
+    toast("ইন্টারনেট সংযোগ নেই - আগের শিরোনাম দেখানো হচ্ছে।");render();return;
+  }
+  function run(jobs){
+    return Promise.all(jobs.map(function(f){return fetchFeedOnce(f);})).then(function(results){
+      var got=[],failed=[];
+      results.forEach(function(r,i){if(r&&r.length){got=got.concat(r);}else{failed.push(jobs[i]);}});
+      return{got:got,failed:failed};
+    });
+  }
+  run(FEEDS).then(function(res){
+    if(res.failed.length)return run(res.failed).then(function(res2){res.got=res.got.concat(res2.got);return res;});
+    return res;
+  }).then(function(res){
+    refreshing=false;
+    if(btn)btn.textContent="↻ সর্বশেষ শিরোনাম";
+    if(!res.got.length){
+      if(!quiet)toast("আপডেট করা যায়নি - আগের শিরোনাম দেখানো হচ্ছে।");
+      render();return;
+    }
+    res.got.sort(function(a,b){return new Date(b.publishedAt||0)-new Date(a.publishedAt||0);});
+    var fresh=res.got.slice(0,54).map(function(x){x.section="সর্বশেষ";return x;});
+    var kept=S.headlines.filter(function(x){return x.section&&x.section!=="সর্বশেষ";});
+    var seen={};fresh.forEach(function(x){seen[x.url]=1;});
+    kept=kept.filter(function(x){return !seen[x.url];});
+    S.headlines=fresh.concat(kept);
+    S.headlinesFetchedAt=new Date().toISOString();save();renderTicker();render();
+    if(!quiet)toast("শিরোনাম আপডেট হয়েছে।");
+  });
+}
+// ---- Date card: Bangla + Hijri dates. The Hijri month NAME comes ONLY from
+// the hardcoded Bengali array below, never from Intl, so it can NEVER render
+// as an English month abbreviation. ----
+var HIJRI_MONTHS_BN=["মুহররম","সফর","রবিউল আউয়াল","রবিউস সানি","জমাদিউল আউয়াল","জমাদিউস সানি","রজব","শাবান","রমজান","শাওয়াল","জিলকদ","জিলহজ্জ"];
+var HIJRI_ORD=["১ম","২য়","৩য়","৪র্থ","৫ম","৬ষ্ঠ","৭ম","৮ম","৯ম","১০ম","১১শ","১২শ"];
+var BANGLA_MONTHS=["বৈশাখ","জ্যৈষ্ঠ","আষাঢ়","শ্রাবণ","ভাদ্র","আশ্বিন","কার্তিক","অগ্রহায়ণ","পৌষ","মাঘ","ফাল্গুন","চৈত্র"];
+var BANGLA_LEN=[31,31,31,31,31,31,30,30,30,30,29,30];
+var BANGLA_SEASONS=["গ্রীষ্ম","গ্রীষ্ম","বর্ষা","বর্ষা","শরৎ","শরৎ","হেমন্ত","হেমন্ত","শীত","শীত","বসন্ত","বসন্ত"];
+function dhakaParts(dt){
+  var o={day:0,month:0,year:0};
+  new Intl.DateTimeFormat("en-GB",{timeZone:"Asia/Dhaka",day:"numeric",month:"numeric",year:"numeric"}).formatToParts(dt).forEach(function(p){if(p.type==="day")o.day=+p.value;else if(p.type==="month")o.month=+p.value;else if(p.type==="year")o.year=+p.value;});
+  return o;
+}
+function banglaDateParts(y,mo,day){
+  var leap=((y%4===0&&y%100!==0)||y%400===0);
+  var L=BANGLA_LEN.slice(); if(leap)L[10]=30;
+  var cur=Date.UTC(y,mo-1,day), start=Date.UTC(y,3,14), by, diff;
+  if(cur>=start){by=y-593;diff=Math.round((cur-start)/86400000);}
+  else{by=y-594;diff=Math.round((cur-Date.UTC(y-1,3,14))/86400000);}
+  var mi=0; while(mi<12&&diff>=L[mi]){diff-=L[mi];mi++;}
+  return {day:diff+1,month:mi+1,monthName:BANGLA_MONTHS[mi],year:by,season:BANGLA_SEASONS[mi]};
+}
+function kuwaitiHijri(jd){
+  var l=Math.floor(jd)-1948440+10632;
+  var n=Math.floor((l-1)/10631); l=l-10631*n+354;
+  var j=Math.floor((10985-l)/5316)*Math.floor((50*l)/17719)+Math.floor(l/5670)*Math.floor((43*l)/15238);
+  l=l-Math.floor((30-j)/15)*Math.floor((17719*j)/50)-Math.floor(j/16)*Math.floor((15238*j)/43)+29;
+  var m=Math.floor((24*l)/709); var d=l-Math.floor((709*m)/24); var yy=30*n+j-30;
+  return [d,m,yy];
+}
+function hijriDateParts(y,mo,day){
+  var res=null;
+  try{
+    var prev=new Date(Date.UTC(y,mo-1,day)-86400000);
+    var fmt=new Intl.DateTimeFormat("en-u-ca-islamic-umalqura",{day:"numeric",month:"numeric",year:"numeric",timeZone:"Asia/Dhaka"});
+    var dd=0,mm=0,yy=0;
+    fmt.formatToParts(prev).forEach(function(p){if(p.type==="day")dd=+p.value;else if(p.type==="month")mm=+p.value;else if(p.type==="year")yy=+p.value;});
+    if(dd>=1&&dd<=30&&mm>=1&&mm<=12&&yy>=1400&&yy<=1500)res={day:dd,month:mm,year:yy};
+  }catch(e){}
+  if(!res){
+    var a=Math.floor((14-mo)/12), yy2=y+4800-a, mm2=mo+12*a-3;
+    var jd=day+Math.floor((153*mm2+2)/5)+365*yy2+Math.floor(yy2/4)-Math.floor(yy2/100)+Math.floor(yy2/400)-32045-1;
+    var k=kuwaitiHijri(jd); res={day:k[0],month:k[1],year:k[2]};
+  }
+  res.monthName=HIJRI_MONTHS_BN[res.month-1];
+  res.ordinal=HIJRI_ORD[res.month-1];
+  return res;
+}
+function bnNum(n){return String(n).replace(/[0-9]/g,function(d){return "০১২৩৪৫৬৭৮৯"[+d];});}
+function renderDateCard(){
+  var dp=dhakaParts(new Date());
+  var b=banglaDateParts(dp.year,dp.month,dp.day);
+  var h=hijriDateParts(dp.year,dp.month,dp.day);
+  var bnEl=document.getElementById("bnDate"), hjEl=document.getElementById("hijriDate"),
+      bsEl=document.getElementById("bnSeason"), hoEl=document.getElementById("hijriOrd");
+  if(bnEl)bnEl.textContent=bnNum(b.day)+" "+b.monthName+" "+bnNum(b.year);
+  if(bsEl)bsEl.textContent=b.season+" ঋতু";
+  if(hjEl)hjEl.textContent=bnNum(h.day)+" "+h.monthName+" "+bnNum(h.year);
+  if(hoEl)hoEl.textContent="হিজরি "+h.ordinal+" মাস";
+}
+renderDateCard();
+setInterval(renderDateCard,60000);
+document.getElementById("todayPill").textContent=new Intl.DateTimeFormat("bn-BD",{weekday:"long",day:"numeric",month:"long",year:"numeric",timeZone:"Asia/Dhaka"}).format(new Date());
+document.getElementById("refreshBtn").onclick=function(){refreshHeadlines();};
+document.getElementById("searchInput").addEventListener("input",function(){
+  document.getElementById("clearSearch").style.display=this.value?"block":"none";
+  if(view!=="home"){view="home";}
+  render();
+});
+document.getElementById("clearSearch").onclick=function(){var i=document.getElementById("searchInput");i.value="";document.getElementById("clearSearch").style.display="none";render();};
+document.querySelectorAll("nav.tabs button").forEach(function(b){
+  b.onclick=function(){view=b.getAttribute("data-view");editId=null;confirmDeleteId=null;render();window.scrollTo({top:0});};
+});
+document.getElementById("main").addEventListener("click",function(e){
+  var t=e.target;
+  var g=t.closest("[data-goto]");if(g){view=g.getAttribute("data-goto");render();window.scrollTo({top:0});return;}
+  var hs=t.closest("[data-hsec]");if(hs){hsection=hs.getAttribute("data-hsec");view="headlines";render();window.scrollTo({top:0});return;}
+  var c=t.closest("[data-cat]");if(c){category=parseInt(c.getAttribute("data-cat"),10);render();return;}
+  var f=t.closest("[data-fav]");if(f){var id=parseInt(f.getAttribute("data-fav"),10);if(S.favs[id])delete S.favs[id];else S.favs[id]=true;save();render();return;}
+  var o=t.closest("[data-open]");if(o){var p=S.papers.filter(function(x){return x.id===parseInt(o.getAttribute("data-open"),10);})[0];if(p){recordClick(p);render();openUrl(p.url);}return;}
+  var hh=t.closest("[data-headline]");if(hh){openUrl(hh.getAttribute("data-headline"));return;}
+  var ed=t.closest("[data-edit]");if(ed){editId=parseInt(ed.getAttribute("data-edit"),10);confirmDeleteId=null;render();window.scrollTo({top:0,behavior:"smooth"});return;}
+  var hd=t.closest("[data-hide]");if(hd){var p2=S.papers.filter(function(x){return x.id===parseInt(hd.getAttribute("data-hide"),10);})[0];if(p2){p2.hidden=!p2.hidden;save();render();toast(p2.hidden?"পত্রিকা লুকানো হয়েছে।":"পত্রিকা আবার দেখানো হচ্ছে।");}return;}
+  var mv=t.closest("[data-move]");if(mv){var parts=mv.getAttribute("data-move").split("|");var idx=-1;S.papers.forEach(function(x,i){if(x.id===parseInt(parts[0],10))idx=i;});if(idx>=0){var j=parts[1]==="up"?idx-1:idx+1;if(j>=0&&j<S.papers.length){var tmp=S.papers[idx];S.papers[idx]=S.papers[j];S.papers[j]=tmp;save();render();}}return;}
+  var dl=t.closest("[data-del]");if(dl){confirmDeleteId=parseInt(dl.getAttribute("data-del"),10);render();return;}
+  var dy=t.closest("[data-del-yes]");if(dy){var did=parseInt(dy.getAttribute("data-del-yes"),10);S.papers=S.papers.filter(function(x){return x.id!==did;});delete S.favs[did];delete S.clicks[did];confirmDeleteId=null;save();render();toast("পত্রিকা মুছে ফেলা হয়েছে।");return;}
+  var dn=t.closest("[data-del-no]");if(dn){confirmDeleteId=null;render();return;}
+});
+window.addEventListener("hashchange",function(){editId=null;confirmDeleteId=null;render();window.scrollTo({top:0});});
+if(window.Capacitor&&Capacitor.Plugins&&Capacitor.Plugins.App){
+  Capacitor.Plugins.App.addListener("appUrlOpen",function(d){
+    var u=(d&&d.url)||"";
+    if(u.indexOf("management")>=0){window.location.hash="#management";editId=null;confirmDeleteId=null;render();window.scrollTo({top:0});}
+  });
+}
+renderTicker();
+render();
+setInterval(function(){renderDateCard();refreshHeadlines(true);},3600000);
+document.addEventListener("visibilitychange",function(){if(!document.hidden&&S.headlinesFetchedAt&&(Date.now()-new Date(S.headlinesFetchedAt).getTime()>3600000))refreshHeadlines(true);});
+if(window.Capacitor&&Capacitor.Plugins&&Capacitor.Plugins.App){Capacitor.Plugins.App.addListener("appStateChange",function(st){if(st&&st.isActive&&S.headlinesFetchedAt&&(Date.now()-new Date(S.headlinesFetchedAt).getTime()>3600000))refreshHeadlines(true);});}
+</script>
+</body>
+</html>
