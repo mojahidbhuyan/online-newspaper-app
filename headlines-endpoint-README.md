@@ -1,1 +1,33 @@
-IyBIZWFkbGluZXMgZW5kcG9pbnQgZm9yIHRoZSBPbmxpbmUgTmV3c3BhcGVyIGFwcAoKVGhlIEFuZHJvaWQgYXBwICh2MS4xNissIHBhY2thZ2UgYGNvbS5tb2phaGlkLm9ubGluZW5ld3NwYXBlcmApIG5vIGxvbmdlcgpmZXRjaGVzIFJTUyBkaXJlY3RseSBmcm9tIHRoZSBwaG9uZS4gSXQgZmV0Y2hlcyBPTkUgZmlsZToKCmBodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vbW9qYWhpZGJodXlhbi9vbmxpbmUtbmV3c3BhcGVyLWFwcC9tYWluL2hlYWRsaW5lcy5qc29uYAoKVGhhdCBmaWxlIGlzIHNlcnZlZCBieSBHaXRIdWIgd2l0aCBgQWNjZXNzLUNvbnRyb2wtQWxsb3ctT3JpZ2luOiAqYCwgc28gYQpwbGFpbiBgZmV0Y2goKWAgZnJvbSB0aGUgcGhvbmUgd29ya3MuIEl0IGlzIHJlYnVpbHQgc2VydmVyLXNpZGUgZXZlcnkgMzAKbWludXRlcyBieSBgLmdpdGh1Yi93b3JrZmxvd3MvdXBkYXRlLWhlYWRsaW5lcy55bWxgLCB3aGljaCBydW5zCmBzY3JpcHRzL2ZldGNoX2hlYWRsaW5lcy5weWAgKHNhbWUgOCBSU1MgZmVlZHMgdGhlIGFwcCB1c2VkIGJlZm9yZToK4Kaq4KeN4Kaw4Kal4KauIOCmhuCmsuCniywgUHJvdGhvbSBBbG8gRW5nbGlzaCwg4Kas4Ka/4Kas4Ka/4Ka44Ka/IOCmrOCmvuCmguCmsuCmviwg4Kam4KeN4KavIOCmoeCnh+Cmh+CmsuCmvyDgprjgp43gpp/gpr7gprAsCuCmpuCnjeCmryDgpqzgpr/gppzgpqjgp4fgprgg4Ka44KeN4Kaf4KeN4Kav4Ka+4Kao4KeN4Kah4Ka+4Kaw4KeN4KahLCDgpprgp43gpq/gpr7gpqjgp4fgprIg4KaG4KaHLCDgpo/gpqjgpp/gpr/gpq3gpr8sIOCmoeCnh+Cmh+CmsuCmvyDgpqzgpr7gpoLgprLgpr7gpqbgp4fgprYpLgoKYGhlYWRsaW5lcy5qc29uYCBzaGFwZToKCmBgYGpzb24KewogICJmZXRjaGVkQXQiOiAiMjAyNi0xMi0wN1QyMDo1MjowMC4wMDBaIiwKICAiY291bnQiOiAyNCwKICAiaGVhZGxpbmVzIjogWwogICAgeyJzb3VyY2UiOiAi4Kaq4KeN4Kaw4Kal4KauIOCmhuCmsuCniyIsICJ0aXRsZSI6ICIuLi4iLCAidXJsIjogImh0dHBzOi8vLi4uIiwKICAgICAicHVibGlzaGVkQXQiOiAiMjAyNi0xMi0wN1QyMDozMjozNS4wMDBaIn0KICBdLAogICJmZWVkcyI6IFt7InNvdXJjZSI6ICLgpqrgp43gprDgpqXgpq4g4KaG4Kay4KeLIiwgIm9rIjogdHJ1ZSwgIml0ZW1zIjogN31dCn0KYGBgCgpSdWxlcyBpbiB0aGUgc2NyaXB0OiB1cCB0byA3IGl0ZW1zIHBlciBmZWVkLCBtYXggNTQgaGVhZGxpbmVzLCBvbmx5IHRoZQpsYXN0IDI0IGhvdXJzLCBEYWlseSBCYW5nbGFkZXNoIHNoaWZ0ZWQgYmFjayA2IGhvdXJzIChpdCBzZW5kcyBEaGFrYQp3YWxsLWNsb2NrIG1pc2xhYmVsZWQgKzAwMDApLCBhbnkgZnV0dXJlIGRhdGUgY2xhbXBlZCB0byBub3csIGRlZHVwZWQKYnkgVVJMLiBJZiBldmVyeSBmZWVkIGZhaWxzLCB0aGUgc2NyaXB0IGV4aXRzIG5vbi16ZXJvIGFuZCB0aGUgb2xkCmBoZWFkbGluZXMuanNvbmAgaXMgbGVmdCB1bnRvdWNoZWQuCg==
+# Headlines endpoint for the Online Newspaper app
+
+The Android app (v1.16+, package `com.mojahid.onlinenewspaper`) no longer
+fetches RSS directly from the phone. It fetches ONE file:
+
+`https://raw.githubusercontent.com/mojahidbhuyan/online-newspaper-app/main/headlines.json`
+
+That file is served by GitHub with `Access-Control-Allow-Origin: *`, so a
+plain `fetch()` from the phone works. It is rebuilt server-side every 30
+minutes by `.github/workflows/update-headlines.yml`, which runs
+`scripts/fetch_headlines.py` (same 8 RSS feeds the app used before:
+প্রথম আলো, Prothom Alo English, বিবিসি বাংলা, দ্য ডেইলি স্টার,
+দ্য বিজনেস স্ট্যান্ডার্ড, চ্যানেল আই, এনটিভি, ডেইলি বাংলাদেশ).
+
+`headlines.json` shape:
+
+```json
+{
+  "fetchedAt": "2026-12-07T20:52:00.000Z",
+  "count": 24,
+  "headlines": [
+    {"source": "প্রথম আলো", "title": "...", "url": "https://...",
+     "publishedAt": "2026-12-07T20:32:35.000Z"}
+  ],
+  "feeds": [{"source": "প্রথম আলো", "ok": true, "items": 7}]
+}
+```
+
+Rules in the script: up to 7 items per feed, max 54 headlines, only the
+last 24 hours, Daily Bangladesh shifted back 6 hours (it sends Dhaka
+wall-clock mislabeled +0000), any future date clamped to now, deduped
+by URL. If every feed fails, the script exits non-zero and the old
+`headlines.json` is left untouched.
