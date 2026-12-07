@@ -1,12 +1,18 @@
 {
-  "fetchedAt": "2026-12-07T20:49:37.000Z",
-  "count": 29,
+  "fetchedAt": "2026-12-07T21:10:45.000Z",
+  "count": 27,
   "headlines": [
     {
       "source": "চ্যানেল আই",
       "title": "সোমালিয়ার বাইদোয়ায় তীব্র সংঘর্ষ, নিহতের সংখ্যা নিয়ে ভিন্ন তথ্য",
       "url": "https://www.channelionline.com/baidoa-somalia-clashes-casualty-reports/",
       "publishedAt": "2026-12-07T20:45:03.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "পালানোর সময়ে নয়, পায়ে গুলি করা হয় কাছ থেকে",
+      "url": "https://www.prothomalo.com/bangladesh/r4ifs8j6gl",
+      "publishedAt": "2026-12-07T20:40:07.000Z"
     },
     {
       "source": "প্রথম আলো",
@@ -55,12 +61,6 @@
       "title": "কেরানীগঞ্জে ‘দুই বস্তায় ৭৬টি ককটেল’ উদ্ধার: নিষিদ্ধ ছাত্রলীগের ৩ নেতা রিমান্ডে, কারাগারে ৪",
       "url": "https://www.prothomalo.com/bangladesh/crime/egu8nz3hbi",
       "publishedAt": "2026-12-07T19:13:36.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "মেয়ারের অধ্যায় শেষ, নতুন কোচের অপেক্ষায় ঋতুপর্ণা–মারিয়ারা",
-      "url": "https://www.prothomalo.com/sports/football/kt1rsx3giw",
-      "publishedAt": "2026-12-07T19:12:07.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
@@ -123,18 +123,6 @@
       "publishedAt": "2026-12-07T16:38:00.000Z"
     },
     {
-      "source": "Prothom Alo English",
-      "title": "Naim hits maiden century as Bangladesh set South Africa 272-run target",
-      "url": "https://en.prothomalo.com/sports/cricket/l7glruanhb",
-      "publishedAt": "2026-12-07T16:34:08.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "Senior district and sessions judges’ basic salary proposed at Tk 156,000; how much other judges’ pay would rise",
-      "url": "https://en.prothomalo.com/bangladesh/iniulp23v4",
-      "publishedAt": "2026-12-07T16:19:19.000Z"
-    },
-    {
       "source": "বিবিসি বাংলা",
       "title": "দলত্যাগ-বিরোধী আইন থাকা সত্ত্বেও ডিলিমিটেশন বিলে 'বিদ্রোহী' এমপিদের ভোট যে কারণে বৈধ",
       "url": "https://www.bbc.com/bengali/articles/cq8j4kp3714po?at_medium=RSS&at_campaign=rss",
@@ -186,7 +174,7 @@
     {
       "source": "Prothom Alo English",
       "ok": true,
-      "items": 2
+      "items": 0
     },
     {
       "source": "বিবিসি বাংলা",
