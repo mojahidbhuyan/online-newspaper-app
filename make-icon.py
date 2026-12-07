@@ -1,4 +1,4 @@
-"""Online Newspaper App icon: Modern Card Style gradient + white newspaper glyph."""
+"""Online Newspaper App icon v1.4: Programming Hero palette gradient + white newspaper glyph (pink masthead, no yellow)."""
 import numpy as np
 from PIL import Image, ImageDraw
 
@@ -8,10 +8,10 @@ SIZE = 1024
 def lerp(a, b, t):
     return tuple(int(a[i] + (b[i] - a[i]) * t) for i in range(3))
 
-C1 = (46, 16, 101)    # #2e1065 deep purple
-C2 = (109, 40, 217)   # #6d28d9 purple
-C3 = (219, 39, 119)   # #db2777 pink
-YELLOW = (250, 204, 21)
+C1 = (21, 8, 46)     # #150a2e deep purple (Programming Hero)
+C2 = (124, 58, 237)   # #7c3aed violet
+C3 = (217, 70, 239)   # #d946ef magenta
+PINK = (232, 121, 249)  # #e879f9 light pink (no yellow anywhere)
 
 # Diagonal gradient (top-left -> bottom-right) with 3 stops
 yy, xx = np.mgrid[0:SIZE, 0:SIZE]
@@ -38,15 +38,15 @@ def rrect(d, box, r, **kw):
 
 
 def draw_newspaper(img, scale=1.0, cx=512, cy=512):
-    """White newspaper glyph: folded paper + masthead bar + text lines + yellow accent."""
+    """White newspaper glyph: folded paper + masthead bar + text lines + pink accent."""
     d = ImageDraw.Draw(img)
     w, h = int(560 * scale), int(640 * scale)
     x0, y0 = cx - w // 2, cy - h // 2
     x1, y1 = cx + w // 2, cy + h // 2
     # paper body
     rrect(d, [x0, y0, x1, y1], int(48 * scale), fill=(255, 255, 255, 255))
-    # masthead: yellow band
-    rrect(d, [x0 + 44 * scale, y0 + 44 * scale, x1 - 44 * scale, y0 + 132 * scale], int(18 * scale), fill=YELLOW + (255,))
+    # masthead: pink band
+    rrect(d, [x0 + 44 * scale, y0 + 44 * scale, x1 - 44 * scale, y0 + 132 * scale], int(18 * scale), fill=PINK + (255,))
     # headline lines (purple-gray)
     line_c = (109, 40, 217, 255)
     gray = (150, 140, 170, 255)
@@ -54,7 +54,7 @@ def draw_newspaper(img, scale=1.0, cx=512, cy=512):
     for lw, col in [(0.72, line_c), (0.60, gray), (0.72, gray), (0.60, gray), (0.72, gray), (0.45, gray)]:
         rrect(d, [x0 + 44 * scale, y, x0 + 44 * scale + (x1 - x0 - 88 * scale) * lw, y + 30 * scale], int(15 * scale), fill=col)
         y += 62 * scale
-    # pink dot accent bottom-right
+    # magenta dot accent bottom-right
     d.ellipse([x1 - 110 * scale, y1 - 110 * scale, x1 - 44 * scale, y1 - 44 * scale], fill=(219, 39, 119, 255))
 
 icon = rounded.copy()

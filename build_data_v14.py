@@ -1,5 +1,12 @@
 #!/usr/bin/env python3
-"""Build data-v14.json for the Online Newspaper APK v1.4.
+"""NOTE (2026-12-07 13:57:54 UTC): this script's output data-v14.json
+(157 headlines, RSS-merge) was overwritten on disk by a fresh getHome
+server snapshot (158 headlines, fetchedAt 2026-12-07T13:57:23.849Z,
+ids 2719-2876), which update_v14.py actually used. This script is
+kept only as a record of the independent RSS cross-check (its 26
+fresh items match the snapshot's newest items).
+
+Build data-v14.json for the Online Newspaper APK v1.4.
 
 Sources (2026-12-07, ~19:55 Dhaka):
 - Base: data-v13.json (artifact getHome/refreshHeadlines snapshot,
