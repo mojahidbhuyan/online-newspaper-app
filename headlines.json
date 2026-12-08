@@ -1,7 +1,79 @@
 {
-  "fetchedAt": "2026-12-08T03:42:21.000Z",
-  "count": 27,
+  "fetchedAt": "2026-12-08T04:12:25.000Z",
+  "count": 28,
   "headlines": [
+    {
+      "source": "প্রথম আলো",
+      "title": "বিয়ের আসর বসবে ৫ হাজার বছরের পুরোনো স্টোনহেঞ্জে",
+      "url": "https://www.prothomalo.com/world/8rhibkfr45",
+      "publishedAt": "2026-12-08T04:00:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "ভোলাগঞ্জ সাদাপাথরে ঋতু বদলের ছাপ",
+      "url": "https://www.prothomalo.com/photo/glimpse/9x3y72kn9e",
+      "publishedAt": "2026-12-08T04:00:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "প্রত্যন্ত গ্রামের স্থাপত্য পেল আড়াই কোটি টাকা পুরস্কার, দেখতে কেমন এটি?",
+      "url": "https://www.prothomalo.com/video/bangladesh/qhjarv4swx",
+      "publishedAt": "2026-12-08T04:00:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "প্রত্যন্ত গ্রামের স্থাপত্য পেল আড়াই কোটি টাকা পুরস্কার, দেখতে কেমন এটি?",
+      "url": "https://www.prothomalo.com/video/bangladesh/p8eh4k9gbs",
+      "publishedAt": "2026-12-08T04:00:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "নবাববাড়ির দুষ্প্রাপ্য অ্যালবামের খোঁজে",
+      "url": "https://www.prothomalo.com/onnoalo/treatise/v0axnwvsbv",
+      "publishedAt": "2026-12-08T04:00:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "এ সময়ের বিয়ের ছবি, অথচ মনে হবে সেই সত্তর–আশির দশকের",
+      "url": "https://www.prothomalo.com/lifestyle/relation/u22tyuwkp5",
+      "publishedAt": "2026-12-08T04:00:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "মিল্কিওয়ের সবচেয়ে নিখুঁত মানচিত্র প্রকাশ করেছে ইউরোপীয় মহাকাশ সংস্থা, নতুন কী আছে",
+      "url": "https://www.kishoralo.com/feature/riuedlx5gk",
+      "publishedAt": "2026-12-08T04:00:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "তালাবদ্ধ ঘরে মিলল চার বছরের শিশুর মরদেহ, ধর্ষণের সন্দেহ স্বজনদের",
+      "url": "https://www.daily-bangladesh.com/country/544392",
+      "publishedAt": "2026-12-08T03:57:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "তুরাগ তীরে লাখো কণ্ঠে আমিন ধ্বনি, শেষ হলো পাঁচ দিনের জোড় ইজতেমা",
+      "url": "https://www.daily-bangladesh.com/country/544391",
+      "publishedAt": "2026-12-08T03:57:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "ফরিদপুরে বাস-কাভার্ড ভ্যান সংঘর্ষে নিহত ৫",
+      "url": "https://www.daily-bangladesh.com/country/544390",
+      "publishedAt": "2026-12-08T03:57:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "মার্কিন নিষেধাজ্ঞার ঝুঁকিতে পাকিস্তানি ব্যাংক",
+      "url": "https://www.daily-bangladesh.com/international/544389",
+      "publishedAt": "2026-12-08T03:49:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "আজ লোহাগড়া মুক্ত দিবস",
+      "url": "https://www.daily-bangladesh.com/country/544387",
+      "publishedAt": "2026-12-08T03:38:00.000Z"
+    },
     {
       "source": "ডেইলি বাংলাদেশ",
       "title": "বাংলাদেশের জনগণ আমাদের ভাই ও বন্ধু: মাহমুদ আব্বাস",
@@ -45,10 +117,10 @@
       "publishedAt": "2026-12-08T03:18:24.000Z"
     },
     {
-      "source": "প্রথম আলো",
-      "title": "সকালেই পড়ুন আলোচিত ৫ খবর",
-      "url": "https://www.prothomalo.com/bangladesh/oxdsehg6zw",
-      "publishedAt": "2026-12-08T03:14:01.000Z"
+      "source": "চ্যানেল আই",
+      "title": "বাবা মারা যাওয়ার পর ফুটবলে মনোযোগ দিতে পারেননি মেসি",
+      "url": "https://www.channelionline.com/lionel-messi-argentina-inter-miami-death-his-father/",
+      "publishedAt": "2026-12-08T03:14:29.000Z"
     },
     {
       "source": "চ্যানেল আই",
@@ -61,36 +133,6 @@
       "title": "বৈদেশিক মুদ্রার রিজার্ভ বেড়ে ৩৪ বিলিয়ন ডলার ছাড়িয়েছে",
       "url": "https://www.channelionline.com/foreign-exchange-reserves-have-risen-over-34-billion/",
       "publishedAt": "2026-12-08T03:10:11.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "টানা তৃতীয় দিন বায়ুদূষণে শীর্ষে ঢাকা",
-      "url": "https://www.channelionline.com/dhaka-leads-air-pollution-third-day/",
-      "publishedAt": "2026-12-08T03:07:18.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "বিপুল অর্থের মালিক, তারপরও কেন ব্যাংক থেকে ঋণ নেন অতিধনীরা",
-      "url": "https://www.prothomalo.com/business/world-business/wiy8s1v8h3",
-      "publishedAt": "2026-12-08T03:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "পাকিস্তানে ক্রিকেট দেখতে গিয়েছিলেন মার্কিন প্রেসিডেন্ট, এরপর যা হয়েছিল",
-      "url": "https://www.prothomalo.com/sports/cricket/pm103xhcl6",
-      "publishedAt": "2026-12-08T03:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "প্রোডাক্ট কোড কীভাবে আবিষ্কার হলো",
-      "url": "https://www.bondhushava.com/feature/8nah76c4q8",
-      "publishedAt": "2026-12-08T03:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "গঙ্গা চুক্তি নবায়ন নিয়ে ভারতের অস্পষ্ট জবাব",
-      "url": "https://www.prothomalo.com/video/bangladesh/7mhiknm3kl",
-      "publishedAt": "2026-12-08T03:00:00.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
@@ -111,36 +153,6 @@
       "publishedAt": "2026-12-07T18:33:00.000Z"
     },
     {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "পাকিস্তানে রাজত্ব ফিরে পেলেন আতিফ আসলাম",
-      "url": "https://www.daily-bangladesh.com/entertainment/544385",
-      "publishedAt": "2026-12-07T18:31:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "বাড়ি থেকে এমবাপ্পেকে অপহরণের ছক, ৬ কিশোর গ্রেপ্তার",
-      "url": "https://www.daily-bangladesh.com/sports/544384",
-      "publishedAt": "2026-12-07T18:29:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "জনপ্রিয় দীঘির সিনেমা ঈদুল ফিতরে মুক্তি পাবে",
-      "url": "https://www.daily-bangladesh.com/entertainment/544383",
-      "publishedAt": "2026-12-07T18:25:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "স্পেন-মরক্কো লড়াইয়ে নতুন মোড় ২০৩০ বিশ্বকাপ ঘিরে",
-      "url": "https://www.daily-bangladesh.com/sports/544382",
-      "publishedAt": "2026-12-07T18:19:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "রাজবীর ‘বিগ বস বাংলা’ জিতেই নন্দিনীর সঙ্গে",
-      "url": "https://www.daily-bangladesh.com/entertainment/544381",
-      "publishedAt": "2026-12-07T18:16:00.000Z"
-    },
-    {
       "source": "বিবিসি বাংলা",
       "title": "দলত্যাগ-বিরোধী আইন থাকা সত্ত্বেও ডিলিমিটেশন বিলে 'বিদ্রোহী' এমপিদের ভোট যে কারণে বৈধ",
       "url": "https://www.bbc.com/bengali/articles/cq8j4kp3714po?at_medium=RSS&at_campaign=rss",
@@ -153,12 +165,6 @@
       "publishedAt": "2026-12-07T10:44:45.000Z"
     },
     {
-      "source": "প্রথম আলো",
-      "title": "জুনিয়র বৃত্তি পরীক্ষা আজ শুরু, পরীক্ষার্থী ৩ লাখ ৮১ হাজার, পরীক্ষার হলে ১০ করণীয়",
-      "url": "https://www.prothomalo.com/education/examination/qlqrkdop9o",
-      "publishedAt": "2026-12-07T06:47:09.000Z"
-    },
-    {
       "source": "বিবিসি বাংলা",
       "title": "শেখ হাসিনার দেশে ফেরার প্রশ্নে ভারতের সাথে সমঝোতায় যেতে চায় না বিএনপি সরকার",
       "url": "https://www.bbc.com/bengali/articles/cq8j4x44lmp1o?at_medium=RSS&at_campaign=rss",
@@ -169,7 +175,7 @@
     {
       "source": "প্রথম আলো",
       "ok": true,
-      "items": 6
+      "items": 7
     },
     {
       "source": "Prothom Alo English",
