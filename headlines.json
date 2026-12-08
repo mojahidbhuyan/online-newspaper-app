@@ -1,29 +1,95 @@
 {
-  "fetchedAt": "2026-12-08T04:12:25.000Z",
-  "count": 28,
+  "fetchedAt": "2026-12-08T04:42:21.000Z",
+  "count": 31,
   "headlines": [
     {
-      "source": "প্রথম আলো",
-      "title": "বিয়ের আসর বসবে ৫ হাজার বছরের পুরোনো স্টোনহেঞ্জে",
-      "url": "https://www.prothomalo.com/world/8rhibkfr45",
-      "publishedAt": "2026-12-08T04:00:00.000Z"
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "জমির বাজারমূল্য নির্ধারণে নতুন বিধিমালা, কার্যকর ১ জানুয়ারি",
+      "url": "https://www.daily-bangladesh.com/national/544397",
+      "publishedAt": "2026-12-08T04:33:00.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "ভোলাগঞ্জ সাদাপাথরে ঋতু বদলের ছাপ",
-      "url": "https://www.prothomalo.com/photo/glimpse/9x3y72kn9e",
-      "publishedAt": "2026-12-08T04:00:00.000Z"
+      "title": "পৈতৃক সম্পত্তি থেকে বোনকে বঞ্চিত করার ভয়াবহ ৪ পরিণতি",
+      "url": "https://www.prothomalo.com/religion/islam/a2ppktqvor",
+      "publishedAt": "2026-12-08T04:32:41.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "আইনশৃঙ্খলা নিয়ন্ত্রণে ঢাকাসহ বিভিন্ন জেলায় ১২৬ প্লাটুন বিজিবি মোতায়েন",
+      "url": "https://www.channelionline.com/law-order-126-bgb-platoons-deployed/",
+      "publishedAt": "2026-12-08T04:28:02.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "বেলুচিস্তানে হামলার ঘটনায় আন্তর্জাতিক সমর্থন চাইছে পাকিস্তান",
+      "url": "https://www.daily-bangladesh.com/international/544396",
+      "publishedAt": "2026-12-08T04:25:00.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "5 killed in head-on collision between bus and covered van",
+      "url": "https://en.prothomalo.com/bangladesh/accident/b9bz3d1b8r",
+      "publishedAt": "2026-12-08T04:21:59.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "রাষ্ট্রপতির সঙ্গে আইসিআরসি প্রেসিডেন্টের সাক্ষাৎ",
+      "url": "https://www.channelionline.com/icrc-president-meets-president-expresses-hope-working-together/",
+      "publishedAt": "2026-12-08T04:20:57.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "রাজধানীসহ ৮ জেলায় ১২৬ প্লাটুন বিজিবি মোতায়েন",
+      "url": "https://www.daily-bangladesh.com/national/544395",
+      "publishedAt": "2026-12-08T04:15:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "বাল্যবিবাহ প্রতিরোধে স্থানীয় উদ্যোগকে কার্যকর করতে হবে",
+      "url": "https://www.prothomalo.com/roundtable/wdt0lpc8kw",
+      "publishedAt": "2026-12-08T04:11:28.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "নেতানিয়াহুর ফোন কাটার ইশারা দিলেন ট্রাম্প",
+      "url": "https://www.daily-bangladesh.com/international/544394",
+      "publishedAt": "2026-12-08T04:09:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "শ্রীবরদীর ইউএইচএফপিওর বদলির আদেশ বাতিল",
+      "url": "https://www.daily-bangladesh.com/country/544393",
+      "publishedAt": "2026-12-08T04:07:00.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "চেলসির মাঠে খেলবে ইউনাইটেড, ম্যানসিটি-লিভারপুল কোথায়?",
+      "url": "https://www.channelionline.com/fa-cup-manchester-united-chelsea-manchester-city-draw/",
+      "publishedAt": "2026-12-08T04:05:14.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Winter pitha fair brings RU campus to life",
+      "url": "https://en.prothomalo.com/photo/bangladesh/op0jbm9mdf",
+      "publishedAt": "2026-12-08T04:02:48.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "বিশ্বকাপ ফাইনালের আগে কী সংকটে পড়েছিল আর্জেন্টিনা দল, মার্তিনেজ পুরোটা না বলে রহস্য রেখে দিলেন",
+      "url": "https://www.prothomalo.com/sports/football/n4wjp2yrop",
+      "publishedAt": "2026-12-08T04:01:47.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "১ কোটি ৭৭ লাখ অনুসারীকে কাঁদিয়ে ২৩ বছর বয়সেই চলে গেলেন ড্যান থাই",
+      "url": "https://www.prothomalo.com/entertainment/world-cinema/kuc3v8g3wv",
+      "publishedAt": "2026-12-08T04:01:35.000Z"
     },
     {
       "source": "প্রথম আলো",
       "title": "প্রত্যন্ত গ্রামের স্থাপত্য পেল আড়াই কোটি টাকা পুরস্কার, দেখতে কেমন এটি?",
       "url": "https://www.prothomalo.com/video/bangladesh/qhjarv4swx",
-      "publishedAt": "2026-12-08T04:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "প্রত্যন্ত গ্রামের স্থাপত্য পেল আড়াই কোটি টাকা পুরস্কার, দেখতে কেমন এটি?",
-      "url": "https://www.prothomalo.com/video/bangladesh/p8eh4k9gbs",
       "publishedAt": "2026-12-08T04:00:00.000Z"
     },
     {
@@ -39,12 +105,6 @@
       "publishedAt": "2026-12-08T04:00:00.000Z"
     },
     {
-      "source": "প্রথম আলো",
-      "title": "মিল্কিওয়ের সবচেয়ে নিখুঁত মানচিত্র প্রকাশ করেছে ইউরোপীয় মহাকাশ সংস্থা, নতুন কী আছে",
-      "url": "https://www.kishoralo.com/feature/riuedlx5gk",
-      "publishedAt": "2026-12-08T04:00:00.000Z"
-    },
-    {
       "source": "ডেইলি বাংলাদেশ",
       "title": "তালাবদ্ধ ঘরে মিলল চার বছরের শিশুর মরদেহ, ধর্ষণের সন্দেহ স্বজনদের",
       "url": "https://www.daily-bangladesh.com/country/544392",
@@ -57,28 +117,10 @@
       "publishedAt": "2026-12-08T03:57:00.000Z"
     },
     {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "ফরিদপুরে বাস-কাভার্ড ভ্যান সংঘর্ষে নিহত ৫",
-      "url": "https://www.daily-bangladesh.com/country/544390",
-      "publishedAt": "2026-12-08T03:57:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "মার্কিন নিষেধাজ্ঞার ঝুঁকিতে পাকিস্তানি ব্যাংক",
-      "url": "https://www.daily-bangladesh.com/international/544389",
-      "publishedAt": "2026-12-08T03:49:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "আজ লোহাগড়া মুক্ত দিবস",
-      "url": "https://www.daily-bangladesh.com/country/544387",
-      "publishedAt": "2026-12-08T03:38:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "বাংলাদেশের জনগণ আমাদের ভাই ও বন্ধু: মাহমুদ আব্বাস",
-      "url": "https://www.daily-bangladesh.com/national/544388",
-      "publishedAt": "2026-12-08T03:36:00.000Z"
+      "source": "Prothom Alo English",
+      "title": "Maximum preparations underway to rescue 3 hostages, talks continue",
+      "url": "https://en.prothomalo.com/bangladesh/h9gztwmsd7",
+      "publishedAt": "2026-12-08T03:56:54.000Z"
     },
     {
       "source": "Prothom Alo English",
@@ -117,24 +159,6 @@
       "publishedAt": "2026-12-08T03:18:24.000Z"
     },
     {
-      "source": "চ্যানেল আই",
-      "title": "বাবা মারা যাওয়ার পর ফুটবলে মনোযোগ দিতে পারেননি মেসি",
-      "url": "https://www.channelionline.com/lionel-messi-argentina-inter-miami-death-his-father/",
-      "publishedAt": "2026-12-08T03:14:29.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "রোহিঙ্গা গণহত্যা: আইসিজের রায়ের পর জাতিসংঘে প্রথম প্রস্তাব গৃহীত",
-      "url": "https://www.channelionline.com/rohingya-genocide-first-resolution-adopted-un-following-icj/",
-      "publishedAt": "2026-12-08T03:13:51.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "বৈদেশিক মুদ্রার রিজার্ভ বেড়ে ৩৪ বিলিয়ন ডলার ছাড়িয়েছে",
-      "url": "https://www.channelionline.com/foreign-exchange-reserves-have-risen-over-34-billion/",
-      "publishedAt": "2026-12-08T03:10:11.000Z"
-    },
-    {
       "source": "বিবিসি বাংলা",
       "title": "পত্রিকা: 'জিম্মি রেখে স্বতন্ত্র আঞ্চলিক পরিষদ দাবি কেএনএফের'",
       "url": "https://www.bbc.com/bengali/articles/c6jd78mx5z2mo?at_medium=RSS&at_campaign=rss",
@@ -145,12 +169,6 @@
       "title": "ইনফ্লুয়েঞ্জা ভ্যাকসিন কী? চিকিৎসকেরা কেন  টিকা নেওয়ার পরামর্শ দেন?",
       "url": "https://www.bbc.com/bengali/articles/ck5y1q2e9ny3o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-08T02:01:53.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "নাঈম শেখ ৪১৯ দিন পর দলে ফিরে প্রথম সেঞ্চুরি করলেন",
-      "url": "https://www.daily-bangladesh.com/sports/544386",
-      "publishedAt": "2026-12-07T18:33:00.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
@@ -180,7 +198,7 @@
     {
       "source": "Prothom Alo English",
       "ok": true,
-      "items": 1
+      "items": 4
     },
     {
       "source": "বিবিসি বাংলা",
