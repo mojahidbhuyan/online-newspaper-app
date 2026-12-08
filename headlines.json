@@ -1,7 +1,67 @@
 {
-  "fetchedAt": "2026-12-08T04:42:21.000Z",
+  "fetchedAt": "2026-12-08T05:12:21.000Z",
   "count": 31,
   "headlines": [
+    {
+      "source": "চ্যানেল আই",
+      "title": "ঢাকায় জন্ম নেওয়া সার্কের ৪১ বছর: আঞ্চলিক সহযোগিতার স্বপ্ন কত দূর?",
+      "url": "https://www.channelionline.com/sarc-turns-41-years-old/",
+      "publishedAt": "2026-12-08T04:57:13.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "ন্যাটো ও ইউক্রেন থেকে সেনা প্রত্যাহারের হুমকি",
+      "url": "https://www.daily-bangladesh.com/international/544401",
+      "publishedAt": "2026-12-08T04:56:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "প্রধানমন্ত্রীর সভাপতিত্বে একনেক বৈঠক শুরু, আলোচনায় ১৩ প্রকল্প",
+      "url": "https://www.daily-bangladesh.com/national/544400",
+      "publishedAt": "2026-12-08T04:51:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "বেসামরিক আকাশসীমা ব্যবহারে সব রাষ্ট্রের নির্ধারিত নিয়ম মানা উচিত: জাতিসংঘ",
+      "url": "https://www.prothomalo.com/bangladesh/zuj4b44w2r",
+      "publishedAt": "2026-12-08T04:46:58.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "রাজধানীতে ২৪ ঘণ্টায় ৫৪৯ জনকে আটক করেছে ডিএমপি",
+      "url": "https://www.daily-bangladesh.com/capital/544399",
+      "publishedAt": "2026-12-08T04:46:00.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "ফরিদপুরে বাস-কাভার্ড ভ্যানের মুখোমুখি সংঘর্ষে নিহত ৫",
+      "url": "https://www.channelionline.com/faridpur-bus-covered-van-collision-kills-5/",
+      "publishedAt": "2026-12-08T04:45:39.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "বাজেট প্রণয়নে নাগরিক মতামত জরুরি",
+      "url": "https://www.prothomalo.com/roundtable/d48lh8415p",
+      "publishedAt": "2026-12-08T04:45:34.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "ইয়ামাল নেই, এবার বার্সেলোনার ‘প্রধান চরিত্র’ হতে চান ৮ কোটি ইউরোর গর্ডন",
+      "url": "https://www.prothomalo.com/sports/football/brvz7efxfm",
+      "publishedAt": "2026-12-08T04:45:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "ছোট্ট সুন্দর পাখিগুলো",
+      "url": "https://www.prothomalo.com/bangladesh/environment/x1skk8picz",
+      "publishedAt": "2026-12-08T04:44:13.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "শুভশ্রী, মধুমিতা, দর্শনা, মিমি: নিজের বিয়েতে লাল টুকটুকে বৌয়ের সাজে ৭ টালিউড ডিভা",
+      "url": "https://www.haal.fashion/celeb/look/0ne2wg48ru",
+      "publishedAt": "2026-12-08T04:34:55.000Z"
+    },
     {
       "source": "ডেইলি বাংলাদেশ",
       "title": "জমির বাজারমূল্য নির্ধারণে নতুন বিধিমালা, কার্যকর ১ জানুয়ারি",
@@ -57,12 +117,6 @@
       "publishedAt": "2026-12-08T04:09:00.000Z"
     },
     {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "শ্রীবরদীর ইউএইচএফপিওর বদলির আদেশ বাতিল",
-      "url": "https://www.daily-bangladesh.com/country/544393",
-      "publishedAt": "2026-12-08T04:07:00.000Z"
-    },
-    {
       "source": "চ্যানেল আই",
       "title": "চেলসির মাঠে খেলবে ইউনাইটেড, ম্যানসিটি-লিভারপুল কোথায়?",
       "url": "https://www.channelionline.com/fa-cup-manchester-united-chelsea-manchester-city-draw/",
@@ -73,48 +127,6 @@
       "title": "Winter pitha fair brings RU campus to life",
       "url": "https://en.prothomalo.com/photo/bangladesh/op0jbm9mdf",
       "publishedAt": "2026-12-08T04:02:48.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "বিশ্বকাপ ফাইনালের আগে কী সংকটে পড়েছিল আর্জেন্টিনা দল, মার্তিনেজ পুরোটা না বলে রহস্য রেখে দিলেন",
-      "url": "https://www.prothomalo.com/sports/football/n4wjp2yrop",
-      "publishedAt": "2026-12-08T04:01:47.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "১ কোটি ৭৭ লাখ অনুসারীকে কাঁদিয়ে ২৩ বছর বয়সেই চলে গেলেন ড্যান থাই",
-      "url": "https://www.prothomalo.com/entertainment/world-cinema/kuc3v8g3wv",
-      "publishedAt": "2026-12-08T04:01:35.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "প্রত্যন্ত গ্রামের স্থাপত্য পেল আড়াই কোটি টাকা পুরস্কার, দেখতে কেমন এটি?",
-      "url": "https://www.prothomalo.com/video/bangladesh/qhjarv4swx",
-      "publishedAt": "2026-12-08T04:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "নবাববাড়ির দুষ্প্রাপ্য অ্যালবামের খোঁজে",
-      "url": "https://www.prothomalo.com/onnoalo/treatise/v0axnwvsbv",
-      "publishedAt": "2026-12-08T04:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "এ সময়ের বিয়ের ছবি, অথচ মনে হবে সেই সত্তর–আশির দশকের",
-      "url": "https://www.prothomalo.com/lifestyle/relation/u22tyuwkp5",
-      "publishedAt": "2026-12-08T04:00:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "তালাবদ্ধ ঘরে মিলল চার বছরের শিশুর মরদেহ, ধর্ষণের সন্দেহ স্বজনদের",
-      "url": "https://www.daily-bangladesh.com/country/544392",
-      "publishedAt": "2026-12-08T03:57:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "তুরাগ তীরে লাখো কণ্ঠে আমিন ধ্বনি, শেষ হলো পাঁচ দিনের জোড় ইজতেমা",
-      "url": "https://www.daily-bangladesh.com/country/544391",
-      "publishedAt": "2026-12-08T03:57:00.000Z"
     },
     {
       "source": "Prothom Alo English",
@@ -145,18 +157,6 @@
       "title": "নতুন মহাকাশ টেলিস্কোপে তোলা মহাবিশ্বের প্রথম ছবি প্রকাশ করলো নাসা",
       "url": "https://www.bbc.com/bengali/articles/cry8613l24w1o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-08T03:23:03.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "সংগীতশিল্পী মুস্তাফা জামান আব্বাসীর ৯০তম জন্মদিন",
-      "url": "https://www.channelionline.com/mustafa-zaman-abbasis-90th-birthday/",
-      "publishedAt": "2026-12-08T03:21:57.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "সারা দেশে জুনিয়র বৃত্তি পরীক্ষা শুরু আজ",
-      "url": "https://www.channelionline.com/junior-scholarship-exam-starts-tuesday/",
-      "publishedAt": "2026-12-08T03:18:24.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
