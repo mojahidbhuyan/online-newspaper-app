@@ -1,30 +1,114 @@
 {
-  "fetchedAt": "2026-12-08T05:42:21.000Z",
-  "count": 31,
+  "fetchedAt": "2026-12-08T06:12:20.000Z",
+  "count": 33,
   "headlines": [
     {
+      "source": "চ্যানেল আই",
+      "title": "প্রতিরক্ষা সহযোগিতা বাড়াতে বাংলাদেশ ও চীনের মধ্যে আলোচনা",
+      "url": "https://www.channelionline.com/bangladesh-china-discuss-defense-cooperation/",
+      "publishedAt": "2026-12-08T06:10:26.000Z"
+    },
+    {
       "source": "ডেইলি বাংলাদেশ",
-      "title": "কলার ভেলায় চড়ে ফিরবেন শেখ হাসিনা, রাশেদ খানের কটাক্ষ",
-      "url": "https://www.daily-bangladesh.com/bd-politics/544405",
-      "publishedAt": "2026-12-08T05:34:00.000Z"
+      "title": "সিরাজগঞ্জে মাকে গলা কেটে হত্যা, ছেলেসহ গ্রেপ্তার ৪",
+      "url": "https://daily-bangladesh.com/country/544413",
+      "publishedAt": "2026-12-08T06:09:00.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "জামালপুরে পুলিশ ও নিষিদ্ধ সংগঠন আওয়ামী লীগের দফায় দফায় সংঘর্ষ",
+      "url": "https://www.channelionline.com/jamalpur-police-clash-awami-league/",
+      "publishedAt": "2026-12-08T05:58:35.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "মুক্তিযুদ্ধ আর্কাইভ কেন দরকার",
+      "url": "https://www.prothomalo.com/opinion/column/i5bls28yak",
+      "publishedAt": "2026-12-08T05:57:08.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "অস্বাস্থ্যকর পরিবেশে খাবার পরিবেশন ৪ প্রতিষ্ঠানকে জরিমানা",
+      "url": "https://daily-bangladesh.com/country/544411",
+      "publishedAt": "2026-12-08T05:54:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "রেমিট্যান্স-সংক্রান্ত অভিযোগে সব ব্যাংকে হটলাইন চালুর নির্দেশ",
+      "url": "https://daily-bangladesh.com/economy/544410",
+      "publishedAt": "2026-12-08T05:54:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "যাঁর ঘর থেকে শিশুর লাশ উদ্ধার, অন্যদের সঙ্গে তিনিও খোঁজাখুঁজি করছিলেন",
+      "url": "https://www.prothomalo.com/bangladesh/district/vvp9vm4l7h",
+      "publishedAt": "2026-12-08T05:52:12.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "গহনার লোভে শিশু হত্যার অভিযোগে আটক ১",
+      "url": "https://daily-bangladesh.com/country/544409",
+      "publishedAt": "2026-12-08T05:50:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "‘নিজেকে চিমটি কেটে দেখেছি’, শাবনূরের সঙ্গে নেচে জায়েদ খান",
+      "url": "https://www.prothomalo.com/video/entertainment/rk470tizsk",
+      "publishedAt": "2026-12-08T05:46:04.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "নতুন সচিবালয়ের ভিত্তিপ্রস্তর স্থাপন পিছিয়ে ১২ ফেব্রুয়ারি",
+      "url": "https://daily-bangladesh.com/national/544408",
+      "publishedAt": "2026-12-08T05:46:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "‘নিজেকে চিমটি কেটে দেখেছি’, শাবনূরের সঙ্গে নেচে জায়েদ খান",
+      "url": "https://www.prothomalo.com/video/entertainment/52syfw6dgh",
+      "publishedAt": "2026-12-08T05:45:27.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "এসআরবি–৩ সদর দপ্তরে ককটেল বিস্ফোরণ, আরেকটি ছুড়ে পালানোর সময় যুবক আটক",
+      "url": "https://www.prothomalo.com/bangladesh/crime/cnaq5myjqq",
+      "publishedAt": "2026-12-08T05:42:22.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "$300 limit removed for overseas transactions in healthcare, travel, hotel bookings and education",
+      "url": "https://en.prothomalo.com/business/local/zwzmz4azpt",
+      "publishedAt": "2026-12-08T05:42:05.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "বিশ্বব্যাংকের ভাইস প্রেসিডেন্টের সম্মানে এলজিআরডি মন্ত্রীর নৈশভোজ",
+      "url": "https://daily-bangladesh.com/national/544407",
+      "publishedAt": "2026-12-08T05:42:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "বাংলার মানুষের জীবন ও জীবিকার এবং নদীর কথা",
+      "url": "https://daily-bangladesh.com/agriculture/544406",
+      "publishedAt": "2026-12-08T05:41:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "মানসিক শূন্যতা কাটাতে সন্তানকে খেলাধুলা ও সাংস্কৃতিক চর্চায় যুক্ত করুন",
+      "url": "https://trust.prothomalo.com/activities/drug-abuse/1j8s6cjizz",
+      "publishedAt": "2026-12-08T05:40:00.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Israel’s Eisenkot seeks to expand support after announcing new govt",
+      "url": "https://en.prothomalo.com/international/middle-east/22r818m4o2",
+      "publishedAt": "2026-12-08T05:39:42.000Z"
     },
     {
       "source": "প্রথম আলো",
       "title": "আর্জেন্টিনায় ফেরা হচ্ছে না মেসির, মায়ামিতে থাকার সিদ্ধান্ত",
       "url": "https://www.prothomalo.com/sports/football/ah7ezyabc9",
       "publishedAt": "2026-12-08T05:30:47.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "আমি বিজয় দেখেছি",
-      "url": "https://www.bondhushava.com/feature/7e9voi2h2a",
-      "publishedAt": "2026-12-08T05:30:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "ঢাকায় ই-রিকশা চলবে আট জোনে, নির্ধারিত হচ্ছে সাত রং",
-      "url": "https://www.daily-bangladesh.com/national/544404",
-      "publishedAt": "2026-12-08T05:29:00.000Z"
     },
     {
       "source": "Prothom Alo English",
@@ -37,12 +121,6 @@
       "title": "আড়াই বছরে শেখ হাসিনা একবারও প্রকাশ্যে এলেন না কেন?",
       "url": "https://www.bbc.com/bengali/articles/cqn0d8k1y681o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-08T05:20:13.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "রাশেদ প্রধানের ওপর হামলার অভিযোগ",
-      "url": "https://www.daily-bangladesh.com/bd-politics/544403",
-      "publishedAt": "2026-12-08T05:16:00.000Z"
     },
     {
       "source": "Prothom Alo English",
@@ -63,58 +141,10 @@
       "publishedAt": "2026-12-08T05:12:04.000Z"
     },
     {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "মোদির ব্রাসেলস সফরে ভারত-ইইউ মুক্ত বাণিজ্য চুক্তি সইয়ের সম্ভাবনা",
-      "url": "https://www.daily-bangladesh.com/international/544402",
-      "publishedAt": "2026-12-08T05:12:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "ডলফিনদের ওপর ৪০ বছরের গবেষণায় মিলল দীর্ঘায়ুর সম্ভাব্য রহস্য",
-      "url": "https://www.prothomalo.com/technology/science/dbc20ex3xg",
-      "publishedAt": "2026-12-08T05:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "১৩৩ কোটি টাকায় বিক্রি হলো মাইকেল জ্যাকসনের সেই লাল জ্যাকেট",
-      "url": "https://www.prothomalo.com/entertainment/song/4ebgnwgie0",
-      "publishedAt": "2026-12-08T05:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "জোড়া মহিষের দৌড় প্রতিযোগিতা, কী এই কাম্বালা উৎসব?",
-      "url": "https://www.prothomalo.com/video/international/zy84w29va0",
-      "publishedAt": "2026-12-08T05:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "জোড়া মহিষের দৌড় প্রতিযোগিতা, কী এই কাম্বালা উৎসব?",
-      "url": "https://www.prothomalo.com/video/international/7n5es4ok3a",
-      "publishedAt": "2026-12-08T05:00:00.000Z"
-    },
-    {
       "source": "চ্যানেল আই",
       "title": "ঢাকায় জন্ম নেওয়া সার্কের ৪১ বছর: আঞ্চলিক সহযোগিতার স্বপ্ন কত দূর?",
       "url": "https://www.channelionline.com/sarc-turns-41-years-old/",
       "publishedAt": "2026-12-08T04:57:13.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "ন্যাটো ও ইউক্রেন থেকে সেনা প্রত্যাহারের হুমকি",
-      "url": "https://www.daily-bangladesh.com/international/544401",
-      "publishedAt": "2026-12-08T04:56:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "প্রধানমন্ত্রীর সভাপতিত্বে একনেক বৈঠক শুরু, আলোচনায় ১৩ প্রকল্প",
-      "url": "https://www.daily-bangladesh.com/national/544400",
-      "publishedAt": "2026-12-08T04:51:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "রাজধানীতে ২৪ ঘণ্টায় ৫৪৯ জনকে আটক করেছে ডিএমপি",
-      "url": "https://www.daily-bangladesh.com/capital/544399",
-      "publishedAt": "2026-12-08T04:46:00.000Z"
     },
     {
       "source": "চ্যানেল আই",
@@ -135,18 +165,6 @@
       "publishedAt": "2026-12-08T04:21:59.000Z"
     },
     {
-      "source": "চ্যানেল আই",
-      "title": "রাষ্ট্রপতির সঙ্গে আইসিআরসি প্রেসিডেন্টের সাক্ষাৎ",
-      "url": "https://www.channelionline.com/icrc-president-meets-president-expresses-hope-working-together/",
-      "publishedAt": "2026-12-08T04:20:57.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "চেলসির মাঠে খেলবে ইউনাইটেড, ম্যানসিটি-লিভারপুল কোথায়?",
-      "url": "https://www.channelionline.com/fa-cup-manchester-united-chelsea-manchester-city-draw/",
-      "publishedAt": "2026-12-08T04:05:14.000Z"
-    },
-    {
       "source": "Prothom Alo English",
       "title": "Winter pitha fair brings RU campus to life",
       "url": "https://en.prothomalo.com/photo/bangladesh/op0jbm9mdf",
@@ -157,12 +175,6 @@
       "title": "Maximum preparations underway to rescue 3 hostages, talks continue",
       "url": "https://en.prothomalo.com/bangladesh/h9gztwmsd7",
       "publishedAt": "2026-12-08T03:56:54.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "Naim century not enough as South Africa beat Bangladesh",
-      "url": "https://en.prothomalo.com/sports/cricket/07020l90dc",
-      "publishedAt": "2026-12-08T03:28:41.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
@@ -193,12 +205,12 @@
     {
       "source": "প্রথম আলো",
       "ok": true,
-      "items": 6
+      "items": 7
     },
     {
       "source": "Prothom Alo English",
       "ok": true,
-      "items": 6
+      "items": 7
     },
     {
       "source": "বিবিসি বাংলা",
