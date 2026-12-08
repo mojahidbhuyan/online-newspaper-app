@@ -1,7 +1,61 @@
 {
-  "fetchedAt": "2026-12-08T03:12:19.000Z",
-  "count": 25,
+  "fetchedAt": "2026-12-08T03:42:21.000Z",
+  "count": 27,
   "headlines": [
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "বাংলাদেশের জনগণ আমাদের ভাই ও বন্ধু: মাহমুদ আব্বাস",
+      "url": "https://www.daily-bangladesh.com/national/544388",
+      "publishedAt": "2026-12-08T03:36:00.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Naim century not enough as South Africa beat Bangladesh",
+      "url": "https://en.prothomalo.com/sports/cricket/07020l90dc",
+      "publishedAt": "2026-12-08T03:28:41.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "গাজায় তাঁবুর ওপর দেয়াল ধসে নিহত ১, আহত ৪",
+      "url": "https://www.channelionline.com/gaza-displaced-tent-wall-collapse/",
+      "publishedAt": "2026-12-08T03:27:23.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "যুক্তরাষ্ট্রে হামজনিত মৃত্যু গণনায় নতুন মানদণ্ড অনুমোদন",
+      "url": "https://www.channelionline.com/us-measles-death-count-new-definition/",
+      "publishedAt": "2026-12-08T03:25:04.000Z"
+    },
+    {
+      "source": "বিবিসি বাংলা",
+      "title": "নতুন মহাকাশ টেলিস্কোপে তোলা মহাবিশ্বের প্রথম ছবি প্রকাশ করলো নাসা",
+      "url": "https://www.bbc.com/bengali/articles/cry8613l24w1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-08T03:23:03.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "সংগীতশিল্পী মুস্তাফা জামান আব্বাসীর ৯০তম জন্মদিন",
+      "url": "https://www.channelionline.com/mustafa-zaman-abbasis-90th-birthday/",
+      "publishedAt": "2026-12-08T03:21:57.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "সারা দেশে জুনিয়র বৃত্তি পরীক্ষা শুরু আজ",
+      "url": "https://www.channelionline.com/junior-scholarship-exam-starts-tuesday/",
+      "publishedAt": "2026-12-08T03:18:24.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "সকালেই পড়ুন আলোচিত ৫ খবর",
+      "url": "https://www.prothomalo.com/bangladesh/oxdsehg6zw",
+      "publishedAt": "2026-12-08T03:14:01.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "রোহিঙ্গা গণহত্যা: আইসিজের রায়ের পর জাতিসংঘে প্রথম প্রস্তাব গৃহীত",
+      "url": "https://www.channelionline.com/rohingya-genocide-first-resolution-adopted-un-following-icj/",
+      "publishedAt": "2026-12-08T03:13:51.000Z"
+    },
     {
       "source": "চ্যানেল আই",
       "title": "বৈদেশিক মুদ্রার রিজার্ভ বেড়ে ৩৪ বিলিয়ন ডলার ছাড়িয়েছে",
@@ -15,70 +69,34 @@
       "publishedAt": "2026-12-08T03:07:18.000Z"
     },
     {
-      "source": "চ্যানেল আই",
-      "title": "ওমানের মুসান্দামে তিন দিন বিক্ষিপ্ত বৃষ্টির পূর্বাভাস",
-      "url": "https://www.channelionline.com/oman-weather-musandam-december-rain/",
-      "publishedAt": "2026-12-08T03:04:17.000Z"
+      "source": "প্রথম আলো",
+      "title": "বিপুল অর্থের মালিক, তারপরও কেন ব্যাংক থেকে ঋণ নেন অতিধনীরা",
+      "url": "https://www.prothomalo.com/business/world-business/wiy8s1v8h3",
+      "publishedAt": "2026-12-08T03:00:00.000Z"
     },
     {
-      "source": "চ্যানেল আই",
-      "title": "রোমান টেলিস্কোপের প্রথম ছবি প্রকাশ, একটিতেই ৩০ কোটি তারা",
-      "url": "https://www.channelionline.com/nasa-roman-telescope-first-images/",
-      "publishedAt": "2026-12-08T03:01:17.000Z"
+      "source": "প্রথম আলো",
+      "title": "পাকিস্তানে ক্রিকেট দেখতে গিয়েছিলেন মার্কিন প্রেসিডেন্ট, এরপর যা হয়েছিল",
+      "url": "https://www.prothomalo.com/sports/cricket/pm103xhcl6",
+      "publishedAt": "2026-12-08T03:00:00.000Z"
     },
     {
-      "source": "চ্যানেল আই",
-      "title": "পাপুয়ায় সহিংসতায় সরানো হলো ৯৬১ জন, চিকিৎসায় নতুন দল",
-      "url": "https://www.channelionline.com/indonesia-papua-wamena-evacuation-health-team/",
-      "publishedAt": "2026-12-08T02:49:46.000Z"
+      "source": "প্রথম আলো",
+      "title": "প্রোডাক্ট কোড কীভাবে আবিষ্কার হলো",
+      "url": "https://www.bondhushava.com/feature/8nah76c4q8",
+      "publishedAt": "2026-12-08T03:00:00.000Z"
     },
     {
-      "source": "চ্যানেল আই",
-      "title": "আজকের আবহাওয়া যেমন থাকবে",
-      "url": "https://www.channelionline.com/dhaka-sky-may-cloudy-temperature-unchanged/",
-      "publishedAt": "2026-12-08T02:41:08.000Z"
+      "source": "প্রথম আলো",
+      "title": "গঙ্গা চুক্তি নবায়ন নিয়ে ভারতের অস্পষ্ট জবাব",
+      "url": "https://www.prothomalo.com/video/bangladesh/7mhiknm3kl",
+      "publishedAt": "2026-12-08T03:00:00.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
       "title": "পত্রিকা: 'জিম্মি রেখে স্বতন্ত্র আঞ্চলিক পরিষদ দাবি কেএনএফের'",
       "url": "https://www.bbc.com/bengali/articles/c6jd78mx5z2mo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-08T02:39:48.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "টানা তৃতীয় দিনের মতো বিশ্বের সবচেয়ে দূষিত নগরী ঢাকা, ‘দুর্যোগপূর্ণ’ এক স্থান",
-      "url": "https://www.prothomalo.com/bangladesh/environment/944lcfw836",
-      "publishedAt": "2026-12-08T02:39:39.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "স্কুলে দ্বিতীয় থেকে নবম শ্রেণিতে ভর্তি: জেলা-উপজেলায় পরীক্ষা নিয়ে নতুন নির্দেশনা মাউশির",
-      "url": "https://www.prothomalo.com/education/admission/1bq9qvgv3b",
-      "publishedAt": "2026-12-08T02:34:41.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "ঘোড়া লালু ও কালুর হালচাষেই চলে গোলাপ মিয়ার সংসার",
-      "url": "https://www.prothomalo.com/bangladesh/district/t49f2wbefk",
-      "publishedAt": "2026-12-08T02:30:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "বিদেশ যেতে কোন ব্যাংক কত টাকা  ঋণ দেয়",
-      "url": "https://www.prothomalo.com/business/personal-finance/bzubm8qrpn",
-      "publishedAt": "2026-12-08T02:30:00.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "স্থায়ী শান্তি নিশ্চিত করে এমন চুক্তি চায় ইরান: আরাগচি",
-      "url": "https://www.channelionline.com/iran-wants-lasting-peace-deal-araghchi/",
-      "publishedAt": "2026-12-08T02:10:57.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "৫২তম বিসিএস কি ডিসেম্বরেই, যা বলছে পিএসসি",
-      "url": "https://www.prothomalo.com/chakri/employment/x1x4q5r6wu",
-      "publishedAt": "2026-12-08T02:09:25.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
@@ -123,12 +141,6 @@
       "publishedAt": "2026-12-07T18:16:00.000Z"
     },
     {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "পেশা সাংবাদিকতা, নেশা মানবসেবা",
-      "url": "https://www.daily-bangladesh.com/country/544377",
-      "publishedAt": "2026-12-07T16:38:00.000Z"
-    },
-    {
       "source": "বিবিসি বাংলা",
       "title": "দলত্যাগ-বিরোধী আইন থাকা সত্ত্বেও ডিলিমিটেশন বিলে 'বিদ্রোহী' এমপিদের ভোট যে কারণে বৈধ",
       "url": "https://www.bbc.com/bengali/articles/cq8j4kp3714po?at_medium=RSS&at_campaign=rss",
@@ -162,12 +174,12 @@
     {
       "source": "Prothom Alo English",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "source": "বিবিসি বাংলা",
       "ok": true,
-      "items": 5
+      "items": 6
     },
     {
       "source": "দ্য ডেইলি স্টার",
