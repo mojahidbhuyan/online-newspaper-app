@@ -1,7 +1,13 @@
 {
-  "fetchedAt": "2026-12-08T03:04:15.000Z",
+  "fetchedAt": "2026-12-08T03:05:31.000Z",
   "count": 27,
   "headlines": [
+    {
+      "source": "চ্যানেল আই",
+      "title": "ওমানের মুসান্দামে তিন দিন বিক্ষিপ্ত বৃষ্টির পূর্বাভাস",
+      "url": "https://www.channelionline.com/oman-weather-musandam-december-rain/",
+      "publishedAt": "2026-12-08T03:04:17.000Z"
+    },
     {
       "source": "চ্যানেল আই",
       "title": "রোমান টেলিস্কোপের প্রথম ছবি প্রকাশ, একটিতেই ৩০ কোটি তারা",
@@ -91,12 +97,6 @@
       "title": "আজ টানা ৯ ঘণ্টা বিদ্যুৎ থাকবে না যেসব এলাকায়",
       "url": "https://www.channelionline.com/9-hours-no-electricity-areas/",
       "publishedAt": "2026-12-08T01:30:53.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "যুক্তরাজ্যে ২৬ মে থেকে ১৬ বছরের কম বয়সীদের সোশ্যাল মিডিয়া অ্যাকাউন্টে নিষেধাজ্ঞা",
-      "url": "https://www.channelionline.com/uk-bans-social-media-under-16s/",
-      "publishedAt": "2026-12-07T23:57:19.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
