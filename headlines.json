@@ -1,7 +1,19 @@
 {
-  "fetchedAt": "2026-12-08T03:05:31.000Z",
-  "count": 27,
+  "fetchedAt": "2026-12-08T03:12:19.000Z",
+  "count": 25,
   "headlines": [
+    {
+      "source": "চ্যানেল আই",
+      "title": "বৈদেশিক মুদ্রার রিজার্ভ বেড়ে ৩৪ বিলিয়ন ডলার ছাড়িয়েছে",
+      "url": "https://www.channelionline.com/foreign-exchange-reserves-have-risen-over-34-billion/",
+      "publishedAt": "2026-12-08T03:10:11.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "টানা তৃতীয় দিন বায়ুদূষণে শীর্ষে ঢাকা",
+      "url": "https://www.channelionline.com/dhaka-leads-air-pollution-third-day/",
+      "publishedAt": "2026-12-08T03:07:18.000Z"
+    },
     {
       "source": "চ্যানেল আই",
       "title": "ওমানের মুসান্দামে তিন দিন বিক্ষিপ্ত বৃষ্টির পূর্বাভাস",
@@ -69,34 +81,10 @@
       "publishedAt": "2026-12-08T02:09:25.000Z"
     },
     {
-      "source": "প্রথম আলো",
-      "title": "ঘাঁটিগুলো ছেড়ে পালাচ্ছে পাকিস্তানি সেনা, গোপন বৈঠক ওয়াশিংটনে",
-      "url": "https://www.prothomalo.com/bangladesh/yooj7jc58w",
-      "publishedAt": "2026-12-08T02:02:38.000Z"
-    },
-    {
       "source": "বিবিসি বাংলা",
       "title": "ইনফ্লুয়েঞ্জা ভ্যাকসিন কী? চিকিৎসকেরা কেন  টিকা নেওয়ার পরামর্শ দেন?",
       "url": "https://www.bbc.com/bengali/articles/ck5y1q2e9ny3o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-08T02:01:53.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "অশ্লীল সিনেমার ভিড়ে হারিয়ে যান এই জনপ্রিয় চিত্রনায়িকা, ১৩ ছবিতে দেখুন তাঁর শেয়ার করা আকর্ষণীয় সব ফ্যাশন মোমেন্ট",
-      "url": "https://www.haal.fashion/celeb/look/93tbwtk23e",
-      "publishedAt": "2026-12-08T02:00:00.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "নাইজেরিয়ার প্লাতোতে হামলায় নিহত বেড়ে ৯৮, নিখোঁজ ১১",
-      "url": "https://www.channelionline.com/nigeria-plateau-attacks-troop-deployment/",
-      "publishedAt": "2026-12-08T01:47:02.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "আজ টানা ৯ ঘণ্টা বিদ্যুৎ থাকবে না যেসব এলাকায়",
-      "url": "https://www.channelionline.com/9-hours-no-electricity-areas/",
-      "publishedAt": "2026-12-08T01:30:53.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
@@ -153,23 +141,23 @@
       "publishedAt": "2026-12-07T10:44:45.000Z"
     },
     {
+      "source": "প্রথম আলো",
+      "title": "জুনিয়র বৃত্তি পরীক্ষা আজ শুরু, পরীক্ষার্থী ৩ লাখ ৮১ হাজার, পরীক্ষার হলে ১০ করণীয়",
+      "url": "https://www.prothomalo.com/education/examination/qlqrkdop9o",
+      "publishedAt": "2026-12-07T06:47:09.000Z"
+    },
+    {
       "source": "বিবিসি বাংলা",
       "title": "শেখ হাসিনার দেশে ফেরার প্রশ্নে ভারতের সাথে সমঝোতায় যেতে চায় না বিএনপি সরকার",
       "url": "https://www.bbc.com/bengali/articles/cq8j4x44lmp1o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-07T05:35:13.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "নেতানিয়াহু বাদ,  ইসরায়েলে সরকার গঠনের ঘোষণা আইজেনকোটের",
-      "url": "https://www.bbc.com/bengali/articles/cmx28rx02x7zo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-07T03:11:34.000Z"
     }
   ],
   "feeds": [
     {
       "source": "প্রথম আলো",
       "ok": true,
-      "items": 7
+      "items": 6
     },
     {
       "source": "Prothom Alo English",
@@ -179,7 +167,7 @@
     {
       "source": "বিবিসি বাংলা",
       "ok": true,
-      "items": 6
+      "items": 5
     },
     {
       "source": "দ্য ডেইলি স্টার",
