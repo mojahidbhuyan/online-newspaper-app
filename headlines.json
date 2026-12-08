@@ -1,180 +1,156 @@
 {
-  "fetchedAt": "2026-12-08T07:11:20.000Z",
-  "count": 33,
+  "fetchedAt": "2026-12-08T19:39:17.000Z",
+  "count": 28,
   "headlines": [
     {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "সিরাজগঞ্জে সুগন্ধি ধান চাষে কৃষকদের আগ্রহ বাড়ছে",
-      "url": "https://www.daily-bangladesh.com/country/544426",
-      "publishedAt": "2026-12-08T07:10:00.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "সেঞ্চুরিয়ান নাঈমের ‘শক্তির’ জায়গাটা জানা গেল",
-      "url": "https://www.channelionline.com/fifty-cricket-naim-strength/",
-      "publishedAt": "2026-12-08T07:05:14.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "আবারও ইউএভি প্রবেশ করলে বিভিন্ন পদক্ষেপ নেওয়া হতে পারে: উপদেষ্টা",
-      "url": "https://www.daily-bangladesh.com/national/544425",
-      "publishedAt": "2026-12-08T07:03:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "সালমান শাহ হত্যা মামলার তদন্ত প্রতিবেদন ১৪ জানুয়ারি",
-      "url": "https://www.daily-bangladesh.com/law-and-court/544424",
-      "publishedAt": "2026-12-08T06:58:00.000Z"
+      "source": "প্রথম আলো",
+      "title": "মত, পথে ভিন্নতা থাকলেও দেশের স্বার্থে ঐক্যবদ্ধ থাকতে হবে: মাহদী আমিন",
+      "url": "https://www.prothomalo.com/bangladesh/1wfeo0lm8a",
+      "publishedAt": "2026-12-08T19:11:53.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "নেতানিয়াহুর কারণে যুক্তরাষ্ট্রের সঙ্গে ইসরায়েলের ক্ষতিগ্রস্ত সম্পর্ক কি স্বাভাবিক করতে পারবেন আইজেনকট",
-      "url": "https://www.prothomalo.com/world/middle-east/yjc9k1w2db",
-      "publishedAt": "2026-12-08T06:54:54.000Z"
+      "title": "আরাকান আর্মির জমি দখল রোহিঙ্গাদের মিয়ানমারে ফেরাকে চ্যালেঞ্জিং করে তুলছে",
+      "url": "https://www.prothomalo.com/bangladesh/biwrvfhls3",
+      "publishedAt": "2026-12-08T19:05:54.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
-      "title": "নিলামে রেকর্ড গড়ল মাইকেল জ্যাকসনের বিখ্যাত লাল জ্যাকেট",
-      "url": "https://www.daily-bangladesh.com/entertainment/544423",
-      "publishedAt": "2026-12-08T06:53:00.000Z"
+      "title": "১০ ডিসেম্বর পাঁচ নারী পাচ্ছেন বেগম রোকেয়া পদক",
+      "url": "https://daily-bangladesh.com/national/544509",
+      "publishedAt": "2026-12-08T18:58:00.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
-      "title": "টঙ্গীতে চাপাতির কোপে পাঠাও চালক নিহত, আহত ২",
-      "url": "https://www.daily-bangladesh.com/country/544422",
-      "publishedAt": "2026-12-08T06:53:00.000Z"
+      "title": "দুর্নীতি: ভবিষ্যৎ প্রজন্মের স্বপ্ন চুরির অপরাধ",
+      "url": "https://daily-bangladesh.com/opinion/544508",
+      "publishedAt": "2026-12-08T18:53:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "রণবীরের সঙ্গে নেইমারের জমিয়ে আড্ডা!",
+      "url": "https://daily-bangladesh.com/entertainment/544507",
+      "publishedAt": "2026-12-08T18:34:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "রশিতে বাঁধা বিড়ালের নতুন ঠিকানা প্রধানমন্ত্রীর বাসভবন",
+      "url": "https://www.prothomalo.com/video/bangladesh/vyowx8dvin",
+      "publishedAt": "2026-12-08T18:32:06.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "সুরেশ-বিজয় দেবেরাকোন্ডা প্রথমবারের মতো জুটি বাঁধলেন",
+      "url": "https://daily-bangladesh.com/entertainment/544506",
+      "publishedAt": "2026-12-08T18:31:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "মারজুক এশিয়া ওপেন তায়কোয়ান্দোয় স্বর্ণ জিতলেন",
+      "url": "https://daily-bangladesh.com/sports/544505",
+      "publishedAt": "2026-12-08T18:28:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "অপূর্ব ও শার্লিন ৬ বছর পর ‘নীলপরী’ নাটকে জুটি বাঁধলেন",
+      "url": "https://daily-bangladesh.com/entertainment/544504",
+      "publishedAt": "2026-12-08T18:27:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "বর্জ্য থেকে বিদ্যুৎ উৎপাদনে ১০ সদস্যের জাতীয় কমিটি, চূড়ান্ত সিদ্ধান্ত নেবে তারাই",
+      "url": "https://www.prothomalo.com/bangladesh/pvv0kofk8i",
+      "publishedAt": "2026-12-08T18:09:53.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "কুমিল্লায় মহাসড়কে চলন্ত স্লিপার বাসে আগুন, হুড়োহুড়ি করে নামার সময় আহত ৫ যাত্রী",
+      "url": "https://www.prothomalo.com/bangladesh/district/twdpfgid13",
+      "publishedAt": "2026-12-08T17:51:20.000Z"
     },
     {
       "source": "চ্যানেল আই",
-      "title": "রোহিঙ্গা নিয়ে জাতিসংঘের প্রস্তাবকে ‘গুরুত্বপূর্ণ মাইলফলক’ বলল ওআইসি",
-      "url": "https://www.channelionline.com/rohingya-justice-another-step/",
-      "publishedAt": "2026-12-08T06:51:49.000Z"
+      "title": "আন্তর্জাতিক বাজারে টিকে থাকতে ফ্যাশন শিল্পে উদ্ভাবনের তাগিদ",
+      "url": "https://www.channelionline.com/fashion-industry-needs-innovation/",
+      "publishedAt": "2026-12-08T17:35:59.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "কর্মসংস্থানের সুযোগ বাড়াতে বিশ্ববিদ্যালয়ে তৃতীয় ভাষা শিক্ষার উদ্যোগ ইউজিসির",
+      "url": "https://www.prothomalo.com/bangladesh/tk7efm5849",
+      "publishedAt": "2026-12-08T17:35:54.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "ঝালকাঠিতে আদালত ভবনের ফটকে বিষপানের চেষ্টা, নারী গ্রেপ্তার",
+      "url": "https://www.prothomalo.com/bangladesh/district/quj02s0yfp",
+      "publishedAt": "2026-12-08T17:33:16.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "চলনবিলে ‘সাদা সোনা’ রসুন আবাদে ব্যস্ত কৃষক,সার সংকট ও বাড়তি দামে",
+      "url": "https://daily-bangladesh.com/country/544502",
+      "publishedAt": "2026-12-08T17:23:00.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "তিন জেলায় নতুন ডিসি",
+      "url": "https://www.channelionline.com/new-dc-got-three-districts/",
+      "publishedAt": "2026-12-08T17:19:15.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "‘বুমরাহ ছাড়া সাদা বলে ভাণ্ডার শূন্য’, ভারতের বোলিং নিয়ে সতর্কবার্তা অশ্বিনের",
+      "url": "https://www.channelionline.com/jasprit-bumrah-ravichandran-ashwin-lead-sports/",
+      "publishedAt": "2026-12-08T17:14:42.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "বিতর্ক অস্ট্রেলিয়াকে আরও ঐক্যবদ্ধ করতে পারে, সতর্ক করলেন ল্যাথাম",
+      "url": "https://www.channelionline.com/australia-new-zealand-tom-latham-lead-sports/",
+      "publishedAt": "2026-12-08T17:11:03.000Z"
     },
     {
       "source": "Prothom Alo English",
-      "title": "Water resources minister’s letter: India gives vague response on Ganges Treaty renewal",
-      "url": "https://en.prothomalo.com/bangladesh/6sgjbjn0ou",
-      "publishedAt": "2026-12-08T06:50:40.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "নোয়াখালীতে হঠাৎ ভেঙে পড়ল মঞ্চ, কেমন আছেন অ্যাশেজের সদস্যরা",
-      "url": "https://www.prothomalo.com/entertainment/song/0s8oov24r7",
-      "publishedAt": "2026-12-08T06:49:13.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "গঙ্গা চুক্তির মেয়াদ শেষ হতে আর চার দিন, আলোচনায় আগ্রহ দেখাচ্ছে না ভারত",
-      "url": "https://www.prothomalo.com/bangladesh/mwgkzlpcbz",
-      "publishedAt": "2026-12-08T06:48:21.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "সপ্তাহে ৬ দিন মাংস, ১ দিন উপোস চিড়িয়াখানার বাঘ-সিংহদের",
-      "url": "https://www.prothomalo.com/video/bangladesh/7svefm2an0",
-      "publishedAt": "2026-12-08T06:45:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "সপ্তাহে ৬ দিন মাংস, ১ দিন উপোস চিড়িয়াখানার বাঘ-সিংহদের",
-      "url": "https://www.prothomalo.com/video/bangladesh/9d9kl618km",
-      "publishedAt": "2026-12-08T06:45:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "রংপুরের সিদল, ঘর থেকে অনলাইনে",
-      "url": "https://www.prothomalo.com/photo/bangladesh/xf7psfdzu4",
-      "publishedAt": "2026-12-08T06:42:34.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "নারীদের হরমোন প্রতি মিনিটে অবস্থা পাল্টায়",
-      "url": "https://www.daily-bangladesh.com/women/544421",
-      "publishedAt": "2026-12-08T06:42:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "প্রতিরক্ষা উপদেষ্টার সঙ্গে চীনা কূটনীতিকের সৌজন্য সাক্ষাৎ",
-      "url": "https://www.daily-bangladesh.com/national/544420",
-      "publishedAt": "2026-12-08T06:41:00.000Z"
+      "title": "Culture of waste and risky economy",
+      "url": "https://en.prothomalo.com/opinion/op-ed/g65c122hft",
+      "publishedAt": "2026-12-08T17:05:00.000Z"
     },
     {
       "source": "চ্যানেল আই",
-      "title": "অর্থসংকটে অনিশ্চিত মধুবালার বায়োপিক!",
-      "url": "https://www.channelionline.com/biopic-madhubala-uncertain-due-financial-crisis/",
-      "publishedAt": "2026-12-08T06:40:58.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "কোটিপতি বৈভব সূর্যবংশীকে কেন হাতখরচ না দিয়ে বকা দেন তাঁর বাবা",
-      "url": "https://www.prothomalo.com/sports/cricket/aydppqvsww",
-      "publishedAt": "2026-12-08T06:33:55.000Z"
+      "title": "ফিক্সিং প্রমাণিত, বাফুফেকে টপকে শাস্তিদাতা হবে ক্রীড়া মন্ত্রণালয়",
+      "url": "https://www.channelionline.com/bafufec-case-fixing-proven/",
+      "publishedAt": "2026-12-08T16:08:12.000Z"
     },
     {
       "source": "চ্যানেল আই",
-      "title": "সব যুদ্ধের বিরোধিতা করে ১৯৭১ এর ভয়াবহতা থেকে জন্ম নেওয়া বাংলাদেশ: রাষ্ট্রপতি",
-      "url": "https://www.channelionline.com/bangladesh-born-1971-horror-opposes-all-wars/",
-      "publishedAt": "2026-12-08T06:29:25.000Z"
+      "title": "ফেডারেশন কাপে ৭ গোলের বড় জয় আবাহনীর",
+      "url": "https://www.channelionline.com/federation-cup-abahani-win-7-goals/",
+      "publishedAt": "2026-12-08T16:01:29.000Z"
     },
     {
       "source": "চ্যানেল আই",
-      "title": "প্রতিরক্ষা সহযোগিতা বাড়াতে বাংলাদেশ ও চীনের মধ্যে আলোচনা",
-      "url": "https://www.channelionline.com/bangladesh-china-discuss-defense-cooperation/",
-      "publishedAt": "2026-12-08T06:10:26.000Z"
+      "title": "সূরা আন-নাবা: মহান আল্লাহর ক্ষমতা ও পরকালের অবশ্যম্ভাবী সত্যের স্মরণ",
+      "url": "https://www.channelionline.com/surah-naba-great-allah-power/",
+      "publishedAt": "2026-12-08T15:54:23.000Z"
     },
     {
-      "source": "চ্যানেল আই",
-      "title": "জামালপুরে পুলিশ ও নিষিদ্ধ সংগঠন আওয়ামী লীগের দফায় দফায় সংঘর্ষ",
-      "url": "https://www.channelionline.com/jamalpur-police-clash-awami-league/",
-      "publishedAt": "2026-12-08T05:58:35.000Z"
+      "source": "বিবিসি বাংলা",
+      "title": "ক্রেডিট বা ডেবিট কার্ডে আন্তর্জাতিক লেনদেনে ৩০০ ডলারের সীমা কোথায়?",
+      "url": "https://www.bbc.com/bengali/articles/cvj6lpkkky71o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-08T12:01:56.000Z"
     },
     {
-      "source": "Prothom Alo English",
-      "title": "$300 limit removed for overseas transactions in healthcare, travel, hotel bookings and education",
-      "url": "https://en.prothomalo.com/business/local/zwzmz4azpt",
-      "publishedAt": "2026-12-08T05:42:05.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "Israel’s Eisenkot seeks to expand support after announcing new govt",
-      "url": "https://en.prothomalo.com/international/middle-east/22r818m4o2",
-      "publishedAt": "2026-12-08T05:39:42.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "All states should follow rules on use of civilian airspace: UN",
-      "url": "https://en.prothomalo.com/bangladesh/i3myz3ciws",
-      "publishedAt": "2026-12-08T05:25:59.000Z"
+      "source": "বিবিসি বাংলা",
+      "title": "ভারতে বিমানের জ্বালানি খরচ ১৭ শতাংশ কমলেও টিকিটের দাম কি কমবে?",
+      "url": "https://www.bbc.com/bengali/articles/cqe87jkz868no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-08T10:04:34.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
       "title": "আড়াই বছরে শেখ হাসিনা একবারও প্রকাশ্যে এলেন না কেন?",
       "url": "https://www.bbc.com/bengali/articles/cqn0d8k1y681o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-08T05:20:13.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "Ukraine's Zelensky urges US pressure on Russia as Trump threatens more funding cuts",
-      "url": "https://en.prothomalo.com/international/shfp4a55a4",
-      "publishedAt": "2026-12-08T05:14:00.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "আসাদ শাসনের পতনের দুই বছর: কোথায় দাঁড়িয়ে সিরিয়া?",
-      "url": "https://www.channelionline.com/two-years-syria-stand/",
-      "publishedAt": "2026-12-08T05:13:21.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "5 killed in head-on collision between bus and covered van",
-      "url": "https://en.prothomalo.com/bangladesh/accident/b9bz3d1b8r",
-      "publishedAt": "2026-12-08T04:21:59.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "Winter pitha fair brings RU campus to life",
-      "url": "https://en.prothomalo.com/photo/bangladesh/op0jbm9mdf",
-      "publishedAt": "2026-12-08T04:02:48.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
@@ -193,12 +169,6 @@
       "title": "ইনফ্লুয়েঞ্জা ভ্যাকসিন কী? চিকিৎসকেরা কেন  টিকা নেওয়ার পরামর্শ দেন?",
       "url": "https://www.bbc.com/bengali/articles/ck5y1q2e9ny3o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-08T02:01:53.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "কেএনএফ-এর সাথে আলোচনা কীভাবে হচ্ছে, কী জানা যাচ্ছে",
-      "url": "https://www.bbc.com/bengali/articles/cqe9kmdy7zgxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-07T10:44:45.000Z"
     }
   ],
   "feeds": [
@@ -210,12 +180,12 @@
     {
       "source": "Prothom Alo English",
       "ok": true,
-      "items": 7
+      "items": 1
     },
     {
       "source": "বিবিসি বাংলা",
       "ok": true,
-      "items": 5
+      "items": 6
     },
     {
       "source": "দ্য ডেইলি স্টার",
