@@ -1,144 +1,204 @@
 {
-  "fetchedAt": "2026-12-09T18:09:19.000Z",
-  "count": 28,
+  "fetchedAt": "2026-12-10T07:45:12.000Z",
+  "count": 35,
   "headlines": [
     {
-      "source": "প্রথম আলো",
-      "title": "ট্রাম্প প্রশাসন চায় না ইউক্রেন যুদ্ধে জিতুক: জেলেনস্কি",
-      "url": "https://www.prothomalo.com/world/usa/1rkkdipq7e",
-      "publishedAt": "2026-12-09T17:56:54.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "‘জোকোভিচ ২৫তম গ্র্যান্ড স্লাম জিততে পারবে না’: নাদালের ভবিষ্যদ্বাণী",
-      "url": "https://www.prothomalo.com/sports/tennis/2slhgg1frf",
-      "publishedAt": "2026-12-09T17:45:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "চাঁপাইনবাবগঞ্জের গোপালভোগ আম পেল জিআই স্বীকৃতি",
-      "url": "https://www.prothomalo.com/video/bangladesh/0knx9ohv7s",
-      "publishedAt": "2026-12-09T17:41:58.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "কিশোরের ঝুলন্ত লাশ উদ্ধারের ৪৮ দিন পর জানা গেল ঘটনাটি আত্মহত্যা ছিল না",
-      "url": "https://www.prothomalo.com/bangladesh/district/9a8ii0rx93",
-      "publishedAt": "2026-12-09T17:37:19.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "সরকার গঠনে আস্থা ভোটের আগে নেতানিয়াহুর হাত ছেড়ে আইজেনকটের পাশে ইউটিজে",
-      "url": "https://www.prothomalo.com/world/middle-east/arql39vra9",
-      "publishedAt": "2026-12-09T17:26:10.000Z"
-    },
-    {
       "source": "চ্যানেল আই",
-      "title": "সরকারি সার্ভারে সাইবার হামলা, সর্বোচ্চ সতর্কতা জারি",
-      "url": "https://www.channelionline.com/cyber-attack-government-server-high-alert-issued/",
-      "publishedAt": "2026-12-09T17:19:37.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "প্যারাগুয়েতে ঝড়ে অন্তত ১১ জন নিহত, রাজধানীতে বিদ্যুৎ বিভ্রাট",
-      "url": "https://www.channelionline.com/paraguay-storm-deaths-asuncion-power-outages/",
-      "publishedAt": "2026-12-09T17:09:38.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "মোটরসাইকেলে এসে স্বেচ্ছাসেবক দল নেতাকে প্রকাশ্যে গুলি করে হত্যা",
-      "url": "https://www.prothomalo.com/video/bangladesh/nl7kpe1928",
-      "publishedAt": "2026-12-09T17:05:48.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "সকালে পত্রিকা বিক্রি, বিকেলে ঘটকালি; ইব্রাহিমের হাত ধরে ১ হাজার ৭০১ বিয়ে",
-      "url": "https://www.channelionline.com/ibrahim-arranges-1701-weddings/",
-      "publishedAt": "2026-12-09T17:00:06.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "সীমান্তে নজরদারি ও নিরাপত্তা জোরদারে হেলিকপ্টার ও ড্রোন কেনার উদ্যোগ বিজিবির",
-      "url": "https://www.prothomalo.com/bangladesh/lrhsnswhx0",
-      "publishedAt": "2026-12-09T16:59:00.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "দরিদ্র চা-দোকানির ৪৩ ইউনিটের বিদ্যুৎ বিল ৭৫ হাজার ৮৯৬ টাকা",
-      "url": "https://www.channelionline.com/electricity-bill-poor-tea-stall-owner-75896-taka/",
-      "publishedAt": "2026-12-09T16:56:57.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "চট্টগ্রামে প্রকাশ্যে স্বেচ্ছাসেবক দলের নেতাকে গুলি করে হত্যা",
-      "url": "https://www.channelionline.com/chattogram-volunteer-leader-shot-dead/",
-      "publishedAt": "2026-12-09T16:40:28.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "শাওমি ১৮-এর টেলিফটো ক্যামেরায় ৩.২ গুণ অপটিক্যাল জুম",
-      "url": "https://www.channelionline.com/xiaomi-eighteen-periscope-camera-optical-zoom/",
-      "publishedAt": "2026-12-09T16:32:04.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "সন্ত্রাসবাদ মোকাবিলায় যুক্তরাষ্ট্রের সঙ্গে ঘনিষ্ঠ সহযোগিতা চায় পাকিস্তান",
-      "url": "https://www.channelionline.com/pakistan-seeks-us-cooperation-against-terrorism/",
-      "publishedAt": "2026-12-09T16:28:58.000Z"
+      "title": "নারীদের শিক্ষার প্রসার ও ক্ষমতায়নে আরও কাজ করতে হবে: রাষ্ট্রপতি",
+      "url": "https://www.channelionline.com/more-work-must-done-womens-education-empowerment-realize/",
+      "publishedAt": "2026-12-10T07:43:38.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
-      "title": "স্কুলছাত্র রিয়াদ হত্যায় হোটেল কর্মচারীর যাবজ্জীবন",
-      "url": "https://www.daily-bangladesh.com/country/544614",
-      "publishedAt": "2026-12-09T15:33:00.000Z"
+      "title": "সিরাজগঞ্জ কারাগারে অসুস্থ আ’লীগ নেতার হাসপাতালে মৃত্যু",
+      "url": "https://www.daily-bangladesh.com/country/544671",
+      "publishedAt": "2026-12-10T07:40:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "ইউটিউব ট্রেন্ডিংয়ের শীর্ষে নিশো-চঞ্চল অভিনীত ‘খলনায়ক’-এর টিজার",
+      "url": "https://www.prothomalo.com/video/entertainment/fegv5doh9x",
+      "publishedAt": "2026-12-10T07:30:20.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "আসি আসি বলেও কেন ফাঁকি দিচ্ছে",
+      "url": "https://www.prothomalo.com/fun/gvle4vxl9u",
+      "publishedAt": "2026-12-10T07:30:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "ইউটিউব ট্রেন্ডিংয়ের শীর্ষে নিশো-চঞ্চল অভিনীত ‘খলনায়ক’-এর টিজার",
+      "url": "https://www.prothomalo.com/video/entertainment/9hctbgjl4n",
+      "publishedAt": "2026-12-10T07:29:50.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "নাথান বমসহ কেএনএফ সদস্যদের ফেরত দিতে হবে ভারতকে: রাশেদ খান",
+      "url": "https://www.channelionline.com/nathan-bom-knf-members-return-india-rashed/",
+      "publishedAt": "2026-12-10T07:29:24.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "আজকের বিনিময় হার",
+      "url": "https://www.prothomalo.com/business/bank/os6truh97m",
+      "publishedAt": "2026-12-10T07:26:32.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
-      "title": "রাষ্ট্রীয় প্রতিষ্ঠানে দলীয় প্রভাব, চাপে গণমাধ্যম: টিআইবি",
-      "url": "https://www.daily-bangladesh.com/national/544613",
-      "publishedAt": "2026-12-09T15:32:00.000Z"
+      "title": "তরণী কিংবা তরুণী",
+      "url": "https://www.daily-bangladesh.com/art-and-culture/544670",
+      "publishedAt": "2026-12-10T07:26:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "ডেঙ্গু ও হামে আক্রান্ত ৮ সপ্তাহের অন্তঃসত্ত্বা রোগী যেভাবে সুস্থ হলেন",
+      "url": "https://www.prothomalo.com/lifestyle/health/16wcvc8uq8",
+      "publishedAt": "2026-12-10T07:25:42.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "সিরাজগঞ্জ শহরে কাঠের হাটে প্রতিদিন লাখ টাকার কেনাবেচা",
+      "url": "https://www.daily-bangladesh.com/country/544669",
+      "publishedAt": "2026-12-10T07:25:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "২৫০ ট্রাকের বেশি বর্জ্য সরিয়ে ৩২ হাজার গাছ, ঢাকার বনানীতে আছে এই বন",
+      "url": "https://www.prothomalo.com/bangladesh/capital/1vutnoqw7w",
+      "publishedAt": "2026-12-10T07:23:23.000Z"
     },
     {
       "source": "Prothom Alo English",
-      "title": "Nuh Ul Alam Lenin jailed in attempted murder case over July uprising",
-      "url": "https://en.prothomalo.com/bangladesh/politics/8vx8owei59",
-      "publishedAt": "2026-12-09T15:29:16.000Z"
+      "title": "realme unveils new brand slogan ‘Own Your Game’",
+      "url": "https://en.prothomalo.com/corporate/local/jge96k0mp0",
+      "publishedAt": "2026-12-10T07:22:29.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
-      "title": "পাঁচ বীরের জেলা ভোলা, নতুন প্রজন্মের কাছে অজানা মুক্তিযুদ্ধের অনেক ইতিহাস",
-      "url": "https://www.daily-bangladesh.com/country/544612",
-      "publishedAt": "2026-12-09T15:29:00.000Z"
+      "title": "মানবাধিকার দিবসে বাংলাদেশের প্রতি ১২ দেশের বার্তা",
+      "url": "https://www.daily-bangladesh.com/national/544668",
+      "publishedAt": "2026-12-10T07:22:00.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "বয়স বেড়েছে, কমেছে কথা বলার মানুষ",
+      "url": "https://www.channelionline.com/age-increased-people-decreased/",
+      "publishedAt": "2026-12-10T07:20:28.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "নেলসনে টি-টুয়েন্টি সিরিজের শুরুটা ভালো হল না বাংলাদেশের",
+      "url": "https://www.channelionline.com/t20-bangladesh-women-new-zealand-saxton-oval-lead/",
+      "publishedAt": "2026-12-10T07:17:23.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "জেনসেন হুয়াংয়ের বেতন ১ ডলার ধার্য করল এনভিডিয়া",
+      "url": "https://www.channelionline.com/jensen-huang-salary-reduced-1-dollar/",
+      "publishedAt": "2026-12-10T07:16:21.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "গঙ্গার পানি বণ্টনে দুই দেশের স্বার্থ বিবেচনার আহ্বান দেবগৌড়ার",
+      "url": "https://www.channelionline.com/ganges-water-distribution/",
+      "publishedAt": "2026-12-10T07:12:33.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "নতুন বই সংগ্রহে শিক্ষকদের ব্যস্ততা",
+      "url": "https://www.prothomalo.com/photo/bangladesh/y852ufxt2o",
+      "publishedAt": "2026-12-10T07:10:01.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "লিবিয়ার দুই বন্দিশালা থেকে ফিরলেন ১৭১ বাংলাদেশি",
+      "url": "https://www.channelionline.com/171-bangladeshis-return-libya-prisons/",
+      "publishedAt": "2026-12-10T07:09:43.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
-      "title": "বোরহানউদ্দিনে ইয়াবাসহ যুবক গ্রেপ্তার",
-      "url": "https://www.daily-bangladesh.com/country/544611",
-      "publishedAt": "2026-12-09T15:15:00.000Z"
+      "title": "ঐতিহাসিক নঁওগা যুদ্ধ",
+      "url": "https://www.daily-bangladesh.com/country/544667",
+      "publishedAt": "2026-12-10T07:06:00.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
-      "title": "তজুমদ্দিন প্রেসক্লাবের সাবেক আহ্বায়ক পলাশের রোগমুক্তি কামনায় দোয়া",
-      "url": "https://www.daily-bangladesh.com/country/544610",
-      "publishedAt": "2026-12-09T15:08:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "চট্টগ্রামে গুলিতে স্বেচ্ছাসেবক দলের নেতা নিহত",
-      "url": "https://www.daily-bangladesh.com/country/544609",
-      "publishedAt": "2026-12-09T15:06:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "মনপুরায় ভারতের আধিপত্যের বিরুদ্ধে ও ভারতীয় পণ্য বয়কটের দাবিতে বিক্ষোভ মিছিল",
-      "url": "https://www.daily-bangladesh.com/country/544608",
-      "publishedAt": "2026-12-09T15:01:00.000Z"
+      "title": "আগামী ছয় মাস স্বর্ণের দাম নিয়ে যে পূর্বাভাস",
+      "url": "https://www.daily-bangladesh.com/economy/544666",
+      "publishedAt": "2026-12-10T07:06:00.000Z"
     },
     {
       "source": "Prothom Alo English",
-      "title": "US-Bangla to launch flights to Penang, Johor Bahru",
-      "url": "https://en.prothomalo.com/bangladesh/mvvcqsmpog",
-      "publishedAt": "2026-12-09T14:31:02.000Z"
+      "title": "BGB to procure helicopters, drones for border surveillance",
+      "url": "https://en.prothomalo.com/bangladesh/lk1l3gn3xb",
+      "publishedAt": "2026-12-10T07:04:19.000Z"
+    },
+    {
+      "source": "বিবিসি বাংলা",
+      "title": "আপনি কি গোসলের সময় ত্বক বা চুল অতিরিক্ত পরিষ্কার করছেন?",
+      "url": "https://www.bbc.com/bengali/articles/c6n904gz8gxvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T07:01:39.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Bangladesh, Pakistan concerned over “weaponisation” of transboundary water resources",
+      "url": "https://en.prothomalo.com/bangladesh/9438x3k7ps",
+      "publishedAt": "2026-12-10T06:57:18.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "বিড়াল ভাগ্য!",
+      "url": "https://www.daily-bangladesh.com/feature/544665",
+      "publishedAt": "2026-12-10T06:54:00.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Debutant Clayton out for 144, Cummins gets ovation as Australia make 379",
+      "url": "https://en.prothomalo.com/sports/cricket/qup39qarms",
+      "publishedAt": "2026-12-10T06:21:13.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Greenland awaits US plans for new military bases: PM to AFP",
+      "url": "https://en.prothomalo.com/international/f8corf3c6e",
+      "publishedAt": "2026-12-10T06:09:10.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Eisenkot on course to become Israel PM, ousting Netanyahu",
+      "url": "https://en.prothomalo.com/international/middle-east/psch5bbt0s",
+      "publishedAt": "2026-12-10T05:52:08.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Who are the KNF, how did they resurface, and where is Nathan Bom?",
+      "url": "https://en.prothomalo.com/video/gm0l0czlb2",
+      "publishedAt": "2026-12-10T05:20:18.000Z"
+    },
+    {
+      "source": "বিবিসি বাংলা",
+      "title": "যেভাবে এক নারী ১৩ বছর ধরে স্বামীর দ্বারা মাদক ও অপরিচিতদের ধর্ষণের শিকার হয়েছিলেন",
+      "url": "https://www.bbc.com/bengali/articles/cvn0d49gydzdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T05:10:19.000Z"
+    },
+    {
+      "source": "বিবিসি বাংলা",
+      "title": "জেনসেন হুয়াংয়ের বেতন কমিয়ে এক ডলার করেছে এনভিডিয়া",
+      "url": "https://www.bbc.com/bengali/articles/cjx2rw4kw3lro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T03:35:14.000Z"
+    },
+    {
+      "source": "বিবিসি বাংলা",
+      "title": "পত্রিকা: 'ভারতের সরকারি গাড়িতে আ'লীগ নেতাদের সীমান্ত পরিদর্শন'",
+      "url": "https://www.bbc.com/bengali/articles/c62klyd0xlkeo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T03:09:41.000Z"
+    },
+    {
+      "source": "বিবিসি বাংলা",
+      "title": "অরুণাচল প্রদেশে সিয়াং নদীর বাঁধ ঘিরে কেন আন্দোলন?",
+      "url": "https://www.bbc.com/bengali/articles/c60rk42jjgwvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T01:59:18.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
@@ -148,27 +208,9 @@
     },
     {
       "source": "বিবিসি বাংলা",
-      "title": "সামাজিক মাধ্যমে আলাপের পর সংঘবদ্ধ ধর্ষণের অভিযোগ, তদন্তে গিয়ে উদ্ধার আরেক তরুণী",
-      "url": "https://www.bbc.com/bengali/articles/c60qj24j8j1ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-09T10:58:23.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
       "title": "চারুকলার ছাত্র থেকে কেএনএফ প্রতিষ্ঠা- কে এই নাথান বম?",
       "url": "https://www.bbc.com/bengali/articles/c6kg7pvz2wlgo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-09T10:55:18.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "বাংলাদেশ-ভারত-মিয়ানমারের ত্রিদেশীয় সীমান্তকে কেন 'ব্ল্যাক ট্রায়াঙ্গেল' বলা হচ্ছে?",
-      "url": "https://www.bbc.com/bengali/articles/cr3eg2473w98o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-09T06:06:23.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "দ্বিতীয় বিশ্বযুদ্ধের পর প্রথমবারের মতো জার্মানির একটি রাজ্যের ক্ষমতায় কট্টর ডানপন্থীরা",
-      "url": "https://www.bbc.com/bengali/articles/c9ly4p6yyxd8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-09T03:27:48.000Z"
     }
   ],
   "feeds": [
@@ -180,12 +222,12 @@
     {
       "source": "Prothom Alo English",
       "ok": true,
-      "items": 2
+      "items": 7
     },
     {
       "source": "বিবিসি বাংলা",
       "ok": true,
-      "items": 5
+      "items": 7
     },
     {
       "source": "দ্য ডেইলি স্টার",
