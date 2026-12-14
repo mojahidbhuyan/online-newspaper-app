@@ -1,162 +1,204 @@
 {
-  "fetchedAt": "2026-12-14T02:02:55.000Z",
-  "count": 26,
+  "fetchedAt": "2026-12-14T17:45:15.000Z",
+  "count": 33,
   "headlines": [
     {
+      "source": "প্রথম আলো",
+      "title": "ভর্তুকির চাপে কমছে উন্নয়ন ব্যয়, আগামী অর্থবছর হবে ৯ মাসের",
+      "url": "https://www.prothomalo.com/business/economics/pfzer950zy",
+      "publishedAt": "2026-12-14T17:30:00.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "কুল্লাপাথর: তিন প্রজন্মের প্রহরায় একাত্তর, রাষ্ট্রের কাছে অনুচ্চারিত প্রশ্ন",
+      "url": "https://www.channelionline.com/kullapathar-71-one-unanswered-question/",
+      "publishedAt": "2026-12-14T17:28:19.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "যৌতুকের মামলায় জামিনে মুক্তির পর চেকের মামলায় কারাগারে এনসিপি নেতা",
+      "url": "https://www.prothomalo.com/bangladesh/district/act1paqg0l",
+      "publishedAt": "2026-12-14T17:25:16.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "পোশাককর্মী বোনের পাওনা টাকা চাইতে এসে গুলি ছোড়ার অভিযোগ, ভাই গ্রেপ্তার",
+      "url": "https://www.prothomalo.com/bangladesh/crime/rttxdl9w2y",
+      "publishedAt": "2026-12-14T17:23:58.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "প্রথমবার অবনমনের পথে ম্যানচেস্টার ইউনাইটেড? ইতিহাস বলছে অন্য কথা",
+      "url": "https://www.channelionline.com/manchester-united-facing-relegation/",
+      "publishedAt": "2026-12-14T17:20:45.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "কনের ওজনের সমপরিমাণ কয়েন দিয়ে দেনমোহর পরিশোধ, ফেসবুকে ভিডিও ভাইরাল",
+      "url": "https://www.prothomalo.com/bangladesh/district/cwlcohyz13",
+      "publishedAt": "2026-12-14T17:11:52.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "এক শয্যায় দুই শিশুকে রাখা নিয়ে বড়দের ঝগড়া, রামেক হাসপাতালে হামলার চেষ্টা রাবি শিক্ষার্থীদের",
+      "url": "https://www.prothomalo.com/bangladesh/district/0d742amr1v",
+      "publishedAt": "2026-12-14T17:11:18.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "চিলমারীর ব্রহ্মপুত্র নদে স্রোত-ঢেউ নেই, তবু বাঁধে ধস",
+      "url": "https://www.prothomalo.com/bangladesh/district/3tsjo8mkvs",
+      "publishedAt": "2026-12-14T17:06:19.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "NCP leader hospitalised after alleged abduction and torture in Muksudpur",
+      "url": "https://en.prothomalo.com/bangladesh/local-news/xrb4ldev4t",
+      "publishedAt": "2026-12-14T17:06:18.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "কর্ণফুলী সেতু থেকে নদীতে ঝাঁপ দেন এক ব্যক্তি, আধা ঘণ্টার চেষ্টায় উদ্ধার করেন মাঝিরা",
+      "url": "https://www.prothomalo.com/bangladesh/district/cb8y5yr456",
+      "publishedAt": "2026-12-14T17:00:46.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "জিম্মিদের বিষয়ে রেডক্রসের সঙ্গে সরাসরি যোগাযোগ করেনি কেএনএফ",
+      "url": "https://www.channelionline.com/knf-did-not-contact-icrc-about-hostages/",
+      "publishedAt": "2026-12-14T16:54:27.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "এক সিনেমায় এত তারকা, কী চমক নিয়ে আসছেন রাফী?",
+      "url": "https://www.channelionline.com/rafi-brings-surprise-new-movie/",
+      "publishedAt": "2026-12-14T16:41:38.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "নিশ্চিন্ত সিটি কোচ, উদ্বিগ্ন নন অভিযোগের বিরুদ্ধে আপিল নিয়ে",
+      "url": "https://www.channelionline.com/nishchinto-siti-koch-udbigno-na-apil-niye/",
+      "publishedAt": "2026-12-14T16:33:33.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "৭৫ লাখ টাকা প্রাইজমানির ফাইনালে চ্যানেল আই-দীপ্ত টিভি",
+      "url": "https://www.channelionline.com/75-lakh-taka-prize-money-final-channel/",
+      "publishedAt": "2026-12-14T16:28:23.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "‘রাজ্য’-‘মহব্বত’র শিডিউল জটিলতা, সমাধানে এগিয়ে এলেন আদনান",
+      "url": "https://www.channelionline.com/arshad-adnan-great-initiative-for-shakib/",
+      "publishedAt": "2026-12-14T16:28:17.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "পানছড়িতে জেএসএস সমর্থককে গুলি করে হত্যা, আহত ১",
+      "url": "https://daily-bangladesh.com/country/545148",
+      "publishedAt": "2026-12-14T16:04:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "কলাপাড়ায় কৃষকের ধানের পালায় আগুন, পুড়ল ৮০ মণ ধান",
+      "url": "https://daily-bangladesh.com/country/545147",
+      "publishedAt": "2026-12-14T16:00:00.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "3 Russian nationals die at Rooppur in 10 days, what Rosatom says",
+      "url": "https://en.prothomalo.com/bangladesh/n4fm2tu7bu",
+      "publishedAt": "2026-12-14T15:45:18.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "ইউক্রেনের সঙ্গে তিন দফায় যুদ্ধবিরতি ঘোষণা রাশিয়ার",
+      "url": "https://daily-bangladesh.com/international/545146",
+      "publishedAt": "2026-12-14T15:39:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "এলপিজির দাম নির্ধারণে বিইআরসি কমিটির কার্যক্রমে বাধা নেই",
+      "url": "https://daily-bangladesh.com/law-and-court/545145",
+      "publishedAt": "2026-12-14T15:26:00.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Amjonotar Dal's Tarique sets fire to Mujahid's portrait, Jamaat issues statement condemning the act",
+      "url": "https://en.prothomalo.com/bangladesh/a6airz2uad",
+      "publishedAt": "2026-12-14T15:09:03.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "লালমোহনে শহীদ বুদ্ধিজীবী দিবস পালিত",
+      "url": "https://daily-bangladesh.com/country/545143",
+      "publishedAt": "2026-12-14T14:58:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "চরফ্যাশনে পরিচ্ছন্নতাকর্মীকে ধর্ষণচেষ্টার অভিযোগে মামলা",
+      "url": "https://daily-bangladesh.com/country/545142",
+      "publishedAt": "2026-12-14T14:53:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "শেরপুরে শহীদ বুদ্ধিজীবীদের স্মরণে মোমবাতি প্রজ্বলন",
+      "url": "https://daily-bangladesh.com/country/545141",
+      "publishedAt": "2026-12-14T14:39:00.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "They took my father away, moments later, I heard gunshots",
+      "url": "https://en.prothomalo.com/opinion/interview/b3xuh9ic97",
+      "publishedAt": "2026-12-14T14:30:05.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "New executive committee of Management FBS Club takes charge",
+      "url": "https://en.prothomalo.com/corporate/5pgjd4ndky",
+      "publishedAt": "2026-12-14T14:22:01.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Maldives President sees July Museum as symbol of people's courage, resilience",
+      "url": "https://en.prothomalo.com/bangladesh/ycs9bzv0kx",
+      "publishedAt": "2026-12-14T13:33:32.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Earthquake kills 62, injures 129 in China's freezing northwest",
+      "url": "https://en.prothomalo.com/international/asia/sdo7h5win5",
+      "publishedAt": "2026-12-14T13:28:21.000Z"
+    },
+    {
       "source": "বিবিসি বাংলা",
-      "title": "যুক্তরাষ্ট্রের ভেতরে থাকা ১,০০০ বছরের পুরনো আরেক জাতি",
-      "url": "https://www.bbc.com/bengali/articles/cmp3e8wl5vp7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T01:54:44.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "মোমবাতির আলোয় স্মরণ, আজ ফুলে ফুলে ভরে উঠবে বধ্যভূমির বেদি",
-      "url": "https://www.prothomalo.com/bangladesh/dz57ui09dj",
-      "publishedAt": "2026-12-14T01:42:02.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "যে স্মৃতিচিহ্ন আজও কথা বলে",
-      "url": "https://www.prothomalo.com/bangladesh/9wu22z1l7g",
-      "publishedAt": "2026-12-14T01:35:01.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "শহীদ বুদ্ধিজীবী স্মৃতিসৌধে রাষ্ট্রপতি ও প্রধানমন্ত্রীর শ্রদ্ধাঞ্জলি",
-      "url": "https://www.channelionline.com/president-pm-pay-tribute-martyred-intellectuals/",
-      "publishedAt": "2026-12-14T01:25:54.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "পশ্চিম তীরের সহিংস বসতি স্থাপনকারীরা ‘সন্ত্রাসী’: ইসরায়েলের পররাষ্ট্রমন্ত্রী লাপিদ",
-      "url": "https://www.prothomalo.com/world/middle-east/q7uzjs0wcp",
-      "publishedAt": "2026-12-14T01:16:39.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "আজ টিভিতে যা দেখবেন (১৪ ডিসেম্বর ২০২৬)",
-      "url": "https://www.prothomalo.com/sports/srs2m2ig1e",
-      "publishedAt": "2026-12-14T01:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "২০ বছরে পৃথিবী হারিয়েছে ১৭ কোটি ৭০ লাখ হেক্টর প্রাকৃতিক বন",
-      "url": "https://www.bigganchinta.com/biology/f86it42fub",
-      "publishedAt": "2026-12-14T01:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "শীতের গোসলনামা",
-      "url": "https://www.prothomalo.com/fun/t7vof0awt9",
-      "publishedAt": "2026-12-14T01:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "‘হোম অ্যালোন’–এর সেই বাড়ি এখন কেমন, কত দামে বিক্রি হলো",
-      "url": "https://www.prothomalo.com/entertainment/hollywood/vbne83yb6r",
-      "publishedAt": "2026-12-14T01:00:00.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "পশ্চিমবঙ্গের কয়লাখনিতে বিস্ফোরণ, এক শ্রমিক জীবিত উদ্ধার",
-      "url": "https://www.channelionline.com/chinakuri-coal-mine-blast-rescue/",
-      "publishedAt": "2026-12-14T00:34:16.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "চলে গেলেন ‘দ্য সিক্স মিলিয়ন ডলার ম্যান’",
-      "url": "https://www.channelionline.com/six-million-dollar-man-passes-away/",
-      "publishedAt": "2026-12-13T21:13:37.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "ড্রিমগার্লসের ২০ বছর, মঞ্চের গান যেভাবে বদলাল পর্দায়",
-      "url": "https://www.channelionline.com/dreamgirls-broadway-film-songs-anniversary/",
-      "publishedAt": "2026-12-13T20:59:50.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "ফিলিস্তিন রাষ্ট্র প্রতিষ্ঠা এখন ‘বাস্তবসম্মত নয়’: ইসরায়েলের পররাষ্ট্রমন্ত্রী",
-      "url": "https://www.channelionline.com/israel-says-palestine-state-not-realistic-now/",
-      "publishedAt": "2026-12-13T20:54:13.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "তৃতীয় টি-টুয়েন্টিতেও বৃষ্টির হানা, ১-০তে সিরিজ প্রোটিয়াদের",
-      "url": "https://www.channelionline.com/third-t20-rain-interrupted-proteas-lead-series/",
-      "publishedAt": "2026-12-13T19:30:54.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "জেসিআই বাংলাদেশের ন্যাশনাল প্রেসিডেন্ট নির্বাচিত ব্যারিস্টার শেখ মতিউর রহমান",
-      "url": "https://www.channelionline.com/jci-bangladesh-national-president-barrister-sheikh-motior/",
-      "publishedAt": "2026-12-13T18:28:02.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "দেশের সব কোচিং সেন্টার ২০ ডিসেম্বর পর্যন্ত বন্ধ ঘোষণা",
-      "url": "https://daily-bangladesh.com/education/545049",
-      "publishedAt": "2026-12-13T18:19:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "মেন্ডিস-রত্নায়েকে উড়ে গেল ভারত: রোহিত-কোহলির রেকর্ড ম্লান",
-      "url": "https://daily-bangladesh.com/sports/545048",
-      "publishedAt": "2026-12-13T18:16:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "রাশমিকা মান্দানা বছরের প্রথম দিনেই নতুন রূপে আসছেন",
-      "url": "https://daily-bangladesh.com/entertainment/545047",
-      "publishedAt": "2026-12-13T18:15:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "ইসরায়েলি হামলায় ফিলিস্তিনের সাবেক খেলোয়াড় নিহত",
-      "url": "https://daily-bangladesh.com/sports/545046",
-      "publishedAt": "2026-12-13T18:13:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "চলচ্চিত্র না হলে অন্য কিছু করতে চাই: সালমান খান",
-      "url": "https://daily-bangladesh.com/entertainment/545045",
-      "publishedAt": "2026-12-13T18:09:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "ভারত একতরফা লড়াইয়ে পাকিস্তানকে গুঁড়িয়ে দিল",
-      "url": "https://daily-bangladesh.com/sports/545044",
-      "publishedAt": "2026-12-13T18:07:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "চিত্রনাট্যে ‘অসংগতি’: কেমন হলো শ্রাবন্তী-দিতিপ্রিয়ার ‘ডিয়ার ডি’",
-      "url": "https://daily-bangladesh.com/entertainment/545043",
-      "publishedAt": "2026-12-13T18:04:00.000Z"
+      "title": "ফরিদপুরের বোমা-সদৃশ বস্তু নিয়ে কর্তৃপক্ষের অস্বাভাবিক নীরবতা",
+      "url": "https://www.bbc.com/bengali/articles/c64gnj508n8eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T12:29:56.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
-      "title": "কেএনএফের সঙ্গে আলোচনা স্থগিত, অনিশ্চিত জিম্মিদের মুক্তি",
-      "url": "https://www.bbc.com/bengali/articles/cj3vg4krqq7wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-13T14:40:25.000Z"
+      "title": "চীনে ভূমিকম্পে অন্তত ৬১ জনের মৃত্যু, অনেক মানুষ আটকে থাকার আশঙ্কা",
+      "url": "https://www.bbc.com/bengali/articles/ckdd1vr87eqdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T07:26:09.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
-      "title": "ফরিদপুরে বিস্ফোরিত বোমা সদৃশ বস্তু সম্পর্কে কী জানা যাচ্ছে?",
-      "url": "https://www.bbc.com/bengali/articles/c98r76d15lnvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-13T13:41:51.000Z"
+      "title": "ফরিদপুরে ধাতব বস্তুর আঘাতে নিহত শিশুর মরদেহ হস্তান্তরে দেরি কেন",
+      "url": "https://www.bbc.com/bengali/articles/cjqlqw94ny05o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T06:51:56.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
-      "title": "গঙ্গা চুক্তি নিয়ে বাংলাদেশের হাতে বিকল্প কী?",
-      "url": "https://www.bbc.com/bengali/articles/c6evrm8kg4zvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-13T06:14:15.000Z"
+      "title": "পশ্চিমবঙ্গে কয়লা খনিতে দুর্ঘটনায় মৃত ২, নিখোঁজ ৫৭",
+      "url": "https://www.bbc.com/bengali/articles/cmrrg4qg7lvzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T03:30:21.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
-      "title": "সার্বিয়ায় গোলাবারুদ কারখানায় বিস্ফোরণে হতাহতের সংখ্যা বাড়ছে",
-      "url": "https://www.bbc.com/bengali/articles/cmlyw5edzrydo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-13T04:59:24.000Z"
+      "title": "গাজার মানুষের দুর্ভোগ একটি 'মানবিক বিপর্যয়', বললেন ইসরায়েলের নতুন পররাষ্ট্রমন্ত্রী",
+      "url": "https://www.bbc.com/bengali/articles/cmr4gven45r2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-14T03:20:05.000Z"
     }
   ],
   "feeds": [
@@ -168,7 +210,7 @@
     {
       "source": "Prothom Alo English",
       "ok": true,
-      "items": 0
+      "items": 7
     },
     {
       "source": "বিবিসি বাংলা",
