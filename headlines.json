@@ -1,204 +1,210 @@
 {
-  "fetchedAt": "2026-12-14T17:45:15.000Z",
-  "count": 33,
+  "fetchedAt": "2026-12-15T13:32:33.000Z",
+  "count": 34,
   "headlines": [
     {
-      "source": "প্রথম আলো",
-      "title": "ভর্তুকির চাপে কমছে উন্নয়ন ব্যয়, আগামী অর্থবছর হবে ৯ মাসের",
-      "url": "https://www.prothomalo.com/business/economics/pfzer950zy",
-      "publishedAt": "2026-12-14T17:30:00.000Z"
+      "source": "চ্যানেল আই",
+      "title": "সিউলে চালকবিহীন ট্যাক্সি চালু",
+      "url": "https://www.channelionline.com/seoul-driverless-taxi-sangam-free-trial/",
+      "publishedAt": "2026-12-15T13:31:34.000Z"
     },
     {
       "source": "চ্যানেল আই",
-      "title": "কুল্লাপাথর: তিন প্রজন্মের প্রহরায় একাত্তর, রাষ্ট্রের কাছে অনুচ্চারিত প্রশ্ন",
-      "url": "https://www.channelionline.com/kullapathar-71-one-unanswered-question/",
-      "publishedAt": "2026-12-14T17:28:19.000Z"
+      "title": "জালে ধরা পড়ল বিশাল ডলফিন, নদীতে অবমুক্ত",
+      "url": "https://www.channelionline.com/giant-dolphin-released-river/",
+      "publishedAt": "2026-12-15T13:25:49.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "যৌতুকের মামলায় জামিনে মুক্তির পর চেকের মামলায় কারাগারে এনসিপি নেতা",
-      "url": "https://www.prothomalo.com/bangladesh/district/act1paqg0l",
-      "publishedAt": "2026-12-14T17:25:16.000Z"
+      "title": "মুখের কথায় কম্পিউটারের বিভিন্ন কাজ করে দেবে ওপেনএআইয়ের স্কাইডাইভ",
+      "url": "https://www.prothomalo.com/technology/artificial-intelligence/g9il7k214c",
+      "publishedAt": "2026-12-15T13:21:54.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "পোশাককর্মী বোনের পাওনা টাকা চাইতে এসে গুলি ছোড়ার অভিযোগ, ভাই গ্রেপ্তার",
-      "url": "https://www.prothomalo.com/bangladesh/crime/rttxdl9w2y",
-      "publishedAt": "2026-12-14T17:23:58.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "প্রথমবার অবনমনের পথে ম্যানচেস্টার ইউনাইটেড? ইতিহাস বলছে অন্য কথা",
-      "url": "https://www.channelionline.com/manchester-united-facing-relegation/",
-      "publishedAt": "2026-12-14T17:20:45.000Z"
+      "title": "মেলানিয়ার সঙ্গে বিয়ে ও বলরুম নিয়ে বিশ্বনেতাদের সামনে কী রসিকতা করলেন ট্রাম্প",
+      "url": "https://www.prothomalo.com/world/usa/0lt2yuhmtm",
+      "publishedAt": "2026-12-15T13:20:37.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "কনের ওজনের সমপরিমাণ কয়েন দিয়ে দেনমোহর পরিশোধ, ফেসবুকে ভিডিও ভাইরাল",
-      "url": "https://www.prothomalo.com/bangladesh/district/cwlcohyz13",
-      "publishedAt": "2026-12-14T17:11:52.000Z"
+      "title": "ব্যাংক ডাকাতি–হত্যা মামলায় বান্দরবান কারাগারে থাকা কেএনএফের তিনজনের জামিন",
+      "url": "https://www.prothomalo.com/bangladesh/district/xde2inn0pn",
+      "publishedAt": "2026-12-15T13:20:14.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "এক শয্যায় দুই শিশুকে রাখা নিয়ে বড়দের ঝগড়া, রামেক হাসপাতালে হামলার চেষ্টা রাবি শিক্ষার্থীদের",
-      "url": "https://www.prothomalo.com/bangladesh/district/0d742amr1v",
-      "publishedAt": "2026-12-14T17:11:18.000Z"
+      "title": "ঢাকায় মুক্তিবাহিনী, পাকিস্তানিরা আত্মসমর্পণের অপেক্ষায়",
+      "url": "https://www.prothomalo.com/video/bangladesh/i68end7oar",
+      "publishedAt": "2026-12-15T13:20:00.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "৫০তম বিসিএসে চূড়ান্ত নিয়োগের সুপারিশ পেলেন ১৪৩৪ জন",
+      "url": "https://www.channelionline.com/50th-bcs-final-result-published-1434-recommended/",
+      "publishedAt": "2026-12-15T13:16:28.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "চিলমারীর ব্রহ্মপুত্র নদে স্রোত-ঢেউ নেই, তবু বাঁধে ধস",
-      "url": "https://www.prothomalo.com/bangladesh/district/3tsjo8mkvs",
-      "publishedAt": "2026-12-14T17:06:19.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "NCP leader hospitalised after alleged abduction and torture in Muksudpur",
-      "url": "https://en.prothomalo.com/bangladesh/local-news/xrb4ldev4t",
-      "publishedAt": "2026-12-14T17:06:18.000Z"
+      "title": "আয়োজিত হলো গণিতবিদের জাতীয় পর্ব",
+      "url": "https://www.bigganchinta.com/events/j2kd91m96u",
+      "publishedAt": "2026-12-15T13:15:09.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "কর্ণফুলী সেতু থেকে নদীতে ঝাঁপ দেন এক ব্যক্তি, আধা ঘণ্টার চেষ্টায় উদ্ধার করেন মাঝিরা",
-      "url": "https://www.prothomalo.com/bangladesh/district/cb8y5yr456",
-      "publishedAt": "2026-12-14T17:00:46.000Z"
+      "title": "২৪ ডিসেম্বর সকালে বার্ষিক পরীক্ষার ফল, একই দিনে বই বিতরণ",
+      "url": "https://www.prothomalo.com/bangladesh/ctffug37on",
+      "publishedAt": "2026-12-15T13:11:47.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "কলেজের অফিস সহায়ককে মুখ বেঁধে পিটিয়ে রক্তাক্ত",
+      "url": "https://www.daily-bangladesh.com/country/545239",
+      "publishedAt": "2026-12-15T13:05:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "ত্রয়োদশ জাতীয় সংসদের পঞ্চম অধিবেশন শুরু ৪ জানুয়ারি",
+      "url": "https://www.daily-bangladesh.com/national/545240",
+      "publishedAt": "2026-12-15T13:04:00.000Z"
     },
     {
       "source": "চ্যানেল আই",
-      "title": "জিম্মিদের বিষয়ে রেডক্রসের সঙ্গে সরাসরি যোগাযোগ করেনি কেএনএফ",
-      "url": "https://www.channelionline.com/knf-did-not-contact-icrc-about-hostages/",
-      "publishedAt": "2026-12-14T16:54:27.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "এক সিনেমায় এত তারকা, কী চমক নিয়ে আসছেন রাফী?",
-      "url": "https://www.channelionline.com/rafi-brings-surprise-new-movie/",
-      "publishedAt": "2026-12-14T16:41:38.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "নিশ্চিন্ত সিটি কোচ, উদ্বিগ্ন নন অভিযোগের বিরুদ্ধে আপিল নিয়ে",
-      "url": "https://www.channelionline.com/nishchinto-siti-koch-udbigno-na-apil-niye/",
-      "publishedAt": "2026-12-14T16:33:33.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "৭৫ লাখ টাকা প্রাইজমানির ফাইনালে চ্যানেল আই-দীপ্ত টিভি",
-      "url": "https://www.channelionline.com/75-lakh-taka-prize-money-final-channel/",
-      "publishedAt": "2026-12-14T16:28:23.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "‘রাজ্য’-‘মহব্বত’র শিডিউল জটিলতা, সমাধানে এগিয়ে এলেন আদনান",
-      "url": "https://www.channelionline.com/arshad-adnan-great-initiative-for-shakib/",
-      "publishedAt": "2026-12-14T16:28:17.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "পানছড়িতে জেএসএস সমর্থককে গুলি করে হত্যা, আহত ১",
-      "url": "https://daily-bangladesh.com/country/545148",
-      "publishedAt": "2026-12-14T16:04:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "কলাপাড়ায় কৃষকের ধানের পালায় আগুন, পুড়ল ৮০ মণ ধান",
-      "url": "https://daily-bangladesh.com/country/545147",
-      "publishedAt": "2026-12-14T16:00:00.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "3 Russian nationals die at Rooppur in 10 days, what Rosatom says",
-      "url": "https://en.prothomalo.com/bangladesh/n4fm2tu7bu",
-      "publishedAt": "2026-12-14T15:45:18.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "ইউক্রেনের সঙ্গে তিন দফায় যুদ্ধবিরতি ঘোষণা রাশিয়ার",
-      "url": "https://daily-bangladesh.com/international/545146",
-      "publishedAt": "2026-12-14T15:39:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "এলপিজির দাম নির্ধারণে বিইআরসি কমিটির কার্যক্রমে বাধা নেই",
-      "url": "https://daily-bangladesh.com/law-and-court/545145",
-      "publishedAt": "2026-12-14T15:26:00.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "Amjonotar Dal's Tarique sets fire to Mujahid's portrait, Jamaat issues statement condemning the act",
-      "url": "https://en.prothomalo.com/bangladesh/a6airz2uad",
-      "publishedAt": "2026-12-14T15:09:03.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "লালমোহনে শহীদ বুদ্ধিজীবী দিবস পালিত",
-      "url": "https://daily-bangladesh.com/country/545143",
-      "publishedAt": "2026-12-14T14:58:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "চরফ্যাশনে পরিচ্ছন্নতাকর্মীকে ধর্ষণচেষ্টার অভিযোগে মামলা",
-      "url": "https://daily-bangladesh.com/country/545142",
-      "publishedAt": "2026-12-14T14:53:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "শেরপুরে শহীদ বুদ্ধিজীবীদের স্মরণে মোমবাতি প্রজ্বলন",
-      "url": "https://daily-bangladesh.com/country/545141",
-      "publishedAt": "2026-12-14T14:39:00.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "They took my father away, moments later, I heard gunshots",
-      "url": "https://en.prothomalo.com/opinion/interview/b3xuh9ic97",
-      "publishedAt": "2026-12-14T14:30:05.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "New executive committee of Management FBS Club takes charge",
-      "url": "https://en.prothomalo.com/corporate/5pgjd4ndky",
-      "publishedAt": "2026-12-14T14:22:01.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "Maldives President sees July Museum as symbol of people's courage, resilience",
-      "url": "https://en.prothomalo.com/bangladesh/ycs9bzv0kx",
-      "publishedAt": "2026-12-14T13:33:32.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "Earthquake kills 62, injures 129 in China's freezing northwest",
-      "url": "https://en.prothomalo.com/international/asia/sdo7h5win5",
-      "publishedAt": "2026-12-14T13:28:21.000Z"
+      "title": "মেকআপের চাকচিক্য ছাড়াই বুবলীর সৌন্দর্য, মন্তব্যে প্রশংসার বন্যা",
+      "url": "https://www.channelionline.com/bubli-beauty-without-makeup/",
+      "publishedAt": "2026-12-15T12:52:08.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
-      "title": "ফরিদপুরের বোমা-সদৃশ বস্তু নিয়ে কর্তৃপক্ষের অস্বাভাবিক নীরবতা",
-      "url": "https://www.bbc.com/bengali/articles/c64gnj508n8eo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T12:29:56.000Z"
+      "title": "সরকারের সঙ্গে আলোচনায় রেডক্রসকে কেন চাইছে কেএনএফ?",
+      "url": "https://www.bbc.com/bengali/articles/ckx28q4dzn1vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T12:51:08.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "মাইক্রোসফটের ছেড়ে দেওয়া জিপিইউর নতুন গ্রাহক পেল ওরাকল",
+      "url": "https://www.channelionline.com/oracle-microsoft-cloud-gpu-cluster-transfer/",
+      "publishedAt": "2026-12-15T12:50:34.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "নোয়াখালীতে মৎস্যজীবী দল নেতার বিরুদ্ধে অপপ্রচারের প্রতিবাদ",
+      "url": "https://www.daily-bangladesh.com/country/545238",
+      "publishedAt": "2026-12-15T12:45:00.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "যুক্তরাজ্যে উচ্চশিক্ষায় বিদেশি শিক্ষার্থী কমেছে ২৭ হাজার",
+      "url": "https://www.channelionline.com/uk-higher-education-international-students-decline/",
+      "publishedAt": "2026-12-15T12:43:34.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "আবারও দেশসেরা ব্র্যান্ডের স্বীকৃতি পেল ওয়ালটন ফ্রিজ ও টিভি",
+      "url": "https://www.channelionline.com/walton-fridge-tv-gets-best-brand-award/",
+      "publishedAt": "2026-12-15T12:42:07.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "ভারতীয় আধিপত্যবাদী নীতির বিরুদ্ধে ভৈরবে এনসিপির বিক্ষোভ",
+      "url": "https://www.daily-bangladesh.com/country/545237",
+      "publishedAt": "2026-12-15T12:41:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "কেএনএফের গুলিতে আহত বিজিবি সদস্যকে হেলিকপ্টারে নেওয়া হলো সিএমএইচে",
+      "url": "https://www.daily-bangladesh.com/national/545236",
+      "publishedAt": "2026-12-15T12:39:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "জাজিরায় বিএনপির কার্যালয়ে ভাঙচুর-অগ্নিসংযোগ, ককটেল বিস্ফোরণ",
+      "url": "https://www.daily-bangladesh.com/country/545235",
+      "publishedAt": "2026-12-15T12:35:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "নিয়ন্ত্রণ হারিয়ে চেকপোস্টে বাস, প্রাণ গেল পুলিশ সদস্যের",
+      "url": "https://www.daily-bangladesh.com/country/545234",
+      "publishedAt": "2026-12-15T12:29:00.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Injured BGB member airlifted to Chattogram CMH after gunfight with KNF: ISPR",
+      "url": "https://en.prothomalo.com/bangladesh/jf2xt8ywtg",
+      "publishedAt": "2026-12-15T12:24:59.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Bangladesh could face new crisis if Awami League leaders return: Rizvi",
+      "url": "https://en.prothomalo.com/bangladesh/politics/i5ecxb1gfe",
+      "publishedAt": "2026-12-15T11:26:34.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "‘Operation Omega’: Foreign volunteers who risked their lives crossing the border in relief trucks",
+      "url": "https://en.prothomalo.com/bangladesh/ceu8lkfkwr",
+      "publishedAt": "2026-12-15T11:21:55.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Rethinking how children can attain multilingual skills",
+      "url": "https://en.prothomalo.com/youth/education/iyzgrk4feg",
+      "publishedAt": "2026-12-15T11:08:33.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "50th BCS final results published, 1,879 candidates recommended",
+      "url": "https://en.prothomalo.com/youth/education/0jpc5feh7m",
+      "publishedAt": "2026-12-15T11:04:21.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Digital lottery for school admissions begins; here’s how to check results",
+      "url": "https://en.prothomalo.com/youth/education/3ypqbwlhuc",
+      "publishedAt": "2026-12-15T10:42:05.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Gunfight erupts again between BGB and KNF at Hatichhara border",
+      "url": "https://en.prothomalo.com/bangladesh/ugjmrzimj4",
+      "publishedAt": "2026-12-15T09:22:27.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
-      "title": "চীনে ভূমিকম্পে অন্তত ৬১ জনের মৃত্যু, অনেক মানুষ আটকে থাকার আশঙ্কা",
-      "url": "https://www.bbc.com/bengali/articles/ckdd1vr87eqdo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T07:26:09.000Z"
+      "title": "পশ্চিমবঙ্গে কয়লা খনিতে বিস্ফোরণ: ৪০ ঘণ্টারও বেশি আটকে আছেন ৫৭ শ্রমিক, বাড়ছে উৎকণ্ঠা",
+      "url": "https://www.bbc.com/bengali/articles/c8n50vw25761o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T09:06:19.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
-      "title": "ফরিদপুরে ধাতব বস্তুর আঘাতে নিহত শিশুর মরদেহ হস্তান্তরে দেরি কেন",
-      "url": "https://www.bbc.com/bengali/articles/cjqlqw94ny05o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T06:51:56.000Z"
+      "title": "কম বয়সে 'ওয়েট লিফটিং' কি লম্বা হওয়া আটকে দিতে পারে?",
+      "url": "https://www.bbc.com/bengali/articles/c3vg2xw0ven5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T06:31:28.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "খুন থেকে গোপন সম্পর্ক, এ সিরিজ শুরু করলে থামা কঠিন",
+      "url": "https://www.prothomalo.com/entertainment/ott/vuiaj8csqj",
+      "publishedAt": "2026-12-15T05:30:30.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
-      "title": "পশ্চিমবঙ্গে কয়লা খনিতে দুর্ঘটনায় মৃত ২, নিখোঁজ ৫৭",
-      "url": "https://www.bbc.com/bengali/articles/cmrrg4qg7lvzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T03:30:21.000Z"
+      "title": "দীর্ঘদিনের কর্মচারীদের জন্যও লাখ লাখ ডলার রেখে গেছেন ওয়ারেন বাফেট",
+      "url": "https://www.bbc.com/bengali/articles/cvkg5wgkp8j3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T03:19:19.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
-      "title": "গাজার মানুষের দুর্ভোগ একটি 'মানবিক বিপর্যয়', বললেন ইসরায়েলের নতুন পররাষ্ট্রমন্ত্রী",
-      "url": "https://www.bbc.com/bengali/articles/cmr4gven45r2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T03:20:05.000Z"
+      "title": "পত্রিকা: 'চেয়ারম্যানের ব্যয়সীমা ১০ লাখ সদস্যের ২ লাখ মানেন না প্রার্থীরা'",
+      "url": "https://www.bbc.com/bengali/articles/cq4gnrgl7e5yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T02:43:36.000Z"
+    },
+    {
+      "source": "বিবিসি বাংলা",
+      "title": "গাড়িতে নম্বর প্লেট লাগানোর প্রচলন কবে, কোথায় এবং কেন শুরু হয়েছিল?",
+      "url": "https://www.bbc.com/bengali/articles/crz9d7d24dg3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T02:06:25.000Z"
     }
   ],
   "feeds": [
@@ -215,7 +221,7 @@
     {
       "source": "বিবিসি বাংলা",
       "ok": true,
-      "items": 5
+      "items": 6
     },
     {
       "source": "দ্য ডেইলি স্টার",
