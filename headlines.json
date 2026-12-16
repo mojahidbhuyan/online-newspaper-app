@@ -1,7 +1,49 @@
 {
-  "fetchedAt": "2026-12-16T17:39:39.000Z",
-  "count": 33,
+  "fetchedAt": "2026-12-16T23:37:55.000Z",
+  "count": 27,
   "headlines": [
+    {
+      "source": "প্রথম আলো",
+      "title": "ভারতে খনি বিস্ফোরণে হতাহতে বাংলাদেশের শোক",
+      "url": "https://www.prothomalo.com/bangladesh/docgm4pps9",
+      "publishedAt": "2026-12-16T21:25:45.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "রুমমেট সাজ্জাদের জবানবন্দি, ‘ক্ষোভ থেকে হাতুড়ি দিয়ে মাথায় আঘাত, পরে শ্বাসরোধে হত্যা’",
+      "url": "https://www.prothomalo.com/bangladesh/crime/nrzgoermpb",
+      "publishedAt": "2026-12-16T20:42:44.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "যুক্তরাষ্ট্রফেরত বন্ধুর সঙ্গে ছাত্রাবাসে গিয়ে আট দিন জিম্মি, ১২ লাখ টাকা নেওয়ার অভিযোগ ছাত্রদল নেতার বিরুদ্ধে",
+      "url": "https://www.prothomalo.com/bangladesh/crime/etcgg8xfw0",
+      "publishedAt": "2026-12-16T20:00:49.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "মেয়েদের নামে সম্পত্তি লিখে দেওয়ায় চাচার ঘরে আগুন দিল ভাতিজা",
+      "url": "https://www.daily-bangladesh.com/country/545395",
+      "publishedAt": "2026-12-16T19:55:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "কলকাতায় বাংলাদেশ উপহাইকমিশনে মহান বিজয় দিবস উদ্‌যাপন",
+      "url": "https://www.prothomalo.com/bangladesh/gmvwaz13b4",
+      "publishedAt": "2026-12-16T19:49:34.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "গুলশান থেকে শীর্ষ সন্ত্রাসী হান্নান গ্রেপ্তার",
+      "url": "https://www.prothomalo.com/bangladesh/crime/p97euypudx",
+      "publishedAt": "2026-12-16T19:38:32.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "টার্মিনাল নির্মাণ করলেই হবে না, পরিচালনা ও ব্যবস্থাপনাও আন্তর্জাতিক মানের হতে হবে: রাষ্ট্রপতি",
+      "url": "https://www.prothomalo.com/bangladesh/u33u6xmg37",
+      "publishedAt": "2026-12-16T19:32:57.000Z"
+    },
     {
       "source": "চ্যানেল আই",
       "title": "রোহিতের ১৭৯, সমতায় ভারত",
@@ -15,57 +57,15 @@
       "publishedAt": "2026-12-16T17:35:39.000Z"
     },
     {
-      "source": "প্রথম আলো",
-      "title": "পদোন্নতিপ্রাপ্ত ৭২ অতিরিক্ত পুলিশ সুপারকে বদলি, ডিএমপিতে ১৪ জন",
-      "url": "https://www.prothomalo.com/bangladesh/yl3ts6n8b6",
-      "publishedAt": "2026-12-16T17:21:49.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "আইপিএল নিলামে রেকর্ড ১৫ কোটি রুপিতে বাংলাদেশের নাহিদ রানা",
-      "url": "https://www.prothomalo.com/video/sports/d4sxnohfvw",
-      "publishedAt": "2026-12-16T17:20:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "যে বাংলাদেশের স্বপ্নে যুদ্ধ করেছিলেন, এখনো সেই স্বপ্নের খোঁজে",
-      "url": "https://www.bondhushava.com/writings/ids2qk0ppj",
-      "publishedAt": "2026-12-16T17:17:59.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "চলে গেলেন যশোর ক্রীড়াঙ্গনের অভিভাবক শফিকউজ্জামান",
-      "url": "https://www.prothomalo.com/sports/other-sports/7q1ekawbkw",
-      "publishedAt": "2026-12-16T17:17:35.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "আইপিএল নিলামে রেকর্ড ১৫ কোটি রুপিতে বাংলাদেশের নাহিদ রানা",
-      "url": "https://www.prothomalo.com/video/sports/aoicpcajgk",
-      "publishedAt": "2026-12-16T17:15:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "মিছিলের প্রস্তুতি নিচ্ছিল কার্যক্রম নিষিদ্ধ আওয়ামী লীগ, পুলিশ যাওয়ার পর হামলা, ককটেল বিস্ফোরণ",
-      "url": "https://www.prothomalo.com/bangladesh/district/ldwjcfel9w",
-      "publishedAt": "2026-12-16T17:09:47.000Z"
-    },
-    {
       "source": "বিবিসি বাংলা",
       "title": "বিজয় দিবসে 'মানচিত্র' পোস্ট নিয়ে কী বলছেন হাসনাত আব্দুল্লাহ ও নাসীরুদ্দীন পাটওয়ারী?",
       "url": "https://www.bbc.com/bengali/articles/crvg2972jl4eo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-16T17:08:23.000Z"
     },
     {
-      "source": "প্রথম আলো",
-      "title": "শাহজালালের তৃতীয় টার্মিনাল থেকে প্রথম ফ্লাইট, কী অনুভূতি যাত্রীদের?",
-      "url": "https://www.prothomalo.com/video/bangladesh/04bnldus62",
-      "publishedAt": "2026-12-16T17:08:00.000Z"
-    },
-    {
       "source": "ডেইলি বাংলাদেশ",
       "title": "ভোলায় দেড় শতাধিক মুক্তিযোদ্ধা ও শহীদ পরিবারকে সম্মাননা",
-      "url": "https://daily-bangladesh.com/country/545393",
+      "url": "https://www.daily-bangladesh.com/country/545393",
       "publishedAt": "2026-12-16T17:03:00.000Z"
     },
     {
@@ -73,12 +73,6 @@
       "title": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের মিছিল থেকে হামলা, পুলিশ-এসআরবির চার গাড়ি ভাঙচুর",
       "url": "https://www.channelionline.com/chapainawabganj-awami-league-rally-attacked-police-cars/",
       "publishedAt": "2026-12-16T16:55:32.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "‘Terminal looks just like an airport abroad’: First passengers check in at third terminal",
-      "url": "https://en.prothomalo.com/bangladesh/1uxklxi1vd",
-      "publishedAt": "2026-12-16T16:46:58.000Z"
     },
     {
       "source": "চ্যানেল আই",
@@ -91,12 +85,6 @@
       "title": "কেএনএফের হাতে জিম্মি বিজিবি সদস্যের ভিডিও বার্তা, দ্রুত উদ্ধারের আহ্বান",
       "url": "https://www.channelionline.com/knf-holds-bgb-member-hostage-releases-video/",
       "publishedAt": "2026-12-16T16:29:11.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "From the hills to the plains, the country resonates with songs of victory",
-      "url": "https://en.prothomalo.com/entertainment/music/olvx8ahy89",
-      "publishedAt": "2026-12-16T16:24:53.000Z"
     },
     {
       "source": "চ্যানেল আই",
@@ -113,56 +101,32 @@
     {
       "source": "ডেইলি বাংলাদেশ",
       "title": "ভিডিওবার্তা দিলেন কেএনএফের হাতে জিম্মি বিজিবি সদস্য",
-      "url": "https://daily-bangladesh.com/national/545392",
+      "url": "https://www.daily-bangladesh.com/national/545392",
       "publishedAt": "2026-12-16T15:56:00.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
       "title": "কুবিতে আধুনিক লাইব্রেরি-অডিটোরিয়াম নির্মাণ ও ট্রেন চালুর আশ্বাস এমপির",
-      "url": "https://daily-bangladesh.com/campus/545388",
+      "url": "https://www.daily-bangladesh.com/campus/545388",
       "publishedAt": "2026-12-16T15:56:00.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
       "title": "বীরশ্রেষ্ঠদের পরিবারের দেখভাল সরকার ও রাষ্ট্রের দায়িত্ব: রাষ্ট্রপতি",
-      "url": "https://daily-bangladesh.com/national/545391",
+      "url": "https://www.daily-bangladesh.com/national/545391",
       "publishedAt": "2026-12-16T15:44:00.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
       "title": "মনপুরায় রাতের আঁধারে ব্যবসাপ্রতিষ্ঠানে লুটপাট",
-      "url": "https://daily-bangladesh.com/country/545390",
+      "url": "https://www.daily-bangladesh.com/country/545390",
       "publishedAt": "2026-12-16T15:28:00.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
       "title": "চাপের কাছে নতি স্বীকার নয়: ইরানের প্রেসিডেন্ট",
-      "url": "https://daily-bangladesh.com/international/545389",
+      "url": "https://www.daily-bangladesh.com/international/545389",
       "publishedAt": "2026-12-16T15:25:00.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "Bangladesh horrific prison conditions leave detainees at risk: HRW",
-      "url": "https://en.prothomalo.com/bangladesh/9rr82lgosk",
-      "publishedAt": "2026-12-16T15:24:15.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "Bangladesh High Commission in New Delhi celebrates Victory Day",
-      "url": "https://en.prothomalo.com/bangladesh/vbuz569cve",
-      "publishedAt": "2026-12-16T15:14:56.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "India opens to free trade with developed world in historic policy pivot",
-      "url": "https://en.prothomalo.com/international/2xt0uqa1cm",
-      "publishedAt": "2026-12-16T15:07:16.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "হযরত শাহজালাল বিমানবন্দরের তৃতীয় টার্মিনালে প্রথম ফ্লাইটের যাত্রা শুরু",
-      "url": "https://daily-bangladesh.com/national/545387",
-      "publishedAt": "2026-12-16T14:52:00.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
@@ -205,12 +169,12 @@
     {
       "source": "প্রথম আলো",
       "ok": true,
-      "items": 7
+      "items": 6
     },
     {
       "source": "Prothom Alo English",
       "ok": true,
-      "items": 5
+      "items": 0
     },
     {
       "source": "বিবিসি বাংলা",
