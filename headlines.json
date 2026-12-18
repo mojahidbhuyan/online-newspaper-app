@@ -1,7 +1,13 @@
 {
-  "fetchedAt": "2026-12-17T20:58:10.000Z",
-  "count": 27,
+  "fetchedAt": "2026-12-18T00:10:41.000Z",
+  "count": 25,
   "headlines": [
+    {
+      "source": "প্রথম আলো",
+      "title": "বই নিয়ে তারুণ্যের উৎসব",
+      "url": "https://www.prothomalo.com/bangladesh/capital/liyoqbx5eq",
+      "publishedAt": "2026-12-17T20:38:25.000Z"
+    },
     {
       "source": "প্রথম আলো",
       "title": "মিরপুরে নাশকতায় জড়িত অভিযোগে সাবেক এমপির সহযোগীসহ দুজন গ্রেপ্তার",
@@ -10,7 +16,7 @@
     },
     {
       "source": "প্রথম আলো",
-      "title": "‘ছেলেটাকে একবার জড়ায় ধরতে পারলাম না, দেশে ফিরে শুধু ছেলের লাশটা দেখলাম’",
+      "title": "জন্মের পর কোলেও নিতে পারেননি বাবা, দেশে ফিরলেন ছেলের লাশ দাফনের জন্য",
       "url": "https://www.prothomalo.com/bangladesh/y77rlxz554",
       "publishedAt": "2026-12-17T20:08:48.000Z"
     },
@@ -25,24 +31,6 @@
       "title": "মৃত্যুর পর প্রথম পরীক্ষা: কবরের প্রশ্ন ও প্রস্তুতির ৭ আমল",
       "url": "https://www.prothomalo.com/religion/islam/h60qeb5n9t",
       "publishedAt": "2026-12-17T20:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "সাবেক সচিব আবু আলম মোহাম্মদ শহীদ খানকে ধরে নিয়ে পুলিশে দিলেন যুবদলের কর্মীরা",
-      "url": "https://www.prothomalo.com/bangladesh/crime/6ud9bvmkmf",
-      "publishedAt": "2026-12-17T19:27:23.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "বাংলাদেশের ব্র্যান্ডের পোশাকে মিলিন্দ সোমান",
-      "url": "https://www.prothomalo.com/lifestyle/fashion/cynm21iw2v",
-      "publishedAt": "2026-12-17T19:18:48.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "ট্রাম্পের ভেটো বাতিলের পক্ষে রায় প্রতিনিধি পরিষদের, বড় ধাক্কা খেলেন মার্কিন প্রেসিডেন্ট",
-      "url": "https://www.prothomalo.com/world/usa/6nm1jds340",
-      "publishedAt": "2026-12-17T18:23:22.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
@@ -105,12 +93,6 @@
       "publishedAt": "2026-12-17T16:54:09.000Z"
     },
     {
-      "source": "Prothom Alo English",
-      "title": "Saudi authorities have buried the bodies of 2 Bangladeshis",
-      "url": "https://en.prothomalo.com/bangladesh/qmor55ib2i",
-      "publishedAt": "2026-12-17T16:53:52.000Z"
-    },
-    {
       "source": "চ্যানেল আই",
       "title": "অভিশংসনে ফিলিপাইনের ভাইস প্রেসিডেন্ট সারা দুতার্তে অপসারিত",
       "url": "https://www.channelionline.com/philippines-sara-duterte-impeachment-conviction/",
@@ -133,6 +115,12 @@
       "title": "ওয়ার্ক পারমিটের বেতনসীমা পুনর্বিবেচনা করবে সুইডেন: অভিবাসনমন্ত্রী",
       "url": "https://www.channelionline.com/sweden-reconsider-work-permit-salary-limit/",
       "publishedAt": "2026-12-17T16:10:42.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "বাঙালি মুসলমানের মুসলমানিত্ব এবং একাত্তরের রেসিয়াল প্রশ্ন",
+      "url": "https://www.protichinta.com/article/svrsbeyiie",
+      "publishedAt": "2026-12-17T13:17:22.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
@@ -169,12 +157,12 @@
     {
       "source": "প্রথম আলো",
       "ok": true,
-      "items": 7
+      "items": 6
     },
     {
       "source": "Prothom Alo English",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "source": "বিবিসি বাংলা",
