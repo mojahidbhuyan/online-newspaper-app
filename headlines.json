@@ -1,102 +1,192 @@
 {
-  "fetchedAt": "2026-12-19T00:45:21.000Z",
-  "count": 23,
+  "fetchedAt": "2026-12-19T05:48:35.000Z",
+  "count": 34,
   "headlines": [
     {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "নয় জেলায় ১৩২ প্লাটুন বিজিবি মোতায়েন, গোপালগঞ্জেই ৮৬",
+      "url": "https://daily-bangladesh.com/national/545595",
+      "publishedAt": "2026-12-19T05:38:00.000Z"
+    },
+    {
       "source": "প্রথম আলো",
-      "title": "চতুর্থ সন্তানের বাবা হলেন মার্ক জাকারবার্গ",
-      "url": "https://www.prothomalo.com/world/usa/5epd5rdjpr",
-      "publishedAt": "2026-12-18T22:31:12.000Z"
+      "title": "আট দিন পর কমল সোনার দাম ভরিতে ৩১৪৯ টাকা",
+      "url": "https://www.prothomalo.com/business/industry/v79icefibu",
+      "publishedAt": "2026-12-19T05:32:13.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "এই ধ্বংসযজ্ঞ ঠেকাতে পারিনি, স্বীকার করতে দ্বিধা নেই: সাবেক আইজিপি বাহারুল আলম",
-      "url": "https://www.prothomalo.com/bangladesh/v97p2vazp1",
-      "publishedAt": "2026-12-18T22:00:00.000Z"
+      "title": "যে ৯টি মানচিত্র বদলে দিয়েছে পৃথিবীর ইতিহাস",
+      "url": "https://www.bondhushava.com/feature/e12cy8a5fo",
+      "publishedAt": "2026-12-19T05:30:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "ইন্টারনেট আসক্তি এক ধরনের মানসিক রোগ",
+      "url": "https://trust.prothomalo.com/activities/drug-abuse/1ap2bxoyf9",
+      "publishedAt": "2026-12-19T05:30:00.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
-      "title": "চিকিৎসা ও নিবিড় পরিচর্যাসেবা জোরদারে রাষ্ট্রপতির আহ্বান",
-      "url": "https://www.daily-bangladesh.com/national/545581",
-      "publishedAt": "2026-12-18T18:38:00.000Z"
+      "title": "অস্থির আইঢাই",
+      "url": "https://daily-bangladesh.com/kids/545594",
+      "publishedAt": "2026-12-19T05:29:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "শৈত্যপ্রবাহ আজ ১৬ জেলায়",
+      "url": "https://www.prothomalo.com/bangladesh/environment/ichakq8pjj",
+      "publishedAt": "2026-12-19T05:28:51.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "আগুনকে পরাস্ত করে এগিয়ে যাওয়া",
+      "url": "https://www.prothomalo.com/bangladesh/777bs84g7b",
+      "publishedAt": "2026-12-19T05:27:46.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "রোমানিয়া উপকূলে ৩টি জাহাজে হামলা: পাঠানো হয়েছে উদ্ধারকারী জাহাজ ও এফ–১৬ যুদ্ধবিমান",
+      "url": "https://www.prothomalo.com/world/europe/whvsqpka9p",
+      "publishedAt": "2026-12-19T05:26:08.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "যে আগুন কেবল দুটি ভবনে লাগেনি",
+      "url": "https://www.prothomalo.com/opinion/column/skll6uyhus",
+      "publishedAt": "2026-12-19T05:23:22.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
-      "title": "চাটমোহরে   অসহায়দের মাঝে শীতবস্ত্র বিতরণ",
-      "url": "https://www.daily-bangladesh.com/country/545580",
-      "publishedAt": "2026-12-18T18:36:00.000Z"
+      "title": "আওয়ামী লীগের লকডাউন ঘিরে বিক্ষোভ, ঢাকা-বরিশাল মহাসড়কে যান চলাচল বন্ধ",
+      "url": "https://daily-bangladesh.com/country/545593",
+      "publishedAt": "2026-12-19T05:19:00.000Z"
+    },
+    {
+      "source": "বিবিসি বাংলা",
+      "title": "আওয়ামী লীগ নেতা ধরতে রাতে মব, মামলা ও গ্রেফতার নিয়ে উদ্বেগ",
+      "url": "https://www.bbc.com/bengali/articles/cq4gnnl45kjxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T05:13:15.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
-      "title": "এশিয়া কাপ: বাংলাদেশ ১৪২ রানের টার্গেটে নেমে ৮৬তে অলআউট",
-      "url": "https://www.daily-bangladesh.com/sports/545579",
-      "publishedAt": "2026-12-18T18:21:00.000Z"
+      "title": "সভ্যতার পেছনে কৃষি ও কৃষকের অবদান অনস্বীকার্য",
+      "url": "https://daily-bangladesh.com/agriculture/545592",
+      "publishedAt": "2026-12-19T05:11:00.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "জেমস ওয়েবে আদি মহাবিশ্বের প্রথম নক্ষত্রের নতুন প্রমাণ",
+      "url": "https://www.channelionline.com/james-webb-hebe-first-stars/",
+      "publishedAt": "2026-12-19T05:00:27.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "গাজায় ত্রাণের বাধা কাটেনি, আটকে দেড় লাখের বেশি তাঁবু",
+      "url": "https://www.channelionline.com/gaza-aid-restrictions-tents-border/",
+      "publishedAt": "2026-12-19T05:00:02.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "দুই দিনের ব্যবধানে সৌদির বিদ্যুৎকেন্দ্রে ফের হুতিদের হামলা",
+      "url": "https://www.channelionline.com/houthi-attack-saudi-power-plant-again/",
+      "publishedAt": "2026-12-19T04:59:21.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "যুক্তরাষ্ট্রে হামে মৃত্যু বেড়ে ২২, আক্রান্ত ৯ হাজার ২১০",
+      "url": "https://www.channelionline.com/us-measles-cdc-death-toll/",
+      "publishedAt": "2026-12-19T04:57:21.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "‘অ্যাভেঞ্জার্স’ নিয়ে ভয় নেই, ভক্তদের সঙ্গে ‘কিং’ দেখতে চান শাহরুখ",
+      "url": "https://www.channelionline.com/shah-rukh-wants-watch-king-fans-no-fear/",
+      "publishedAt": "2026-12-19T04:56:57.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "গাজায় দীর্ঘদিন থাকবে ইসরায়েলি সেনারা: আইজেনকট",
+      "url": "https://www.channelionline.com/israeli-troops-stay-gaza-aizencot/",
+      "publishedAt": "2026-12-19T04:56:39.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "জানসেনের আইপিএল ছাড়ার প্রভাব টেস্টে পড়েছে: পিটারসেন",
+      "url": "https://www.channelionline.com/kevin-pietersen-marco-jansen-england-vs-south-africa/",
+      "publishedAt": "2026-12-19T04:55:47.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
-      "title": "সারিকা সাবাহ: মেয়েদের জন্য এত নিরাপদ দেশ আর পাইনি",
-      "url": "https://www.daily-bangladesh.com/entertainment/545578",
-      "publishedAt": "2026-12-18T18:16:00.000Z"
+      "title": "স্মৃতিশক্তি যেভাবে কাজ করে",
+      "url": "https://daily-bangladesh.com/science/545591",
+      "publishedAt": "2026-12-19T04:54:00.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
-      "title": "শোয়েবের অনুরোধ: ১০০ সেঞ্চুরির জন্য কোহলিকে টেস্টে ফেরার",
-      "url": "https://www.daily-bangladesh.com/sports/545577",
-      "publishedAt": "2026-12-18T18:13:00.000Z"
+      "title": "হাসিনার ফেরার ঘোষণায় বেনাপোলে কড়া নিরাপত্তা, মাঠে পোঁতা হয়েছে বাঁশ",
+      "url": "https://daily-bangladesh.com/country/545590",
+      "publishedAt": "2026-12-19T04:52:00.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Canada to take 150,000 international students in 2027, has number decreased or increased?",
+      "url": "https://en.prothomalo.com/youth/education/zjjq3kfxka",
+      "publishedAt": "2026-12-19T04:49:21.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
-      "title": "হেলাল খান, ‘কাজী নজরুল’ সিনেমার কপিরাইট পেলেন",
-      "url": "https://www.daily-bangladesh.com/entertainment/545576",
-      "publishedAt": "2026-12-18T18:10:00.000Z"
+      "title": "চুয়াডাঙ্গায় তাপমাত্রা ৮.৬ ডিগ্রিতে, শীতের ভোগান্তি ছিন্নমূল মানুষ",
+      "url": "https://daily-bangladesh.com/country/545589",
+      "publishedAt": "2026-12-19T04:46:00.000Z"
     },
     {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "মাঠের পাশে মূত্রত্যাগ করে লাল কার্ড দেখলেন খেলোয়াড়",
-      "url": "https://www.daily-bangladesh.com/sports/545575",
-      "publishedAt": "2026-12-18T18:08:00.000Z"
+      "source": "Prothom Alo English",
+      "title": "BGB plants bamboo poles to prevent helicopter landings along Benapole border",
+      "url": "https://en.prothomalo.com/bangladesh/local-news/ys0w7vq4mi",
+      "publishedAt": "2026-12-19T04:42:14.000Z"
     },
     {
-      "source": "চ্যানেল আই",
-      "title": "বগুড়া ও ফেনীর পাঁচ ইউনিয়ন পরিষদের নির্বাচন স্থগিত",
-      "url": "https://www.channelionline.com/bogura-feni-election-suspended/",
-      "publishedAt": "2026-12-18T18:03:15.000Z"
+      "source": "বিবিসি বাংলা",
+      "title": "আগামী এক বছরে ধাপে ধাপে লেবানন ছাড়বে জাতিসংঘের শান্তিরক্ষীরা",
+      "url": "https://www.bbc.com/bengali/articles/cke898282jp1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T03:49:34.000Z"
     },
     {
-      "source": "চ্যানেল আই",
-      "title": "উপসাগরে অভিবাসী শ্রমিকের সুরক্ষায় একমত চার সংগঠন",
-      "url": "https://www.channelionline.com/gulf-migrant-workers-fair-recruitment-protection/",
-      "publishedAt": "2026-12-18T15:36:25.000Z"
+      "source": "Prothom Alo English",
+      "title": "Dinesh Trivedi returns to Delhi again as Tarique Rahman’s India visit comes up for discussion",
+      "url": "https://en.prothomalo.com/bangladesh/i386hi90w8",
+      "publishedAt": "2026-12-19T03:10:45.000Z"
     },
     {
-      "source": "চ্যানেল আই",
-      "title": "‘রে গান’-এ পুরোনো হলিউডের নকশায় ভবিষ্যতের নগরী",
-      "url": "https://www.channelionline.com/ray-gunn-animation-metropia-art-deco/",
-      "publishedAt": "2026-12-18T15:35:06.000Z"
+      "source": "Prothom Alo English",
+      "title": "UN to pick caretaker chief after no deal on secretary-general, diplomat says",
+      "url": "https://en.prothomalo.com/international/vfc4291qq3",
+      "publishedAt": "2026-12-19T03:06:30.000Z"
     },
     {
-      "source": "চ্যানেল আই",
-      "title": "রাশিয়ার যুদ্ধে ৩৫ থাই নাগরিক নিয়োগের তথ্য ব্যাংককের",
-      "url": "https://www.channelionline.com/thailand-russia-war-recruitment-job-fraud/",
-      "publishedAt": "2026-12-18T15:33:38.000Z"
+      "source": "বিবিসি বাংলা",
+      "title": "পত্রিকা: 'হেলিকপ্টার ঠেকাতে মাঠে মাঠে বাঁশ পুঁতেছে বিজিবি'",
+      "url": "https://www.bbc.com/bengali/articles/cw8r7rjk1zr6o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T02:44:28.000Z"
     },
     {
-      "source": "চ্যানেল আই",
-      "title": "স্কটল্যান্ডে বন্যপ্রাণী সংরক্ষণে দান ১৫ হাজার হেক্টর জমি",
-      "url": "https://www.channelionline.com/scotland-wildlife-reserve-land-donation/",
-      "publishedAt": "2026-12-18T15:32:54.000Z"
+      "source": "Prothom Alo English",
+      "title": "Singing 'Amar Sonar Bangla' in Geneva Camp",
+      "url": "https://en.prothomalo.com/opinion/op-ed/h798wm0zv3",
+      "publishedAt": "2026-12-19T02:15:40.000Z"
     },
     {
-      "source": "চ্যানেল আই",
-      "title": "ইউরোপীয় ইউনিয়নে ইউক্রেনের সদস্যপদের আলোচনা শুরু",
-      "url": "https://www.channelionline.com/ukraine-eu-membership-six-negotiation-clusters/",
-      "publishedAt": "2026-12-18T15:31:37.000Z"
+      "source": "Prothom Alo English",
+      "title": "‘Fake’ lawyers roam court premises, duping people",
+      "url": "https://en.prothomalo.com/bangladesh/p6h4l5aztb",
+      "publishedAt": "2026-12-19T02:12:58.000Z"
     },
     {
-      "source": "চ্যানেল আই",
-      "title": "এশিয়ান কিকবক্সিংয়ে বাংলাদেশের পঞ্চম পদক, ব্রোঞ্জ জিতলেন ফয়সাল",
-      "url": "https://www.channelionline.com/bangladesh-wins-fifth-medal-asian-kickboxing/",
-      "publishedAt": "2026-12-18T15:12:08.000Z"
+      "source": "বিবিসি বাংলা",
+      "title": "বাড়িওয়ালারা চাইলেই কি ভাড়া বাড়াতে পারেন, ভাড়াটিয়াদের কী করার আছে?",
+      "url": "https://www.bbc.com/bengali/articles/cwe9kke2e2j9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T01:57:43.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
@@ -112,45 +202,21 @@
     },
     {
       "source": "বিবিসি বাংলা",
-      "title": "পশ্চিমবঙ্গে কয়লাখনিতে বেড়েই চলেছে মৃতের সংখ্যা; 'আমি মানি না ছেলে বেঁচে নেই' বললেন কাতর মা",
-      "url": "https://www.bbc.com/bengali/articles/cr9300zv1g30o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T12:09:58.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "যুক্তরাষ্ট্রে জনসংখ্যা কমে যাওয়ার আশঙ্কা কেন করা হচ্ছে?",
-      "url": "https://www.bbc.com/bengali/articles/cv36gg9x643do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T09:56:32.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "যে দ্বীপে যুগ যুগ ধরে চলছে দাসপ্রথা: 'শৈশবেই আমাকে এক পুরুষের সঙ্গে শুতে বাধ্য করা হয়েছিল'",
-      "url": "https://www.bbc.com/bengali/articles/ck0533n7q00qo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T08:16:09.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
       "title": "'বাংলাদেশের গণমাধ্যম বিপজ্জনক পরিস্থিতির মধ্যে আছে'",
       "url": "https://www.bbc.com/bengali/articles/c62e88mky40no?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-18T05:54:25.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "ওসমান হাদি হত্যার বিচার শুরু হয়নি এক বছরেও",
-      "url": "https://www.bbc.com/bengali/articles/c61k9ddve2y2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T01:54:55.000Z"
     }
   ],
   "feeds": [
     {
       "source": "প্রথম আলো",
       "ok": true,
-      "items": 2
+      "items": 7
     },
     {
       "source": "Prothom Alo English",
       "ok": true,
-      "items": 0
+      "items": 6
     },
     {
       "source": "বিবিসি বাংলা",
