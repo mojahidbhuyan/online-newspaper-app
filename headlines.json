@@ -1,7 +1,37 @@
 {
-  "fetchedAt": "2026-12-19T19:29:15.000Z",
-  "count": 31,
+  "fetchedAt": "2026-12-19T22:26:54.000Z",
+  "count": 28,
   "headlines": [
+    {
+      "source": "প্রথম আলো",
+      "title": "গাজীপুরে কাগজের মিলে লুকিয়ে রাখা সরকারি পাঠ্যবই উদ্ধারের ঘটনায় গ্রেপ্তার ৬",
+      "url": "https://www.prothomalo.com/bangladesh/crime/8iai72hrde",
+      "publishedAt": "2026-12-19T19:52:59.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "শায়রুল কবির খানের বাবা আবদুর রহিম খান মারা গেছেন",
+      "url": "https://www.prothomalo.com/bangladesh/6iiyh6se0s",
+      "publishedAt": "2026-12-19T19:47:30.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "‘আলো ২’ অতীত, বর্তমান ও ভবিষ্যতের প্রতিচ্ছবি",
+      "url": "https://www.prothomalo.com/bangladesh/yrkykn5nlj",
+      "publishedAt": "2026-12-19T19:33:20.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "আরও ২৩টি রুটে বাস চালু হচ্ছে ১ জানুয়ারি",
+      "url": "https://www.prothomalo.com/bangladesh/capital/0ssyw2a9mu",
+      "publishedAt": "2026-12-19T19:23:25.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "ছয় দিনে প্রায় ৯০ কোটি বার্তা আদান–প্রদান, ‘টু স্ট্রেঞ্জার্সে’র নেপথ্যে কারা",
+      "url": "https://www.prothomalo.com/bangladesh/7q086kwmt4",
+      "publishedAt": "2026-12-19T19:23:03.000Z"
+    },
     {
       "source": "প্রথম আলো",
       "title": "সহিংসতা কঠোরভাবে মোকাবিলা করার সিদ্ধান্ত সরকারের",
@@ -15,40 +45,10 @@
       "publishedAt": "2026-12-19T18:45:27.000Z"
     },
     {
-      "source": "প্রথম আলো",
-      "title": "যে রিকশায় কাটত রাত, সেই রিকশায় পড়েছিল নিথর দেহ",
-      "url": "https://www.prothomalo.com/bangladesh/district/eax52vnaz6",
-      "publishedAt": "2026-12-19T18:32:59.000Z"
-    },
-    {
       "source": "ডেইলি বাংলাদেশ",
       "title": "কটিয়াদীতে অস্ত্রের আঘাতে চোখ হারানোর শঙ্কায় প্রবাসীর স্ত্রী",
-      "url": "https://daily-bangladesh.com/country/545651",
+      "url": "https://www.daily-bangladesh.com/country/545651",
       "publishedAt": "2026-12-19T18:31:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "ইসরায়েলকে ৭০০ কোটি ডলারের অস্ত্র দিচ্ছে যুক্তরাষ্ট্র",
-      "url": "https://www.prothomalo.com/world/middle-east/i895co73iq",
-      "publishedAt": "2026-12-19T18:27:11.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "আগুনের স্মৃতি, শিল্পের ভাষায় প্রতিবাদ ‘আলো: ২’",
-      "url": "https://www.prothomalo.com/photo/bangladesh/kip5oih1aw",
-      "publishedAt": "2026-12-19T18:23:59.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "সিরিয়াল কিলার হয়েই বাজিমাত, নয় দেশের শীর্ষ ১০–এ চঞ্চলের সিরিজ",
-      "url": "https://www.prothomalo.com/entertainment/ott/pmsghhshm3",
-      "publishedAt": "2026-12-19T18:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "চাঁদাবাজির মামলায় গ্রেপ্তার বিএনপির দুই নেতা, প্রতিবাদে সড়ক অবরোধ",
-      "url": "https://www.prothomalo.com/bangladesh/district/668dynl3hj",
-      "publishedAt": "2026-12-19T17:54:12.000Z"
     },
     {
       "source": "চ্যানেল আই",
@@ -101,55 +101,37 @@
     {
       "source": "ডেইলি বাংলাদেশ",
       "title": "সাতক্ষীরায় বিএনপি-ছাত্রদলের দুই পক্ষের সংঘর্ষে আহত ১৫",
-      "url": "https://daily-bangladesh.com/country/545650",
+      "url": "https://www.daily-bangladesh.com/country/545650",
       "publishedAt": "2026-12-19T16:55:00.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
       "title": "ফ্যাসিবাদী সরকার পালিয়ে গিয়ে ফিরে আসার ইতিহাস নেই: শরীফুল আলম",
-      "url": "https://daily-bangladesh.com/country/545649",
+      "url": "https://www.daily-bangladesh.com/country/545649",
       "publishedAt": "2026-12-19T16:49:00.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "Gopalganj and Madaripur clashes: Death toll rises to 7",
-      "url": "https://en.prothomalo.com/bangladesh/local-news/e80c0ic6nn",
-      "publishedAt": "2026-12-19T16:35:53.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
       "title": "লকডাউন ঘিরে সংঘর্ষে নিহত ৬, পুড়ল বাড়ি-গাড়ি",
-      "url": "https://daily-bangladesh.com/country/545645",
+      "url": "https://www.daily-bangladesh.com/country/545645",
       "publishedAt": "2026-12-19T15:54:00.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "TOP SHOTS (19 December 2026)",
-      "url": "https://en.prothomalo.com/photo/faqih7f8jz",
-      "publishedAt": "2026-12-19T15:48:08.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
       "title": "শ্রীবরদীর সীমান্ত দিয়ে ভারতে যাওয়ার চেষ্টায় আটক ৩ বাংলাদেশি",
-      "url": "https://daily-bangladesh.com/country/545644",
+      "url": "https://www.daily-bangladesh.com/country/545644",
       "publishedAt": "2026-12-19T15:42:00.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "Everyone kept saying, ‘Forces are coming’, while Prothom Alo burned",
-      "url": "https://en.prothomalo.com/bangladesh/29outcfvl2",
-      "publishedAt": "2026-12-19T15:23:04.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
       "title": "শাহজালাল (রহ.) মাজারের দানবাক্সে মিলল ১ কোটি ৫ লাখ টাকা",
-      "url": "https://daily-bangladesh.com/country/545643",
+      "url": "https://www.daily-bangladesh.com/country/545643",
       "publishedAt": "2026-12-19T14:49:00.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
       "title": "হেফাজতের আমির বাবুনগরীকে দেখতে হাসপাতালে প্রধানমন্ত্রী",
-      "url": "https://daily-bangladesh.com/national/545642",
+      "url": "https://www.daily-bangladesh.com/national/545642",
       "publishedAt": "2026-12-19T14:21:00.000Z"
     },
     {
@@ -198,7 +180,7 @@
     {
       "source": "Prothom Alo English",
       "ok": true,
-      "items": 3
+      "items": 0
     },
     {
       "source": "বিবিসি বাংলা",
