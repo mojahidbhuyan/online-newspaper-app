@@ -1,30 +1,18 @@
 {
-  "fetchedAt": "2026-12-18T21:14:42.000Z",
-  "count": 29,
+  "fetchedAt": "2026-12-19T00:45:21.000Z",
+  "count": 23,
   "headlines": [
     {
       "source": "প্রথম আলো",
-      "title": "প্রথম আলোয় হামলাকারীদের বেশির ভাগ   শনাক্ত হয়নি",
-      "url": "https://www.prothomalo.com/bangladesh/bw2um4kfmr",
-      "publishedAt": "2026-12-18T20:00:00.000Z"
+      "title": "চতুর্থ সন্তানের বাবা হলেন মার্ক জাকারবার্গ",
+      "url": "https://www.prothomalo.com/world/usa/5epd5rdjpr",
+      "publishedAt": "2026-12-18T22:31:12.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "অধ্যাপক মাহবুব উল্লাহ ও \nস্যামসন এইচ চৌধুরীকে সম্মাননা",
-      "url": "https://www.prothomalo.com/bangladesh/capital/xyms9308b8",
-      "publishedAt": "2026-12-18T19:34:04.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "দোকানে ঢুকে ‘তোদের এত বড় সাহস’ বলেই কম্পিউটারে গুলি করে মুখোশ পরা দুই সন্ত্রাসী",
-      "url": "https://www.prothomalo.com/bangladesh/crime/lmerbwl4v2",
-      "publishedAt": "2026-12-18T19:02:37.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "হামলা ঠেকাতে আমাদের সমন্বয় \nও নেতৃত্বের ঘাটতি ছিল: আসিফ নজরুল",
-      "url": "https://www.prothomalo.com/bangladesh/cl52v0g151",
-      "publishedAt": "2026-12-18T19:00:00.000Z"
+      "title": "এই ধ্বংসযজ্ঞ ঠেকাতে পারিনি, স্বীকার করতে দ্বিধা নেই: সাবেক আইজিপি বাহারুল আলম",
+      "url": "https://www.prothomalo.com/bangladesh/v97p2vazp1",
+      "publishedAt": "2026-12-18T22:00:00.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
@@ -45,34 +33,16 @@
       "publishedAt": "2026-12-18T18:21:00.000Z"
     },
     {
-      "source": "প্রথম আলো",
-      "title": "কিউবায় অভিযান নিয়ে যুক্তরাষ্ট্রের উচ্চপর্যায়ে সামরিক পরিকল্পনা চলছে: সিএনএন",
-      "url": "https://www.prothomalo.com/world/usa/8aofevh7vj",
-      "publishedAt": "2026-12-18T18:16:56.000Z"
-    },
-    {
       "source": "ডেইলি বাংলাদেশ",
       "title": "সারিকা সাবাহ: মেয়েদের জন্য এত নিরাপদ দেশ আর পাইনি",
       "url": "https://www.daily-bangladesh.com/entertainment/545578",
       "publishedAt": "2026-12-18T18:16:00.000Z"
     },
     {
-      "source": "প্রথম আলো",
-      "title": "পুরোনো স্যুটকেসে কিসের স্মৃতি, ঈদে জানা যাবে",
-      "url": "https://www.prothomalo.com/entertainment/dhallywood/9wg184og9k",
-      "publishedAt": "2026-12-18T18:15:35.000Z"
-    },
-    {
       "source": "ডেইলি বাংলাদেশ",
       "title": "শোয়েবের অনুরোধ: ১০০ সেঞ্চুরির জন্য কোহলিকে টেস্টে ফেরার",
       "url": "https://www.daily-bangladesh.com/sports/545577",
       "publishedAt": "2026-12-18T18:13:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "সবাই বলছিল ‘ফোর্স আসছে’, এদিকে পুড়ছিল প্রথম আলো",
-      "url": "https://www.prothomalo.com/bangladesh/oydbnxihbi",
-      "publishedAt": "2026-12-18T18:11:26.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
@@ -91,12 +61,6 @@
       "title": "বগুড়া ও ফেনীর পাঁচ ইউনিয়ন পরিষদের নির্বাচন স্থগিত",
       "url": "https://www.channelionline.com/bogura-feni-election-suspended/",
       "publishedAt": "2026-12-18T18:03:15.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "Saint Martin’s Island in a pristine environment",
-      "url": "https://en.prothomalo.com/photo/bangladesh/grrnwonh6c",
-      "publishedAt": "2026-12-18T17:10:12.000Z"
     },
     {
       "source": "চ্যানেল আই",
@@ -181,12 +145,12 @@
     {
       "source": "প্রথম আলো",
       "ok": true,
-      "items": 7
+      "items": 2
     },
     {
       "source": "Prothom Alo English",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "source": "বিবিসি বাংলা",
