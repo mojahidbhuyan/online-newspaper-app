@@ -1,156 +1,186 @@
 {
-  "fetchedAt": "2026-12-21T04:28:15.000Z",
-  "count": 30,
+  "fetchedAt": "2026-12-21T12:09:41.000Z",
+  "count": 33,
   "headlines": [
     {
       "source": "চ্যানেল আই",
-      "title": "এআই চিপ রপ্তানিতে কড়াকড়ির বিল পাস মার্কিন সিনেটে",
-      "url": "https://www.channelionline.com/us-senate-ai-chip-export-bill/",
-      "publishedAt": "2026-12-21T04:20:21.000Z"
+      "title": "প্রত্যেক মানুষের কাছে মানসম্মত চিকিৎসাসেবা পৌঁছে দিতে চায় সরকার: ডা. জুবাইদা রহমান",
+      "url": "https://www.channelionline.com/government-wants-affordable-medical-care-all-dr/",
+      "publishedAt": "2026-12-21T12:06:47.000Z"
     },
     {
       "source": "চ্যানেল আই",
-      "title": "মালয়েশিয়ার রাজনীতিতে ‘নতুন সংকট’, ক্ষমতাসীন জোটে ভাঙন",
-      "url": "https://www.channelionline.com/anwar-loses-barisan-nasional-trust-upcoming-election/",
-      "publishedAt": "2026-12-21T04:16:13.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "আগামীকাল ৬১ জেলায় চালু হচ্ছে জেলা ভূমি সেবা কেন্দ্র",
-      "url": "https://daily-bangladesh.com/national/545780",
-      "publishedAt": "2026-12-21T04:13:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "আইনশৃঙ্খলা নিয়ন্ত্রণে ১১ জেলায় বিজিবির ১৩৫ প্লাটুন মোতায়েন",
-      "url": "https://daily-bangladesh.com/national/545779",
-      "publishedAt": "2026-12-21T04:07:00.000Z"
+      "title": "২০২৭ সালের শিক্ষাপঞ্জি প্রকাশ: রমজান ও ঈদে ১৮ দিনের ছুটি",
+      "url": "https://www.channelionline.com/2027-academic-calendar-published-18-days-holiday/",
+      "publishedAt": "2026-12-21T12:00:17.000Z"
     },
     {
       "source": "চ্যানেল আই",
-      "title": "সৌদি বন্দরে হুথিদের ড্রোন হামলা, পাল্টা জবাবের হুঁশিয়ারি সৌদি জোটের",
-      "url": "https://www.channelionline.com/houthi-drone-attack-jazan-port-jetty-saudi-led/",
-      "publishedAt": "2026-12-21T04:02:21.000Z"
+      "title": "দেশে নিপা ভাইরাসে মৃত্যুহার ৭২ শতাংশ, ৩৫ জেলায় সংক্রমণ শনাক্ত: আইইডিসিআর",
+      "url": "https://www.channelionline.com/nipah-virus-kills-72-percent-bangladesh/",
+      "publishedAt": "2026-12-21T11:56:09.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "সংযুক্ত আরব আমিরাতে বাস-ট্রাক সংঘর্ষে নিহত ১২, আহত ৩১",
+      "url": "https://www.channelionline.com/uae-bus-truck-collision-kills-12-injures/",
+      "publishedAt": "2026-12-21T11:53:07.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "মাঠে নামলেই গোল খায় দল, রেকর্ডের পর চাকরি গেল কোচের",
+      "url": "https://www.prothomalo.com/sports/football/cqxysc20ez",
+      "publishedAt": "2026-12-21T11:50:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "নিজেদের তৈরি অস্ত্রে এআইয়ের ব্যবহার বাড়াচ্ছে ইরান, চীনের সঙ্গে সহযোগিতায় আগ্রহ",
+      "url": "https://www.prothomalo.com/world/middle-east/tsq88e6fwt",
+      "publishedAt": "2026-12-21T11:49:57.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "৮০ বছর বয়সী সাবেক মন্ত্রী মান্নানের বয়স দেখানো হলো ৬৫ বছর, নতুন দুই মামলায় ১ নম্বর আসামি",
+      "url": "https://www.prothomalo.com/bangladesh/district/sa8h3l7v1b",
+      "publishedAt": "2026-12-21T11:48:18.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "বছরের দীর্ঘতম রাত আজ, দেখা যাবে আর্সিড উল্কাবৃষ্টি ও প্লেইয়েডিস তারাপুঞ্জ",
+      "url": "https://www.prothomalo.com/technology/science/ffkkqpve9z",
+      "publishedAt": "2026-12-21T11:46:29.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "বাবার মৃত্যুর পর মায়ের লড়াই, যমজ দুই ভাই পেল মেডিক্যাল কলেজে ভর্তির সুযোগ",
+      "url": "https://www.prothomalo.com/bangladesh/district/233gelgpxq",
+      "publishedAt": "2026-12-21T11:40:13.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "মুঠোফোনে অর্থ লেনদেনও নজরদারি করবে সরকার",
+      "url": "https://www.prothomalo.com/business/economics/ts68r47gox",
+      "publishedAt": "2026-12-21T11:35:41.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "ডি-থ্রি ট্রফিতে খেলা হচ্ছে না সৌম্য সরকারের",
+      "url": "https://www.channelionline.com/injury-soumya-sarkar-iscreen-t20-d-3-trophy/",
+      "publishedAt": "2026-12-21T11:35:22.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
-      "title": "ঢাকায় মাথাপিছু ঋণ সুনামগঞ্জের চেয়ে প্রায় ৯০ গুণ বেশি",
-      "url": "https://daily-bangladesh.com/economy/545778",
-      "publishedAt": "2026-12-21T04:02:00.000Z"
+      "title": "বছরের দীর্ঘতম রাত আজ",
+      "url": "https://daily-bangladesh.com/feature/545844",
+      "publishedAt": "2026-12-21T11:35:00.000Z"
     },
     {
-      "source": "প্রথম আলো",
-      "title": "প্রদর্শনীতে পিকাসোর নকল চিত্রকর্ম",
-      "url": "https://www.prothomalo.com/world/fkq6zodyx9",
-      "publishedAt": "2026-12-21T04:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "বটগাছের নিচে বই পড়ার আসর, নিয়মিত পড়লেই উপহার",
-      "url": "https://www.prothomalo.com/bangladesh/district/s9713g9x7y",
-      "publishedAt": "2026-12-21T04:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "আগেভাগে অবসরে গেলে কি মস্তিষ্কের কর্মক্ষমতা কমে",
-      "url": "https://www.prothomalo.com/lifestyle/health/26o7hgs6cu",
-      "publishedAt": "2026-12-21T04:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "২০ বছরের পুরোনো লেগো সমস্যার সমাধান করলেন গণিতবিদ",
-      "url": "https://www.kishoralo.com/feature/z91wec1g8j",
-      "publishedAt": "2026-12-21T04:00:00.000Z"
+      "source": "চ্যানেল আই",
+      "title": "নাট্যশিল্পীদের সংগঠন টাডের নতুন কমিটি গঠিত",
+      "url": "https://www.channelionline.com/new-committee-formed-tade/",
+      "publishedAt": "2026-12-21T11:30:21.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
-      "title": "হরমুজ প্রণালিতে উত্তেজনা, ১৭৪ জাহাজের গতিপথ পরিবর্তন",
-      "url": "https://daily-bangladesh.com/international/545777",
-      "publishedAt": "2026-12-21T03:57:00.000Z"
+      "title": "জমজ দুই বোনের স্বপ্নপূরণ, একই মেডিকেলে ভর্তির সুযোগ",
+      "url": "https://daily-bangladesh.com/country/545842",
+      "publishedAt": "2026-12-21T11:27:00.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "মায়ের হাতে খাওয়া, বইয়ে ডুবে থাকা ঝিনাইদহের ইশরা মেডিকেলে দেশসেরা",
+      "url": "https://www.channelionline.com/jhinaidahs-ishra-medical-tops-country/",
+      "publishedAt": "2026-12-21T11:26:42.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "এমপি শাহজাহান চৌধুরীর রুকন পদ বাতিল করল জামায়াত",
+      "url": "https://daily-bangladesh.com/bd-politics/545841",
+      "publishedAt": "2026-12-21T11:26:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "নিপাহ ভাইরাস থেকে মৃত্যুর আশঙ্কা!",
+      "url": "https://daily-bangladesh.com/health-and-medical/545840",
+      "publishedAt": "2026-12-21T11:21:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "ছয় বছর একসঙ্গে থাকার পর কেন বিয়ে করলেন, জানালেন নায়িকা",
+      "url": "https://www.prothomalo.com/entertainment/bollywood/qrf0lt6nsc",
+      "publishedAt": "2026-12-21T11:19:16.000Z"
     },
     {
       "source": "Prothom Alo English",
-      "title": "Two vessels struck, set ablaze in Hormuz: maritime agency",
-      "url": "https://en.prothomalo.com/international/middle-east/bfz509ryqo",
-      "publishedAt": "2026-12-21T03:55:08.000Z"
+      "title": "2027 holidays: School breaks cut by 13 days, Ramadan-Eid vacation set at 18 days",
+      "url": "https://en.prothomalo.com/youth/education/sayheslugi",
+      "publishedAt": "2026-12-21T11:14:40.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
-      "title": "সম্মিলিত ইসলামী ব্যাংক পুনর্গঠনে আইএফসির তিন ধাপের পরিকল্পনা",
-      "url": "https://daily-bangladesh.com/economy/545776",
-      "publishedAt": "2026-12-21T03:54:00.000Z"
+      "title": "ঝুঁকি না কাটলে বন্ধ থাকবে অনলাইন সেবা: বাংলাদেশ ব্যাংক",
+      "url": "https://daily-bangladesh.com/economy/545839",
+      "publishedAt": "2026-12-21T11:08:00.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
-      "title": "খাবার নেই, বিছানা নেই, নেই শীতবস্ত্র—কলাপাড়ায় অসহায় বৃদ্ধ দম্পতি",
-      "url": "https://daily-bangladesh.com/country/545775",
-      "publishedAt": "2026-12-21T03:50:00.000Z"
+      "title": "পাঁচ ব্র্যান্ডের পণ্য বাজার থেকে প্রত্যাহারের নির্দেশ",
+      "url": "https://daily-bangladesh.com/national/545838",
+      "publishedAt": "2026-12-21T11:08:00.000Z"
     },
     {
-      "source": "চ্যানেল আই",
-      "title": "গাজায় শীতে একের পর এক শিশুর মৃত্যু, আশ্রয়শিবিরে দুর্ভোগ চরমে",
-      "url": "https://www.channelionline.com/gaza-winter-fourth-infant-death/",
-      "publishedAt": "2026-12-21T03:48:44.000Z"
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "জয়পুরহাটে ভিটামিন ‘এ’ ক্যাপসুল পাবে ১ লাখ ১৪ হাজার শিশু",
+      "url": "https://daily-bangladesh.com/country/545837",
+      "publishedAt": "2026-12-21T11:07:00.000Z"
     },
     {
-      "source": "প্রথম আলো",
-      "title": "বছরজুড়ে ভ্রমণ লুকে কে বেশি এগিয়ে? দেখুন ভ্যাকেশনে গিয়ে কী পরেছেন এই ১২ তারকা",
-      "url": "https://www.haal.fashion/celeb/look/p0ktuk30dw",
-      "publishedAt": "2026-12-21T03:45:45.000Z"
+      "source": "Prothom Alo English",
+      "title": "Jamaat revokes Shahjahan Chowdhury’s membership over remarks on election",
+      "url": "https://en.prothomalo.com/bangladesh/politics/rvszsqcggj",
+      "publishedAt": "2026-12-21T11:05:02.000Z"
     },
     {
-      "source": "প্রথম আলো",
-      "title": "বৈরুতে হিজবুল্লাহর বড় বিক্ষোভ, গুলিতে নিহত ১",
-      "url": "https://www.prothomalo.com/world/middle-east/qfyr99s2s3",
-      "publishedAt": "2026-12-21T03:43:38.000Z"
+      "source": "Prothom Alo English",
+      "title": "Mahiya Mahi, five months pregnant, placed on five-day remand",
+      "url": "https://en.prothomalo.com/bangladesh/55igbwh2xn",
+      "publishedAt": "2026-12-21T10:39:13.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "The plastic burden Bangladesh risks passing to its next generation",
+      "url": "https://en.prothomalo.com/environment/bflc7hm32y",
+      "publishedAt": "2026-12-21T10:32:18.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Saidpur Govt Science College sets record in medical admission test, 60 students qualify",
+      "url": "https://en.prothomalo.com/bangladesh/local-news/pydf1k685h",
+      "publishedAt": "2026-12-21T10:21:25.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "bKash suspends 5 services, including bank transfers and remittances over cybersecurity risks",
+      "url": "https://en.prothomalo.com/business/local/qp9t1jde2d",
+      "publishedAt": "2026-12-21T09:30:20.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Tecno brings POP 20C to Bangladesh featuring 120Hz display and 5200mAh battery",
+      "url": "https://en.prothomalo.com/corporate/1t526af970",
+      "publishedAt": "2026-12-21T08:59:20.000Z"
+    },
+    {
+      "source": "বিবিসি বাংলা",
+      "title": "সূর্যগ্রহণের চোখধাঁধানো দৃশ্য থেকে দৌড়ের মাঠে লুটিয়ে পড়া রোবট: ২০২৬ সালের নজরকাড়া ১৫টি ছবি",
+      "url": "https://www.bbc.com/bengali/articles/c6p9d97ymvzeo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T06:44:56.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
       "title": "ধর্ষণে অভিযুক্ত দুই কূটনীতিক গোপনে দেশছাড়ার পর সৌদি আরবকে সতর্ক করেছে যুক্তরাজ্য",
       "url": "https://www.bbc.com/bengali/articles/ckm22ned7em0o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-21T03:42:55.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "২১ ডিসেম্বর: বছরের দীর্ঘতম রাত, সবচেয়ে ছোট দিন",
-      "url": "https://www.channelionline.com/longest-night-shortest-day-today/",
-      "publishedAt": "2026-12-21T03:42:47.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "Government to monitor mobile financial transactions too",
-      "url": "https://en.prothomalo.com/business/crnpg2crhu",
-      "publishedAt": "2026-12-21T03:40:36.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "রেলপথের নিরাপত্তায় ৮১ প্লাটুন আনসার-ভিডিপি মোতায়েন",
-      "url": "https://www.channelionline.com/railway-security-81-ansar-vdp-deployed/",
-      "publishedAt": "2026-12-21T03:39:30.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "মার্কিন নিষেধাজ্ঞা ও অবরোধে ইরান মাথা নত করবে না: আরাঘচি",
-      "url": "https://www.channelionline.com/iran-will-not-bow-us-sanctions-blockades-araghchi/",
-      "publishedAt": "2026-12-21T03:37:36.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "মৌমাছিদের প্রজননব্যবস্থা বংশবিস্তার এবং রোগ প্রতিরোধে ভূমিকা",
-      "url": "https://daily-bangladesh.com/science/545774",
-      "publishedAt": "2026-12-21T03:36:00.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "When the party takes precedence over the state",
-      "url": "https://en.prothomalo.com/opinion/op-ed/q8hdat2p3j",
-      "publishedAt": "2026-12-21T03:08:55.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "History of the Liberation War in new textbooks: What has changed, what was there before?",
-      "url": "https://en.prothomalo.com/bangladesh/86hkh99r1d",
-      "publishedAt": "2026-12-21T03:08:42.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
@@ -169,35 +199,23 @@
       "title": "বন্ধের পথে পদ্মা ব্যাংক কিন্তু আমানতকারীরা টাকা কীভাবে পাবে",
       "url": "https://www.bbc.com/bengali/articles/cwx22yne85y2o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-20T14:03:03.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "গোপালগঞ্জ-মাদারীপুরে আটজন নিহতের তথ্য সরকারের, মহাসড়কে যোগাযোগ ব্যাহত",
-      "url": "https://www.bbc.com/bengali/articles/cmx22n43pzq7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T12:17:58.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "সন্তান জন্মদান মায়ের মস্তিষ্ক যেভাবে বদলে দেয়",
-      "url": "https://www.bbc.com/bengali/articles/cr20v0z0p1geo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T08:31:52.000Z"
     }
   ],
   "feeds": [
     {
       "source": "প্রথম আলো",
       "ok": true,
-      "items": 6
+      "items": 7
     },
     {
       "source": "Prothom Alo English",
       "ok": true,
-      "items": 4
+      "items": 7
     },
     {
       "source": "বিবিসি বাংলা",
       "ok": true,
-      "items": 6
+      "items": 5
     },
     {
       "source": "দ্য ডেইলি স্টার",
