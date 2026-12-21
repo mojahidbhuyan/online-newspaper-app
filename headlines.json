@@ -1,174 +1,150 @@
 {
-  "fetchedAt": "2026-12-21T12:09:41.000Z",
-  "count": 33,
+  "fetchedAt": "2026-12-21T21:11:56.000Z",
+  "count": 28,
   "headlines": [
     {
-      "source": "চ্যানেল আই",
-      "title": "প্রত্যেক মানুষের কাছে মানসম্মত চিকিৎসাসেবা পৌঁছে দিতে চায় সরকার: ডা. জুবাইদা রহমান",
-      "url": "https://www.channelionline.com/government-wants-affordable-medical-care-all-dr/",
-      "publishedAt": "2026-12-21T12:06:47.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "২০২৭ সালের শিক্ষাপঞ্জি প্রকাশ: রমজান ও ঈদে ১৮ দিনের ছুটি",
-      "url": "https://www.channelionline.com/2027-academic-calendar-published-18-days-holiday/",
-      "publishedAt": "2026-12-21T12:00:17.000Z"
+      "source": "প্রথম আলো",
+      "title": "বসুন্ধরার বাসায় ছিল সাত কোটি টাকার ইয়াবা-হেরোইন উদ্ধার: এসআরবি",
+      "url": "https://www.prothomalo.com/bangladesh/crime/9bgkulnqrg",
+      "publishedAt": "2026-12-21T20:45:41.000Z"
     },
     {
       "source": "চ্যানেল আই",
-      "title": "দেশে নিপা ভাইরাসে মৃত্যুহার ৭২ শতাংশ, ৩৫ জেলায় সংক্রমণ শনাক্ত: আইইডিসিআর",
-      "url": "https://www.channelionline.com/nipah-virus-kills-72-percent-bangladesh/",
-      "publishedAt": "2026-12-21T11:56:09.000Z"
+      "title": "বিএনপির স্থায়ী কমিটির সদস্য রফিকুল ইসলাম মিয়া আইসিইউতে",
+      "url": "https://www.channelionline.com/bnps-rafikul-islam-mia-icu/",
+      "publishedAt": "2026-12-21T20:31:15.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "ছাত্রদলের প্রতিষ্ঠাবার্ষিকী উপলক্ষে কনটেন্ট আহ্বান, সেরা ১০ জন পাবেন প্রধানমন্ত্রীর উপহার",
+      "url": "https://www.prothomalo.com/politics/mlocewlfy2",
+      "publishedAt": "2026-12-21T20:17:57.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "জলবায়ুজনিত বাস্তুচ্যুতি মোকাবিলায় সমন্বিত ও দুর্নীতিমুক্ত উদ্যোগের সুপারিশ",
+      "url": "https://www.prothomalo.com/bangladesh/environment/ox49pxbe9k",
+      "publishedAt": "2026-12-21T20:16:38.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "একজন শিক্ষককে অনির্দিষ্টকালের জন্য সাময়িক বরখাস্ত অবস্থায় রাখা যায় না",
+      "url": "https://www.prothomalo.com/bangladesh/nq32parud2",
+      "publishedAt": "2026-12-21T20:14:42.000Z"
     },
     {
       "source": "চ্যানেল আই",
-      "title": "সংযুক্ত আরব আমিরাতে বাস-ট্রাক সংঘর্ষে নিহত ১২, আহত ৩১",
-      "url": "https://www.channelionline.com/uae-bus-truck-collision-kills-12-injures/",
-      "publishedAt": "2026-12-21T11:53:07.000Z"
+      "title": "নাইট অ্যাট দ্য মিউজিয়াম: যে সিনেমা জাদুঘরে ভিড় বাড়িয়েছিল",
+      "url": "https://www.channelionline.com/night-at-the-museum-twenty-years/",
+      "publishedAt": "2026-12-21T20:08:20.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "মাঠে নামলেই গোল খায় দল, রেকর্ডের পর চাকরি গেল কোচের",
-      "url": "https://www.prothomalo.com/sports/football/cqxysc20ez",
-      "publishedAt": "2026-12-21T11:50:00.000Z"
+      "title": "দেশের গান, নৃত্য আর স্মৃতিচারণায় প্রবাসে বিজয় উদ্‌যাপন",
+      "url": "https://www.prothomalo.com/bangladesh/9e7dwbpigu",
+      "publishedAt": "2026-12-21T20:04:00.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "নিজেদের তৈরি অস্ত্রে এআইয়ের ব্যবহার বাড়াচ্ছে ইরান, চীনের সঙ্গে সহযোগিতায় আগ্রহ",
-      "url": "https://www.prothomalo.com/world/middle-east/tsq88e6fwt",
-      "publishedAt": "2026-12-21T11:49:57.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "৮০ বছর বয়সী সাবেক মন্ত্রী মান্নানের বয়স দেখানো হলো ৬৫ বছর, নতুন দুই মামলায় ১ নম্বর আসামি",
-      "url": "https://www.prothomalo.com/bangladesh/district/sa8h3l7v1b",
-      "publishedAt": "2026-12-21T11:48:18.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "বছরের দীর্ঘতম রাত আজ, দেখা যাবে আর্সিড উল্কাবৃষ্টি ও প্লেইয়েডিস তারাপুঞ্জ",
-      "url": "https://www.prothomalo.com/technology/science/ffkkqpve9z",
-      "publishedAt": "2026-12-21T11:46:29.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "বাবার মৃত্যুর পর মায়ের লড়াই, যমজ দুই ভাই পেল মেডিক্যাল কলেজে ভর্তির সুযোগ",
-      "url": "https://www.prothomalo.com/bangladesh/district/233gelgpxq",
-      "publishedAt": "2026-12-21T11:40:13.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "মুঠোফোনে অর্থ লেনদেনও নজরদারি করবে সরকার",
-      "url": "https://www.prothomalo.com/business/economics/ts68r47gox",
-      "publishedAt": "2026-12-21T11:35:41.000Z"
+      "title": "জলবায়ু সংকট মোকাবিলায় তরুণ নেতৃত্ব: শ্বেতপত্র ছাপিয়ে সরেজমিনে",
+      "url": "https://www.prothomalo.com/opinion/column/lfelmk22tr",
+      "publishedAt": "2026-12-21T20:00:00.000Z"
     },
     {
       "source": "চ্যানেল আই",
-      "title": "ডি-থ্রি ট্রফিতে খেলা হচ্ছে না সৌম্য সরকারের",
-      "url": "https://www.channelionline.com/injury-soumya-sarkar-iscreen-t20-d-3-trophy/",
-      "publishedAt": "2026-12-21T11:35:22.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "বছরের দীর্ঘতম রাত আজ",
-      "url": "https://daily-bangladesh.com/feature/545844",
-      "publishedAt": "2026-12-21T11:35:00.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "নাট্যশিল্পীদের সংগঠন টাডের নতুন কমিটি গঠিত",
-      "url": "https://www.channelionline.com/new-committee-formed-tade/",
-      "publishedAt": "2026-12-21T11:30:21.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "জমজ দুই বোনের স্বপ্নপূরণ, একই মেডিকেলে ভর্তির সুযোগ",
-      "url": "https://daily-bangladesh.com/country/545842",
-      "publishedAt": "2026-12-21T11:27:00.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "মায়ের হাতে খাওয়া, বইয়ে ডুবে থাকা ঝিনাইদহের ইশরা মেডিকেলে দেশসেরা",
-      "url": "https://www.channelionline.com/jhinaidahs-ishra-medical-tops-country/",
-      "publishedAt": "2026-12-21T11:26:42.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "এমপি শাহজাহান চৌধুরীর রুকন পদ বাতিল করল জামায়াত",
-      "url": "https://daily-bangladesh.com/bd-politics/545841",
-      "publishedAt": "2026-12-21T11:26:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "নিপাহ ভাইরাস থেকে মৃত্যুর আশঙ্কা!",
-      "url": "https://daily-bangladesh.com/health-and-medical/545840",
-      "publishedAt": "2026-12-21T11:21:00.000Z"
+      "title": "কোয়ান্টাম ঝুঁকি মোকাবিলায় নতুন উদ্যোগ নিয়েছে হংকংয়ের ব্যাংকিং খাত",
+      "url": "https://www.channelionline.com/hong-kong-quantum-finance-security/",
+      "publishedAt": "2026-12-21T19:55:16.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "ছয় বছর একসঙ্গে থাকার পর কেন বিয়ে করলেন, জানালেন নায়িকা",
-      "url": "https://www.prothomalo.com/entertainment/bollywood/qrf0lt6nsc",
-      "publishedAt": "2026-12-21T11:19:16.000Z"
+      "title": "গোপালগঞ্জ ও শরীয়তপুরে মহাসড়কের ১৩ স্থান থেকে গাছ ও বালুর বস্তা সরাল বিজিবি",
+      "url": "https://www.prothomalo.com/bangladesh/e5c7uoaoik",
+      "publishedAt": "2026-12-21T19:50:55.000Z"
     },
     {
-      "source": "Prothom Alo English",
-      "title": "2027 holidays: School breaks cut by 13 days, Ramadan-Eid vacation set at 18 days",
-      "url": "https://en.prothomalo.com/youth/education/sayheslugi",
-      "publishedAt": "2026-12-21T11:14:40.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "ঝুঁকি না কাটলে বন্ধ থাকবে অনলাইন সেবা: বাংলাদেশ ব্যাংক",
-      "url": "https://daily-bangladesh.com/economy/545839",
-      "publishedAt": "2026-12-21T11:08:00.000Z"
+      "source": "চ্যানেল আই",
+      "title": "বছরের সবচেয়ে বড় সুপারমুন দেখা যাবে ২৪ ডিসেম্বর",
+      "url": "https://www.channelionline.com/december-2026-cold-supermoon-dhaka/",
+      "publishedAt": "2026-12-21T19:48:11.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
-      "title": "পাঁচ ব্র্যান্ডের পণ্য বাজার থেকে প্রত্যাহারের নির্দেশ",
-      "url": "https://daily-bangladesh.com/national/545838",
-      "publishedAt": "2026-12-21T11:08:00.000Z"
+      "title": "সাময়িক স্থগিতের পর ডিজিটাল ব্যাংকিং সেবা চালু",
+      "url": "https://daily-bangladesh.com/economy/545882",
+      "publishedAt": "2026-12-21T18:34:00.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
-      "title": "জয়পুরহাটে ভিটামিন ‘এ’ ক্যাপসুল পাবে ১ লাখ ১৪ হাজার শিশু",
-      "url": "https://daily-bangladesh.com/country/545837",
-      "publishedAt": "2026-12-21T11:07:00.000Z"
+      "title": "কোহলির ১০০ সেঞ্চুরির স্বপ্ন অধরাই থেকে যাবে: সতীর্থর ভবিষ্যদ্বাণী",
+      "url": "https://daily-bangladesh.com/sports/545881",
+      "publishedAt": "2026-12-21T18:19:00.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "বিশ্ববাজারে তিন সপ্তাহের মধ্যে সর্বনিম্নের কাছাকাছি স্বর্ণের দাম",
+      "url": "https://www.channelionline.com/gold-price-in-the-global-market-nears-a-three-week-low/",
+      "publishedAt": "2026-12-21T18:17:13.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "বড়দিনের দক্ষিণী সিনেমায় তিন তারকার উত্তাপ ছড়াবে",
+      "url": "https://daily-bangladesh.com/entertainment/545880",
+      "publishedAt": "2026-12-21T18:17:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "এনওসি পাইনি: আইপিএলে ২-৩ বার দল পেয়েছিলাম",
+      "url": "https://daily-bangladesh.com/sports/545878",
+      "publishedAt": "2026-12-21T18:13:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "বিয়ে করেননি ৪৮ বছরেও: মা হওয়া নিয়ে কী ভাবছেন",
+      "url": "https://daily-bangladesh.com/entertainment/545877",
+      "publishedAt": "2026-12-21T18:11:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "যুক্তরাষ্ট্র নতুন ফুটবল কোচের নাম ঘোষণা করল",
+      "url": "https://daily-bangladesh.com/sports/545876",
+      "publishedAt": "2026-12-21T18:06:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "দেহরক্ষীর ছেলের সিনেমায় অতিথি চরিত্রে সালমান খান",
+      "url": "https://daily-bangladesh.com/entertainment/545875",
+      "publishedAt": "2026-12-21T18:04:00.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "দুবাইয়ে বিয়ের ফটোগ্রাফিতে অনুমতি লাগবে, ফি ৫০০ দিরহাম",
+      "url": "https://www.channelionline.com/dubai-wedding-photography-permit-rules/",
+      "publishedAt": "2026-12-21T17:22:44.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "স্পেনের সাবেক অ্যাটর্নি জেনারেলের সাজা কমাল সরকার",
+      "url": "https://www.channelionline.com/spain-former-attorney-general-pardon/",
+      "publishedAt": "2026-12-21T17:20:32.000Z"
     },
     {
       "source": "Prothom Alo English",
-      "title": "Jamaat revokes Shahjahan Chowdhury’s membership over remarks on election",
-      "url": "https://en.prothomalo.com/bangladesh/politics/rvszsqcggj",
-      "publishedAt": "2026-12-21T11:05:02.000Z"
+      "title": "Ganges treaty: Can talks succeed amid contradictory positions?",
+      "url": "https://en.prothomalo.com/opinion/op-ed/i51sj51miy",
+      "publishedAt": "2026-12-21T17:10:55.000Z"
     },
     {
-      "source": "Prothom Alo English",
-      "title": "Mahiya Mahi, five months pregnant, placed on five-day remand",
-      "url": "https://en.prothomalo.com/bangladesh/55igbwh2xn",
-      "publishedAt": "2026-12-21T10:39:13.000Z"
+      "source": "বিবিসি বাংলা",
+      "title": "'পাঁচ থেকে সাত মিনিটের মধ্যেই ওরা আমার ১০ লাখ টাকা নিয়ে নিয়েছে'",
+      "url": "https://www.bbc.com/bengali/articles/ck877g2x131ro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T14:18:00.000Z"
     },
     {
-      "source": "Prothom Alo English",
-      "title": "The plastic burden Bangladesh risks passing to its next generation",
-      "url": "https://en.prothomalo.com/environment/bflc7hm32y",
-      "publishedAt": "2026-12-21T10:32:18.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "Saidpur Govt Science College sets record in medical admission test, 60 students qualify",
-      "url": "https://en.prothomalo.com/bangladesh/local-news/pydf1k685h",
-      "publishedAt": "2026-12-21T10:21:25.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "bKash suspends 5 services, including bank transfers and remittances over cybersecurity risks",
-      "url": "https://en.prothomalo.com/business/local/qp9t1jde2d",
-      "publishedAt": "2026-12-21T09:30:20.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "Tecno brings POP 20C to Bangladesh featuring 120Hz display and 5200mAh battery",
-      "url": "https://en.prothomalo.com/corporate/1t526af970",
-      "publishedAt": "2026-12-21T08:59:20.000Z"
+      "source": "বিবিসি বাংলা",
+      "title": "'মুসলমান হয়েই কী আমরা ভুল করে ফেলেছি?' প্রশ্ন, আসামের উচ্ছেদ হওয়া এক মুসলমানের",
+      "url": "https://www.bbc.com/bengali/articles/cm1ww7240v0xo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T13:38:19.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
@@ -193,12 +169,6 @@
       "title": "বর্ষাকাল যেভাবে মুক্তিযুদ্ধের মোড় ঘুরিয়ে দিয়েছিল",
       "url": "https://www.bbc.com/bengali/articles/cmjwjj99xqj3o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-21T01:39:25.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "বন্ধের পথে পদ্মা ব্যাংক কিন্তু আমানতকারীরা টাকা কীভাবে পাবে",
-      "url": "https://www.bbc.com/bengali/articles/cwx22yne85y2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T14:03:03.000Z"
     }
   ],
   "feeds": [
@@ -210,12 +180,12 @@
     {
       "source": "Prothom Alo English",
       "ok": true,
-      "items": 7
+      "items": 1
     },
     {
       "source": "বিবিসি বাংলা",
       "ok": true,
-      "items": 5
+      "items": 6
     },
     {
       "source": "দ্য ডেইলি স্টার",
