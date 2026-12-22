@@ -1,7 +1,103 @@
 {
-  "fetchedAt": "2026-12-22T17:18:31.000Z",
-  "count": 33,
+  "fetchedAt": "2026-12-22T22:14:57.000Z",
+  "count": 27,
   "headlines": [
+    {
+      "source": "প্রথম আলো",
+      "title": "আলেকজান্ডারের ‘স্বর্গোদ্যানে’ পাওয়া গেল মোজাইক",
+      "url": "https://www.prothomalo.com/world/europe/hf9lsbwmkh",
+      "publishedAt": "2026-12-22T21:53:49.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "সিসিটিভিতে হাসিখুশি চালক, হঠাৎ একের পর এক গাড়িতে ধাক্কায় আটজন নিহত, কী হয়েছিল",
+      "url": "https://www.prothomalo.com/world/india/pcb3zmth5k",
+      "publishedAt": "2026-12-22T21:00:01.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "হতদরিদ্র ক্ষুদ্র নৃগোষ্ঠীর ৫২ হাজার পরিবারকে দুটি করে ছাগল দেওয়া হবে",
+      "url": "https://www.prothomalo.com/bangladesh/0m711gvymi",
+      "publishedAt": "2026-12-22T20:53:23.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "সাইবার হামলা ১৪ প্রতিষ্ঠানে",
+      "url": "https://www.prothomalo.com/business/economics/rsrg82510h",
+      "publishedAt": "2026-12-22T20:39:30.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "শিক্ষা, গবেষণা ও পেশাগত উন্নয়নে একসঙ্গে কাজ করবে ব্র্যাক ইউনিভার্সিটি ও বাংলাদেশ নৌবাহিনী",
+      "url": "https://www.channelionline.com/brac-university-bangladesh-navy-will-collaborate-education-research/",
+      "publishedAt": "2026-12-22T19:41:27.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "মিরপুরে বাসে আগুন, আরও পাঁচ জায়গায় ককটেল-পেট্রল বোমা বিস্ফোরণ",
+      "url": "https://www.prothomalo.com/bangladesh/crime/ugahi8eukt",
+      "publishedAt": "2026-12-22T19:27:55.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "বন পুনরুদ্ধারে কমানো হবে হরিণ",
+      "url": "https://www.prothomalo.com/world/43teuzmpg8",
+      "publishedAt": "2026-12-22T19:27:05.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "ইসরায়েলি বাধায় উত্তপ্ত বাক্যবিনিময়, ফ্রান্সের মন্ত্রী বললেন ‘গাজায় ঢুকতে না পারলে গাড়ি থেকে নামব না’",
+      "url": "https://www.prothomalo.com/world/middle-east/c4t0cmfc4q",
+      "publishedAt": "2026-12-22T19:17:10.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "শীতকালীন পর্বত অভিযানে ৩ নারী, নেতৃত্বে নিশাত মজুমদার",
+      "url": "https://www.channelionline.com/3-women-winter-mountain-expedition-led-nishat/",
+      "publishedAt": "2026-12-22T18:39:31.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "ভারতের দুর্দান্ত সূচনা: অনবদ্য অক্ষর, অবিশ্বাস্য অভিষেক!",
+      "url": "https://www.daily-bangladesh.com/sports/545994",
+      "publishedAt": "2026-12-22T18:31:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "গোবিন্দ গুঞ্জনের মধ্যেই কমল রানির সঙ্গে রিয়েলিটি শোতে",
+      "url": "https://www.daily-bangladesh.com/entertainment/545993",
+      "publishedAt": "2026-12-22T18:30:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "ফুটবলারকে ১০০ বছরের নিষেধাজ্ঞা ম্যাচ পাতানোয়",
+      "url": "https://www.daily-bangladesh.com/sports/545992",
+      "publishedAt": "2026-12-22T18:27:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "সালমান সিনেমাটি ফিরিয়ে দেন, পরে শাহরুখের হাতে গড়ে ইতিহাস",
+      "url": "https://www.daily-bangladesh.com/entertainment/545991",
+      "publishedAt": "2026-12-22T18:25:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "চমক এবারের বর্ষসেরায়: যৌথভাবে সেরা মেসি-পারেদেস",
+      "url": "https://www.daily-bangladesh.com/sports/545990",
+      "publishedAt": "2026-12-22T18:18:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "তিক্ততা ভুলে সাবেক প্রেমিকের পাশে ব্রিটনি স্পিয়ার্স",
+      "url": "https://www.daily-bangladesh.com/entertainment/545989",
+      "publishedAt": "2026-12-22T18:05:00.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "বংশগত ফ্র্যাজাইল এক্স সিনড্রোম নিয়ে গবেষণায় নতুন তথ্য",
+      "url": "https://www.channelionline.com/new-findings-research-inherited-fragile-x-syndrome/",
+      "publishedAt": "2026-12-22T17:31:51.000Z"
+    },
     {
       "source": "চ্যানেল আই",
       "title": "বাংলাদেশে সন্ত্রাসবাদের জন্য মোদিকে জবাবদিহির আওতায় আনতে হবে: ড্যানিলোভিচ",
@@ -27,148 +123,16 @@
       "publishedAt": "2026-12-22T17:04:28.000Z"
     },
     {
-      "source": "Prothom Alo English",
-      "title": "Prime minister to visit India at an appropriate time: Humaiun Kobir",
-      "url": "https://en.prothomalo.com/bangladesh/zefh0hsrj1",
-      "publishedAt": "2026-12-22T17:04:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "সংঘবদ্ধ হিংস্রতার এমন আরেকটা দলিল পাওয়া খুব কঠিন: প্রথম আলোর প্রদর্শনীতে দর্শনার্থীরা",
-      "url": "https://www.prothomalo.com/video/bangladesh/ez7yjslq1y",
-      "publishedAt": "2026-12-22T17:02:08.000Z"
-    },
-    {
       "source": "ডেইলি বাংলাদেশ",
       "title": "সাতক্ষীরা সদরে ল্যান্ড-ওয়াটার প্রকল্পের অভিজ্ঞতা বিনিময় সভা",
       "url": "https://www.daily-bangladesh.com/country/545988",
       "publishedAt": "2026-12-22T17:02:00.000Z"
     },
     {
-      "source": "প্রথম আলো",
-      "title": "নবীজি যেভাবে পানি পান করতেন: জেনে নিন ৬ সুন্নত",
-      "url": "https://www.prothomalo.com/religion/islam/6m0ngt8hdu",
-      "publishedAt": "2026-12-22T17:01:13.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "সেন্ট মেরিস ক্যাথেড্রালে বড়দিনের সাজসজ্জা",
-      "url": "https://www.prothomalo.com/photo/bangladesh/0z0h5zkpff",
-      "publishedAt": "2026-12-22T16:57:59.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "পররাষ্ট্রনীতির লক্ষ্য হওয়া উচিত কৌশলগত স্বায়ত্তশাসন অর্জন",
-      "url": "https://www.prothomalo.com/bangladesh/7lfkvfddk8",
-      "publishedAt": "2026-12-22T16:53:59.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "স্টারশিপ পরীক্ষায় স্পেসএক্সের সাফল্য, কক্ষপথে ২৪ স্যাটেলাইট",
-      "url": "https://www.channelionline.com/spacex-starship-flight-16-booster/",
-      "publishedAt": "2026-12-22T16:53:05.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "নিষিদ্ধ ছাত্রলীগের নেতার সঙ্গে ফোনালাপ ভাইরালের পর ওসি প্রত্যাহার",
-      "url": "https://www.prothomalo.com/bangladesh/district/75z67sj7od",
-      "publishedAt": "2026-12-22T16:52:58.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "অবশেষে ভর্তিতে পোষ্য কোটা বাতিলের ঘোষণা, সিন্ডিকেটের সিদ্ধান্ত চান অনশনরত শিক্ষার্থীরা",
-      "url": "https://www.prothomalo.com/bangladesh/district/a7nr62uy0p",
-      "publishedAt": "2026-12-22T16:45:48.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "শিশু-কিশোরদের লং কোভিডের চিকিৎসায় ওষুধের পরীক্ষা চালাবে যুক্তরাষ্ট্র",
-      "url": "https://www.channelionline.com/long-covid-youth-naltrexone-trial/",
-      "publishedAt": "2026-12-22T16:45:37.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "মুক্তির ১৯ বছর: যে পরিস্থিতিতে ‘তারে জমিন পার’ পরিচালনা করেন আমির",
-      "url": "https://www.channelionline.com/aamir-khan-taare-zameen-par-direction/",
-      "publishedAt": "2026-12-22T16:43:03.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "Security forces’ patrol blocked by armed Awami League activists in Gopalganj",
-      "url": "https://en.prothomalo.com/bangladesh/yh23ircai3",
-      "publishedAt": "2026-12-22T16:33:47.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "জীবননগরে বিএনপি দুই নেতা বহিষ্কার",
-      "url": "https://www.daily-bangladesh.com/country/545986",
-      "publishedAt": "2026-12-22T16:29:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "কিশোরগঞ্জ-৩ আসনে ধানের শীষের প্রচারে ছাত্রদলের সমন্বয় কমিটি গঠন",
-      "url": "https://www.daily-bangladesh.com/country/545985",
-      "publishedAt": "2026-12-22T16:17:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "ভেনেজুয়েলায় মার্কিন অভিযান, আটক মাদুরো",
-      "url": "https://www.daily-bangladesh.com/feature/545984",
-      "publishedAt": "2026-12-22T16:01:00.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "'Avengers: Doomsday' scores a record opening weekend at box office",
-      "url": "https://en.prothomalo.com/entertainment/movies/wfdgtmwbm0",
-      "publishedAt": "2026-12-22T15:52:57.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "শীত নিয়ে ৫ দিনের পূর্বাভাসে যা জানা গেল",
-      "url": "https://www.daily-bangladesh.com/national/545983",
-      "publishedAt": "2026-12-22T15:39:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "চিপ তৈরির কাজ ছেড়ে ভার্চুয়াল বিয়ে করল কৃত্রিম বুদ্ধিমত্তার এজেন্ট!",
-      "url": "https://www.daily-bangladesh.com/information-technology/545982",
-      "publishedAt": "2026-12-22T15:27:00.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "Ronger Gaari recognises 4 artists",
-      "url": "https://en.prothomalo.com/entertainment/iceeyiag39",
-      "publishedAt": "2026-12-22T15:18:53.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "৫৩ বছর ধরে সংরক্ষিত চাঁদের পাথরে মিলল পৃথিবীর অজানা রহস্য",
-      "url": "https://www.daily-bangladesh.com/science/545981",
-      "publishedAt": "2026-12-22T14:42:00.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "India has no authority to issue travel document to Hasina, only Bangladesh can: Jaiswal",
-      "url": "https://en.prothomalo.com/bangladesh/79qfgbdmc4",
-      "publishedAt": "2026-12-22T14:26:25.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "14 banks and financial institutions hit by cyberattacks",
-      "url": "https://en.prothomalo.com/business/24axb06k21",
-      "publishedAt": "2026-12-22T13:47:11.000Z"
-    },
-    {
       "source": "বিবিসি বাংলা",
       "title": "মুর্শিদাবাদ আর ইসলামপুরের নাম বদলের প্রস্তাব কেন আনছে পশ্চিমবঙ্গের বিজেপি সরকার?",
       "url": "https://www.bbc.com/bengali/articles/cm5yyjd874yqo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-22T13:08:15.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "Dhaka–Chattogram Expressway to have 65km elevated section, 168km at-grade section",
-      "url": "https://en.prothomalo.com/bangladesh/5m3s7hserh",
-      "publishedAt": "2026-12-22T12:29:01.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
@@ -205,12 +169,12 @@
     {
       "source": "প্রথম আলো",
       "ok": true,
-      "items": 6
+      "items": 7
     },
     {
       "source": "Prothom Alo English",
       "ok": true,
-      "items": 7
+      "items": 0
     },
     {
       "source": "বিবিসি বাংলা",
