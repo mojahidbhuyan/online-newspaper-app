@@ -1,72 +1,96 @@
 {
-  "fetchedAt": "2026-12-21T21:11:56.000Z",
-  "count": 28,
+  "fetchedAt": "2026-12-22T02:46:44.000Z",
+  "count": 27,
   "headlines": [
     {
       "source": "প্রথম আলো",
-      "title": "বসুন্ধরার বাসায় ছিল সাত কোটি টাকার ইয়াবা-হেরোইন উদ্ধার: এসআরবি",
-      "url": "https://www.prothomalo.com/bangladesh/crime/9bgkulnqrg",
-      "publishedAt": "2026-12-21T20:45:41.000Z"
+      "title": "স্কুলে নতুন শিক্ষাবর্ষ ঘিরে বাড়তি খরচের বোঝা অভিভাবকদের ঘাড়ে, গুনতে হচ্ছে ১০ থেকে ১৮ হাজার টাকা",
+      "url": "https://www.prothomalo.com/education/e91etoizb0",
+      "publishedAt": "2026-12-22T02:36:41.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "পুরোনো সাইকেলের হাটে ক্রেতা বাড়ছে, সঙ্গে দামও",
+      "url": "https://www.prothomalo.com/bangladesh/district/2qzdgmeyzt",
+      "publishedAt": "2026-12-22T02:30:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "নতুন বেতনকাঠামোয় মূল বেতন পাবেন সহকারী জজ ৬১,৮৭০ টাকা ও জেলা জজ ১,৪১,৭০০ টাকা",
+      "url": "https://www.prothomalo.com/business/economics/0jz2mc45r5",
+      "publishedAt": "2026-12-22T02:30:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "রোহিঙ্গা সংকট পুনর্বিবেচনা: টেকসই সমাধানের পথরেখা",
+      "url": "https://www.prothomalo.com/roundtable/i89x2k2fr4",
+      "publishedAt": "2026-12-22T02:00:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "মিনিটের জ্যাম এখন ১০ মিনিটে! দুবাইয়ে উড়ল বৈদ্যুতিক এয়ার ট্যাক্সি",
+      "url": "https://www.prothomalo.com/video/international/34v58l075e",
+      "publishedAt": "2026-12-22T02:00:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "পিএসসির অধীন নন–ক্যাডারে বড় নিয়োগ, পদ ৯৮৮",
+      "url": "https://www.prothomalo.com/chakri/employment/b0racg75a5",
+      "publishedAt": "2026-12-22T02:00:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "চট্টগ্রামে বাবার স্মৃতি খুঁজতে এসে চোখ ভিজল গুগল কর্মকর্তার",
+      "url": "https://www.prothomalo.com/lifestyle/yl5s4dd6mm",
+      "publishedAt": "2026-12-22T02:00:00.000Z"
+    },
+    {
+      "source": "বিবিসি বাংলা",
+      "title": "বিজিবির সেনা কর্মকর্তাদের ম্যাজিস্ট্রেসি ক্ষমতা দেওয়া কী বার্তা দিচ্ছে",
+      "url": "https://www.bbc.com/bengali/articles/c6pvvy3049m7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T01:57:47.000Z"
     },
     {
       "source": "চ্যানেল আই",
-      "title": "বিএনপির স্থায়ী কমিটির সদস্য রফিকুল ইসলাম মিয়া আইসিইউতে",
-      "url": "https://www.channelionline.com/bnps-rafikul-islam-mia-icu/",
-      "publishedAt": "2026-12-21T20:31:15.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "ছাত্রদলের প্রতিষ্ঠাবার্ষিকী উপলক্ষে কনটেন্ট আহ্বান, সেরা ১০ জন পাবেন প্রধানমন্ত্রীর উপহার",
-      "url": "https://www.prothomalo.com/politics/mlocewlfy2",
-      "publishedAt": "2026-12-21T20:17:57.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "জলবায়ুজনিত বাস্তুচ্যুতি মোকাবিলায় সমন্বিত ও দুর্নীতিমুক্ত উদ্যোগের সুপারিশ",
-      "url": "https://www.prothomalo.com/bangladesh/environment/ox49pxbe9k",
-      "publishedAt": "2026-12-21T20:16:38.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "একজন শিক্ষককে অনির্দিষ্টকালের জন্য সাময়িক বরখাস্ত অবস্থায় রাখা যায় না",
-      "url": "https://www.prothomalo.com/bangladesh/nq32parud2",
-      "publishedAt": "2026-12-21T20:14:42.000Z"
+      "title": "কুয়েতে মার্কিন প্যাট্রিয়ট প্রতিরক্ষা ব্যবস্থায় হামলার দাবি ইরানের",
+      "url": "https://www.channelionline.com/iran-claims-attack-us-patriot-defense-system/",
+      "publishedAt": "2026-12-22T01:07:08.000Z"
     },
     {
       "source": "চ্যানেল আই",
-      "title": "নাইট অ্যাট দ্য মিউজিয়াম: যে সিনেমা জাদুঘরে ভিড় বাড়িয়েছিল",
-      "url": "https://www.channelionline.com/night-at-the-museum-twenty-years/",
-      "publishedAt": "2026-12-21T20:08:20.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "দেশের গান, নৃত্য আর স্মৃতিচারণায় প্রবাসে বিজয় উদ্‌যাপন",
-      "url": "https://www.prothomalo.com/bangladesh/9e7dwbpigu",
-      "publishedAt": "2026-12-21T20:04:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "জলবায়ু সংকট মোকাবিলায় তরুণ নেতৃত্ব: শ্বেতপত্র ছাপিয়ে সরেজমিনে",
-      "url": "https://www.prothomalo.com/opinion/column/lfelmk22tr",
-      "publishedAt": "2026-12-21T20:00:00.000Z"
+      "title": "ইরাকে সন্দেহভাজন মার্কিন ড্রোন হামলায় তিন ইরানি নিহত",
+      "url": "https://www.channelionline.com/iranians-killed-us-drone-attack/",
+      "publishedAt": "2026-12-22T00:53:21.000Z"
     },
     {
       "source": "চ্যানেল আই",
-      "title": "কোয়ান্টাম ঝুঁকি মোকাবিলায় নতুন উদ্যোগ নিয়েছে হংকংয়ের ব্যাংকিং খাত",
-      "url": "https://www.channelionline.com/hong-kong-quantum-finance-security/",
-      "publishedAt": "2026-12-21T19:55:16.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "গোপালগঞ্জ ও শরীয়তপুরে মহাসড়কের ১৩ স্থান থেকে গাছ ও বালুর বস্তা সরাল বিজিবি",
-      "url": "https://www.prothomalo.com/bangladesh/e5c7uoaoik",
-      "publishedAt": "2026-12-21T19:50:55.000Z"
+      "title": "সাইবার হামলা মোকাবিলায় ব্যাংক ও আর্থিক প্রতিষ্ঠানকে ৮ দফা নির্দেশনা",
+      "url": "https://www.channelionline.com/cyber-attack-8-directives-banks/",
+      "publishedAt": "2026-12-22T00:38:33.000Z"
     },
     {
       "source": "চ্যানেল আই",
-      "title": "বছরের সবচেয়ে বড় সুপারমুন দেখা যাবে ২৪ ডিসেম্বর",
-      "url": "https://www.channelionline.com/december-2026-cold-supermoon-dhaka/",
-      "publishedAt": "2026-12-21T19:48:11.000Z"
+      "title": "সুদানে সোনার খনিতে ধস, প্রাণ গেল ৪৩ শ্রমিকের",
+      "url": "https://www.channelionline.com/sudan-gold-mine-collapse-kills-43-workers/",
+      "publishedAt": "2026-12-22T00:26:00.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "চিপ পাচার ঠেকাতে মার্কিন কংগ্রেসে কঠোর রপ্তানি বিল পাস",
+      "url": "https://www.channelionline.com/us-tightens-ai-chip-export/",
+      "publishedAt": "2026-12-21T22:51:05.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "সাইবার নিরাপত্তায় এআইয়ের খরচ কমাতে বললেন নাদেলা",
+      "url": "https://www.channelionline.com/microsoft-nadella-affordable-ai-cyber-defense/",
+      "publishedAt": "2026-12-21T22:11:37.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "যুক্তরাষ্ট্রের বিশ্ববিদ্যালয়ের ক্রীড়া দলে বিদেশি শিক্ষার্থী সীমিত করতে বিল পাস",
+      "url": "https://www.channelionline.com/us-college-sports-international-student-cap/",
+      "publishedAt": "2026-12-21T21:56:57.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
@@ -79,12 +103,6 @@
       "title": "কোহলির ১০০ সেঞ্চুরির স্বপ্ন অধরাই থেকে যাবে: সতীর্থর ভবিষ্যদ্বাণী",
       "url": "https://daily-bangladesh.com/sports/545881",
       "publishedAt": "2026-12-21T18:19:00.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "বিশ্ববাজারে তিন সপ্তাহের মধ্যে সর্বনিম্নের কাছাকাছি স্বর্ণের দাম",
-      "url": "https://www.channelionline.com/gold-price-in-the-global-market-nears-a-three-week-low/",
-      "publishedAt": "2026-12-21T18:17:13.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
@@ -117,24 +135,6 @@
       "publishedAt": "2026-12-21T18:04:00.000Z"
     },
     {
-      "source": "চ্যানেল আই",
-      "title": "দুবাইয়ে বিয়ের ফটোগ্রাফিতে অনুমতি লাগবে, ফি ৫০০ দিরহাম",
-      "url": "https://www.channelionline.com/dubai-wedding-photography-permit-rules/",
-      "publishedAt": "2026-12-21T17:22:44.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "স্পেনের সাবেক অ্যাটর্নি জেনারেলের সাজা কমাল সরকার",
-      "url": "https://www.channelionline.com/spain-former-attorney-general-pardon/",
-      "publishedAt": "2026-12-21T17:20:32.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "Ganges treaty: Can talks succeed amid contradictory positions?",
-      "url": "https://en.prothomalo.com/opinion/op-ed/i51sj51miy",
-      "publishedAt": "2026-12-21T17:10:55.000Z"
-    },
-    {
       "source": "বিবিসি বাংলা",
       "title": "'পাঁচ থেকে সাত মিনিটের মধ্যেই ওরা আমার ১০ লাখ টাকা নিয়ে নিয়েছে'",
       "url": "https://www.bbc.com/bengali/articles/ck877g2x131ro?at_medium=RSS&at_campaign=rss",
@@ -142,7 +142,7 @@
     },
     {
       "source": "বিবিসি বাংলা",
-      "title": "'মুসলমান হয়েই কী আমরা ভুল করে ফেলেছি?' প্রশ্ন, আসামের উচ্ছেদ হওয়া এক মুসলমানের",
+      "title": "'মুসলমান হয়েই কি আমরা ভুল করে ফেলেছি?'- প্রশ্ন আসামের উচ্ছেদ হওয়া এক মুসলমানের",
       "url": "https://www.bbc.com/bengali/articles/cm1ww7240v0xo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-21T13:38:19.000Z"
     },
@@ -163,12 +163,6 @@
       "title": "পত্রিকা: 'আওয়ামী লীগের অবরোধে ১৯ জেলার যোগাযোগে বিঘ্ন'",
       "url": "https://www.bbc.com/bengali/articles/c6m22ndlg0rno?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-21T03:01:09.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "বর্ষাকাল যেভাবে মুক্তিযুদ্ধের মোড় ঘুরিয়ে দিয়েছিল",
-      "url": "https://www.bbc.com/bengali/articles/cmjwjj99xqj3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T01:39:25.000Z"
     }
   ],
   "feeds": [
@@ -180,7 +174,7 @@
     {
       "source": "Prothom Alo English",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "source": "বিবিসি বাংলা",
