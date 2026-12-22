@@ -1,48 +1,186 @@
 {
-  "fetchedAt": "2026-12-22T02:46:44.000Z",
-  "count": 27,
+  "fetchedAt": "2026-12-22T09:39:51.000Z",
+  "count": 32,
   "headlines": [
     {
-      "source": "প্রথম আলো",
-      "title": "স্কুলে নতুন শিক্ষাবর্ষ ঘিরে বাড়তি খরচের বোঝা অভিভাবকদের ঘাড়ে, গুনতে হচ্ছে ১০ থেকে ১৮ হাজার টাকা",
-      "url": "https://www.prothomalo.com/education/e91etoizb0",
-      "publishedAt": "2026-12-22T02:36:41.000Z"
+      "source": "চ্যানেল আই",
+      "title": "সাইবার হামলায় কতটা ক্ষতি, ১২ ব্যাংকে শুরু বাংলাদেশ ব্যাংকের তদন্ত",
+      "url": "https://www.channelionline.com/bangladesh-bank-team-visit-12-banks-after/",
+      "publishedAt": "2026-12-22T09:25:47.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "মক্কায় ইন্তেকাল করলেন মসজিদুল হারামের সাবেক ইমাম",
+      "url": "https://www.daily-bangladesh.com/religion/545944",
+      "publishedAt": "2026-12-22T09:22:00.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "পুরোনো সাইকেলের হাটে ক্রেতা বাড়ছে, সঙ্গে দামও",
-      "url": "https://www.prothomalo.com/bangladesh/district/2qzdgmeyzt",
-      "publishedAt": "2026-12-22T02:30:00.000Z"
+      "title": "সমারোহ",
+      "url": "https://www.prothomalo.com/onnoalo/poem/e7nnn90egc",
+      "publishedAt": "2026-12-22T09:21:26.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "নতুন বেতনকাঠামোয় মূল বেতন পাবেন সহকারী জজ ৬১,৮৭০ টাকা ও জেলা জজ ১,৪১,৭০০ টাকা",
-      "url": "https://www.prothomalo.com/business/economics/0jz2mc45r5",
-      "publishedAt": "2026-12-22T02:30:00.000Z"
+      "title": "ফোনের আসক্তি থেকে মুক্তি পাবেন যেভাবে",
+      "url": "https://www.prothomalo.com/video/international/0qg7lporlh",
+      "publishedAt": "2026-12-22T09:20:00.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "ট্রাম্পের সঙ্গে প্রথম বৈঠকে যুক্তরাষ্ট্রে যাচ্ছেন ইসরায়েলের নতুন প্রধানমন্ত্রী",
+      "url": "https://www.channelionline.com/trump-eisenkot-first-meeting-florida/",
+      "publishedAt": "2026-12-22T09:19:59.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "অতীতে নীরব থাকা ব্যক্তিরা এখন সোচ্চার: অ্যাটর্নি জেনারেল",
+      "url": "https://www.daily-bangladesh.com/law-and-court/545943",
+      "publishedAt": "2026-12-22T09:18:00.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "রোহিঙ্গা সংকট পুনর্বিবেচনা: টেকসই সমাধানের পথরেখা",
-      "url": "https://www.prothomalo.com/roundtable/i89x2k2fr4",
-      "publishedAt": "2026-12-22T02:00:00.000Z"
+      "title": "পিলখানা হত্যাকাণ্ডের বিচারপ্রক্রিয়া ট্রাইব্যুনালে দ্রুত শুরুর দাবি",
+      "url": "https://www.prothomalo.com/bangladesh/x76at602ol",
+      "publishedAt": "2026-12-22T09:17:58.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "মিনিটের জ্যাম এখন ১০ মিনিটে! দুবাইয়ে উড়ল বৈদ্যুতিক এয়ার ট্যাক্সি",
-      "url": "https://www.prothomalo.com/video/international/34v58l075e",
-      "publishedAt": "2026-12-22T02:00:00.000Z"
+      "title": "বইমেলায় পরিচয়, বিয়ের পর নতুন অধ্যায়ে আইশা",
+      "url": "https://www.prothomalo.com/entertainment/tv/n3xhckrbmu",
+      "publishedAt": "2026-12-22T09:15:00.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "পিএসসির অধীন নন–ক্যাডারে বড় নিয়োগ, পদ ৯৮৮",
-      "url": "https://www.prothomalo.com/chakri/employment/b0racg75a5",
-      "publishedAt": "2026-12-22T02:00:00.000Z"
+      "title": "সাইবার ঝুঁকিতে গ্রাহকের টাকা কতটা নিরাপদ?",
+      "url": "https://www.prothomalo.com/video/business/6zknvqyx69",
+      "publishedAt": "2026-12-22T09:15:00.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "চট্টগ্রামে বাবার স্মৃতি খুঁজতে এসে চোখ ভিজল গুগল কর্মকর্তার",
-      "url": "https://www.prothomalo.com/lifestyle/yl5s4dd6mm",
-      "publishedAt": "2026-12-22T02:00:00.000Z"
+      "title": "সাইবার ঝুঁকিতে গ্রাহকের টাকা কতটা নিরাপদ?",
+      "url": "https://www.prothomalo.com/video/business/nnbuidufhq",
+      "publishedAt": "2026-12-22T09:14:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "চট্টগ্রামে পেট্রোল বোমা ও ককটেলসহ গ্রেপ্তার ৩",
+      "url": "https://www.daily-bangladesh.com/country/545942",
+      "publishedAt": "2026-12-22T09:14:00.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "চূড়ান্ত আপিল শেষে রায়ের অপেক্ষার সাথে আতঙ্কেও ম্যানসিটি",
+      "url": "https://www.channelionline.com/manchester-city-january-lead-sports/",
+      "publishedAt": "2026-12-22T09:08:58.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "ইসরায়েলের রাস্তায় ৪ সাদা ঘোড়া, ‘পৃথিবীর শেষ সময়’ নিয়ে আলোচনা!",
+      "url": "https://www.channelionline.com/israel-streets-four-white-horses/",
+      "publishedAt": "2026-12-22T09:06:15.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "তিন লাখ রুপির বিমান টিকিট, আট ঘণ্টার যাত্রায় মিলল না নিরামিষ খাবার!",
+      "url": "https://www.channelionline.com/three-lakh-rupee-air-ticket-no-vegetarian/",
+      "publishedAt": "2026-12-22T09:04:13.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "কেন ন্যু ক্যাম্প ছাড়ছে বার্সেলোনা?",
+      "url": "https://www.channelionline.com/barcelona-camp-nou-lead-sports/",
+      "publishedAt": "2026-12-22T09:03:10.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "প্রথমবার মুখোমুখি হচ্ছেন ট্রাম্প-আইজেনকোট",
+      "url": "https://www.daily-bangladesh.com/international/545941",
+      "publishedAt": "2026-12-22T09:01:00.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "পর্যাপ্ত কম্বল-শীতবস্ত্র নেই, গাজায় ঠান্ডায় প্রাণ হারাচ্ছে শিশুরা",
+      "url": "https://www.channelionline.com/gaza-winter-fifth-infant-death/",
+      "publishedAt": "2026-12-22T08:59:35.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "সাইবার হামলার শিকার ১২ ব্যাংক, তদন্তে যাচ্ছে বাংলাদেশ ব্যাংক",
+      "url": "https://www.daily-bangladesh.com/economy/545940",
+      "publishedAt": "2026-12-22T08:58:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "শেরপুর সীমান্তে ২৫৮ বোতল ভারতীয় মদ জব্দ",
+      "url": "https://www.daily-bangladesh.com/country/545939",
+      "publishedAt": "2026-12-22T08:45:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "জ ই মামুনের গ্রেপ্তার নিয়ে যা বললেন জাহেদ উর রহমান",
+      "url": "https://www.daily-bangladesh.com/national/545938",
+      "publishedAt": "2026-12-22T08:42:00.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "‘Drives’ being carried out, party men acting as police, Jubo Dal's Noyan draws attention",
+      "url": "https://en.prothomalo.com/bangladesh/sh0cmp4hgt",
+      "publishedAt": "2026-12-22T08:28:21.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Medical admission test: Sirajganj’s Mahdi secures third place after quitting social media",
+      "url": "https://en.prothomalo.com/youth/education/m0elk2swnj",
+      "publishedAt": "2026-12-22T07:47:24.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Fire destroyed the building, but not the power of truth",
+      "url": "https://en.prothomalo.com/bangladesh/yyh0e02afl",
+      "publishedAt": "2026-12-22T07:40:45.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Giant katla, misty mornings and busy fishermen: Winter on Kaptai Lake",
+      "url": "https://en.prothomalo.com/photo/imltwqilb5",
+      "publishedAt": "2026-12-22T07:20:01.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Allegations of BSF digging trenches along Kurigram border, BGB builds temporary bunkers",
+      "url": "https://en.prothomalo.com/bangladesh/kvend7sv5m",
+      "publishedAt": "2026-12-22T06:53:51.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Ten-man Villa hold firm as Alysson double sinks Chelsea",
+      "url": "https://en.prothomalo.com/sports/football/h3yk49kimn",
+      "publishedAt": "2026-12-22T06:29:02.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "International concern mounts over Bangladesh’s International Crimes Tribunal",
+      "url": "https://en.prothomalo.com/bangladesh/n6rz9aka31",
+      "publishedAt": "2026-12-22T06:28:48.000Z"
+    },
+    {
+      "source": "বিবিসি বাংলা",
+      "title": "পাঞ্জাব সীমান্তে বিএসএফের গুলিতে মৃত্যুকে ঘিরে ভারত-পাকিস্তান বিরোধ",
+      "url": "https://www.bbc.com/bengali/articles/c6077expln3lo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T05:27:21.000Z"
+    },
+    {
+      "source": "বিবিসি বাংলা",
+      "title": "'বিয়ের' জন্য ভার্চুয়াল জগৎ বানানোর পর এআই মডেল বন্ধ করে দিল ওপেনএআই",
+      "url": "https://www.bbc.com/bengali/articles/cm4ggllnj030o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T03:41:03.000Z"
+    },
+    {
+      "source": "বিবিসি বাংলা",
+      "title": "পত্রিকা: 'সাইবার হামলার ক্ষয়ক্ষতির বিষয়ে কেন্দ্রীয় ব্যাংকে কোনো তথ্য দেয়নি ব্যাংকগুলো'",
+      "url": "https://www.bbc.com/bengali/articles/cwr7755zekxpo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T02:47:00.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
@@ -51,135 +189,27 @@
       "publishedAt": "2026-12-22T01:57:47.000Z"
     },
     {
-      "source": "চ্যানেল আই",
-      "title": "কুয়েতে মার্কিন প্যাট্রিয়ট প্রতিরক্ষা ব্যবস্থায় হামলার দাবি ইরানের",
-      "url": "https://www.channelionline.com/iran-claims-attack-us-patriot-defense-system/",
-      "publishedAt": "2026-12-22T01:07:08.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "ইরাকে সন্দেহভাজন মার্কিন ড্রোন হামলায় তিন ইরানি নিহত",
-      "url": "https://www.channelionline.com/iranians-killed-us-drone-attack/",
-      "publishedAt": "2026-12-22T00:53:21.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "সাইবার হামলা মোকাবিলায় ব্যাংক ও আর্থিক প্রতিষ্ঠানকে ৮ দফা নির্দেশনা",
-      "url": "https://www.channelionline.com/cyber-attack-8-directives-banks/",
-      "publishedAt": "2026-12-22T00:38:33.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "সুদানে সোনার খনিতে ধস, প্রাণ গেল ৪৩ শ্রমিকের",
-      "url": "https://www.channelionline.com/sudan-gold-mine-collapse-kills-43-workers/",
-      "publishedAt": "2026-12-22T00:26:00.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "চিপ পাচার ঠেকাতে মার্কিন কংগ্রেসে কঠোর রপ্তানি বিল পাস",
-      "url": "https://www.channelionline.com/us-tightens-ai-chip-export/",
-      "publishedAt": "2026-12-21T22:51:05.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "সাইবার নিরাপত্তায় এআইয়ের খরচ কমাতে বললেন নাদেলা",
-      "url": "https://www.channelionline.com/microsoft-nadella-affordable-ai-cyber-defense/",
-      "publishedAt": "2026-12-21T22:11:37.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "যুক্তরাষ্ট্রের বিশ্ববিদ্যালয়ের ক্রীড়া দলে বিদেশি শিক্ষার্থী সীমিত করতে বিল পাস",
-      "url": "https://www.channelionline.com/us-college-sports-international-student-cap/",
-      "publishedAt": "2026-12-21T21:56:57.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "সাময়িক স্থগিতের পর ডিজিটাল ব্যাংকিং সেবা চালু",
-      "url": "https://daily-bangladesh.com/economy/545882",
-      "publishedAt": "2026-12-21T18:34:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "কোহলির ১০০ সেঞ্চুরির স্বপ্ন অধরাই থেকে যাবে: সতীর্থর ভবিষ্যদ্বাণী",
-      "url": "https://daily-bangladesh.com/sports/545881",
-      "publishedAt": "2026-12-21T18:19:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "বড়দিনের দক্ষিণী সিনেমায় তিন তারকার উত্তাপ ছড়াবে",
-      "url": "https://daily-bangladesh.com/entertainment/545880",
-      "publishedAt": "2026-12-21T18:17:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "এনওসি পাইনি: আইপিএলে ২-৩ বার দল পেয়েছিলাম",
-      "url": "https://daily-bangladesh.com/sports/545878",
-      "publishedAt": "2026-12-21T18:13:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "বিয়ে করেননি ৪৮ বছরেও: মা হওয়া নিয়ে কী ভাবছেন",
-      "url": "https://daily-bangladesh.com/entertainment/545877",
-      "publishedAt": "2026-12-21T18:11:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "যুক্তরাষ্ট্র নতুন ফুটবল কোচের নাম ঘোষণা করল",
-      "url": "https://daily-bangladesh.com/sports/545876",
-      "publishedAt": "2026-12-21T18:06:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "দেহরক্ষীর ছেলের সিনেমায় অতিথি চরিত্রে সালমান খান",
-      "url": "https://daily-bangladesh.com/entertainment/545875",
-      "publishedAt": "2026-12-21T18:04:00.000Z"
-    },
-    {
       "source": "বিবিসি বাংলা",
       "title": "'পাঁচ থেকে সাত মিনিটের মধ্যেই ওরা আমার ১০ লাখ টাকা নিয়ে নিয়েছে'",
       "url": "https://www.bbc.com/bengali/articles/ck877g2x131ro?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-21T14:18:00.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "'মুসলমান হয়েই কি আমরা ভুল করে ফেলেছি?'- প্রশ্ন আসামের উচ্ছেদ হওয়া এক মুসলমানের",
-      "url": "https://www.bbc.com/bengali/articles/cm1ww7240v0xo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T13:38:19.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "সূর্যগ্রহণের চোখধাঁধানো দৃশ্য থেকে দৌড়ের মাঠে লুটিয়ে পড়া রোবট: ২০২৬ সালের নজরকাড়া ১৫টি ছবি",
-      "url": "https://www.bbc.com/bengali/articles/c6p9d97ymvzeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T06:44:56.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "ধর্ষণে অভিযুক্ত দুই কূটনীতিক গোপনে দেশছাড়ার পর সৌদি আরবকে সতর্ক করেছে যুক্তরাজ্য",
-      "url": "https://www.bbc.com/bengali/articles/ckm22ned7em0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T03:42:55.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "পত্রিকা: 'আওয়ামী লীগের অবরোধে ১৯ জেলার যোগাযোগে বিঘ্ন'",
-      "url": "https://www.bbc.com/bengali/articles/c6m22ndlg0rno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T03:01:09.000Z"
     }
   ],
   "feeds": [
     {
       "source": "প্রথম আলো",
       "ok": true,
-      "items": 7
+      "items": 6
     },
     {
       "source": "Prothom Alo English",
       "ok": true,
-      "items": 0
+      "items": 7
     },
     {
       "source": "বিবিসি বাংলা",
       "ok": true,
-      "items": 6
+      "items": 5
     },
     {
       "source": "দ্য ডেইলি স্টার",
