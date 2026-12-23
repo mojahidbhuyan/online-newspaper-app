@@ -1,174 +1,132 @@
 {
-  "fetchedAt": "2026-12-23T16:46:43.000Z",
-  "count": 33,
+  "fetchedAt": "2026-12-23T21:41:32.000Z",
+  "count": 26,
   "headlines": [
     {
-      "source": "চ্যানেল আই",
-      "title": "জন্মের আগেই নিজেদের ৬১ শতাংশ ডিএনএ বাদ দেয় এই কৃমি",
-      "url": "https://www.channelionline.com/tiny-worm-dna-elimination-embryo-study/",
-      "publishedAt": "2026-12-23T16:43:16.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "সিঙ্গাপুরে সাইবার নিরাপত্তা নিয়ে বাড়ানো হলো সতর্কতার মাত্রা",
-      "url": "https://www.channelionline.com/singapore-cyber-threat-heightened-alert/",
-      "publishedAt": "2026-12-23T16:42:57.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "নেতা বদলেছে ইসরায়েলে, বদলাবে কি মধ্যপ্রাচ্য?",
-      "url": "https://www.channelionline.com/israel-leader-changes-middle-east/",
-      "publishedAt": "2026-12-23T16:42:39.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "মেলানোমার পরীক্ষামূলক টিকার আবেদন এফডিএর অগ্রাধিকারে",
-      "url": "https://www.channelionline.com/melanoma-mrna-vaccine-fda-priority-review/",
-      "publishedAt": "2026-12-23T16:41:36.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "অ্যান্টার্কটিকায় বরফ কমছে, সংকুচিত হচ্ছে ক্রিলের আবাস",
-      "url": "https://www.channelionline.com/antarctic-sea-ice-krill-habitat-study/",
-      "publishedAt": "2026-12-23T16:41:07.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "যুক্তরাষ্ট্রের গ্রিন কার্ডে এগোল তারিখ, জানুয়ারির নতুন তালিকা",
-      "url": "https://www.channelionline.com/us-green-card-january-visa-bulletin/",
-      "publishedAt": "2026-12-23T16:38:19.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "মার্কিন চিপ বিলের পাল্টা জবাবে খনিজ রপ্তানিতে নিষেধাজ্ঞার কথা ভাবছে চীন",
-      "url": "https://www.channelionline.com/china-considering-mineral-export-ban/",
-      "publishedAt": "2026-12-23T16:37:25.000Z"
+      "source": "প্রথম আলো",
+      "title": "ঢাবির সাত শিক্ষকের বিরুদ্ধে চার্জ গঠন, সাবেক উপাচার্য মাকসুদ কামালকে হাজিরের নির্দেশ",
+      "url": "https://www.prothomalo.com/bangladesh/85iof4t86u",
+      "publishedAt": "2026-12-23T21:01:15.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "বাংলাদেশকে প্রায় ৩৮ কোটি ডলার দিচ্ছে বিশ্বব্যাংক, খরচ কোথায় হবে",
-      "url": "https://www.prothomalo.com/business/economics/iwjgrdpwmw",
-      "publishedAt": "2026-12-23T16:30:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "চরফ্যাশনের কুকরী-মুকরীতে চেয়ারম্যান প্রার্থী জহিরুলের গণসংযোগ",
-      "url": "https://www.daily-bangladesh.com/country/546106",
-      "publishedAt": "2026-12-23T16:25:00.000Z"
+      "title": "এক বছরে বিদেশে কর্মী পাঠানো কমেছে ৩৫%",
+      "url": "https://www.prothomalo.com/bangladesh/nxiq7ponke",
+      "publishedAt": "2026-12-23T20:59:42.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "২০২৬: টালমাটাল বছরের পর সামনে কী অপেক্ষা করছে?",
-      "url": "https://www.prothomalo.com/video/bangladesh/xqetu26ymf",
-      "publishedAt": "2026-12-23T16:24:54.000Z"
+      "title": "আবদুল করিম সাহিত্যবিশারদের শ্রমনিষ্ঠার জন্য আজ জাতি গর্বিত",
+      "url": "https://www.prothomalo.com/bangladesh/k2mfga5esp",
+      "publishedAt": "2026-12-23T20:52:37.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "চালু থাকা পণ্যবাহী ট্রেন চলাচলও বন্ধ করতে ভারতকে চিঠি বাংলাদেশের",
-      "url": "https://www.prothomalo.com/bangladesh/izdm3wy1vx",
-      "publishedAt": "2026-12-23T16:24:15.000Z"
+      "title": "জাপানের শিল্পনগরী নাগোইয়া যেভাবে হয়ে উঠছে স্টার্টআপের কেন্দ্র, সুযোগ বাংলাদেশেরও",
+      "url": "https://www.prothomalo.com/world/vj1smbeyj0",
+      "publishedAt": "2026-12-23T20:51:32.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "গরম পানি খেলে কি সত্যিই বাড়তি উপকার হয়? বিজ্ঞান কী বলছে",
-      "url": "https://www.bondhushava.com/feature/81bz4avf0k",
-      "publishedAt": "2026-12-23T16:23:12.000Z"
+      "title": "বাসে আগুন ‘৮ থেকে ২০ হাজার টাকায়’, নির্দেশ-অর্থদাতাদের তথ্য পেয়েছে পুলিশ",
+      "url": "https://www.prothomalo.com/bangladesh/crime/agofh1lnar",
+      "publishedAt": "2026-12-23T20:47:44.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "শেখ হাসিনা কখনো মনে করেছিলেন, তাঁর কপালে এই রকম একটি ৫ আগস্ট আসবে?",
-      "url": "https://www.prothomalo.com/bangladesh/district/1jyzhl4ofa",
-      "publishedAt": "2026-12-23T16:21:19.000Z"
+      "title": "সাইবার হামলায় ক্ষতির হিসাব\nচেয়ে বাংলাদেশ ব্যাংকের চিঠি",
+      "url": "https://www.prothomalo.com/business/jx4rgau75o",
+      "publishedAt": "2026-12-23T20:46:48.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "ভাইরাল শৈশবের ছবি, চার হাজার কোটি টাকার মালিক এই গায়িকা",
-      "url": "https://www.prothomalo.com/entertainment/song/wyy3ugtpcr",
-      "publishedAt": "2026-12-23T16:15:00.000Z"
+      "title": "অনুসন্ধান শেষে সাবেক কাস্টমস কর্মকর্তার দুর্নীতির অভিযোগ নিষ্পত্তির সুপারিশ দুদকের",
+      "url": "https://www.prothomalo.com/bangladesh/2m5mxmv3gt",
+      "publishedAt": "2026-12-23T19:59:50.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
-      "title": "তজুমদ্দিনে জনসেবার প্রত্যয়ে মিজান হাওলাদারের মনোনয়নপত্র দাখিল",
-      "url": "https://www.daily-bangladesh.com/country/546105",
-      "publishedAt": "2026-12-23T16:15:00.000Z"
+      "title": "সবাইকে বাংলাদেশি পরিচয়ে ঐক্যবদ্ধ থাকার আহ্বান প্রধানমন্ত্রীর",
+      "url": "https://daily-bangladesh.com/national/546117",
+      "publishedAt": "2026-12-23T19:16:00.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
-      "title": "রাজবাড়ীতে সড়ক দুর্ঘটনায় ছাত্র অধিকার পরিষদ নেতার মৃত্যু, আহত ১",
-      "url": "https://www.daily-bangladesh.com/country/546104",
-      "publishedAt": "2026-12-23T16:14:00.000Z"
+      "title": "কিংয়ের পোস্টার ছেঁড়া নিয়ে শাহরুখকে মিঠুন: আমার ওপর ছেড়ে দে",
+      "url": "https://daily-bangladesh.com/entertainment/546116",
+      "publishedAt": "2026-12-23T19:05:00.000Z"
     },
     {
-      "source": "Prothom Alo English",
-      "title": "Activities-banned Awami League men cut Kotalipara-Uzirpur connecting road",
-      "url": "https://en.prothomalo.com/bangladesh/local-news/78b9ydqx7g",
-      "publishedAt": "2026-12-23T16:13:27.000Z"
+      "source": "চ্যানেল আই",
+      "title": "বাংলা একাডেমির নতুন মহাপরিচালক ড. রাশেদুল হক মল্লিক",
+      "url": "https://www.channelionline.com/bangla-academy-gets-new-director-dr-rashedul/",
+      "publishedAt": "2026-12-23T18:35:40.000Z"
     },
     {
-      "source": "প্রথম আলো",
-      "title": "টয়লেটে বিগ বসের ট্রফি ফেলে দিলেন বিজয়ী, মুছলেন সালমানের সঙ্গে ছবিও",
-      "url": "https://www.prothomalo.com/video/entertainment/s7y81pl8gh",
-      "publishedAt": "2026-12-23T16:07:37.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "কিশোরগঞ্জ-৩ আসনে উপনির্বাচনে আচরণবিধি লঙ্ঘন, যুবদল নেতাকে জরিমানা",
-      "url": "https://www.daily-bangladesh.com/country/546099",
-      "publishedAt": "2026-12-23T15:46:00.000Z"
+      "source": "চ্যানেল আই",
+      "title": "কবি নজরুল ইনস্টিটিউটের নির্বাহী পরিচালক কনকচাঁপা",
+      "url": "https://www.channelionline.com/kazi-nazrul-institute-executive-director-konkachapa/",
+      "publishedAt": "2026-12-23T18:22:06.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
-      "title": "উপনির্বাচনে আচরণবিধি লঙ্ঘনে জামায়াত প্রার্থীকে জরিমানা",
-      "url": "https://www.daily-bangladesh.com/country/546098",
-      "publishedAt": "2026-12-23T15:42:00.000Z"
+      "title": "কচুরিপানায় চাপা পড়া সম্ভাবনার নাম নরসুন্দা",
+      "url": "https://daily-bangladesh.com/country/546115",
+      "publishedAt": "2026-12-23T18:15:00.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "‘ধুম ৪’ নিয়ে বড় খবর, চুক্তিবদ্ধ রণবীর কাপুর!",
+      "url": "https://www.channelionline.com/ranbir-kapoor-joins-dhoom-4/",
+      "publishedAt": "2026-12-23T17:40:12.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "ব্র্যাক ইউনিভার্সিটিতে বক্তব্য দিলেন প্রখ্যাত দার্শনিক আকিল বিলগ্রামি",
+      "url": "https://www.channelionline.com/renowned-philosopher-akeel-bilgrami-delivered-talk-brac-university/",
+      "publishedAt": "2026-12-23T17:28:56.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
-      "title": "মামলায় সাক্ষী হওয়ায় কুপিয়ে জখম, চিকিৎসাধীন অবস্থায় মৃত্যু",
-      "url": "https://www.daily-bangladesh.com/country/546097",
-      "publishedAt": "2026-12-23T15:29:00.000Z"
+      "title": "সুপেয় পানির তীব্র সংকট পারিবারিক ও সামাজিক শান্তি বিঘ্নিত করছে",
+      "url": "https://daily-bangladesh.com/country/546114",
+      "publishedAt": "2026-12-23T17:27:00.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
-      "title": "স্কুলে সেশন চার্জের নামে পুনঃভর্তি ফি আদায় বন্ধে রিট",
-      "url": "https://www.daily-bangladesh.com/law-and-court/546096",
-      "publishedAt": "2026-12-23T15:29:00.000Z"
+      "title": "নদী বেষ্টিত জেলায় নেই নৌ ফায়ার স্টেশন",
+      "url": "https://daily-bangladesh.com/country/546113",
+      "publishedAt": "2026-12-23T17:15:00.000Z"
     },
     {
-      "source": "Prothom Alo English",
-      "title": "Revenue officer detained while taking Tk 550,000 in bribe",
-      "url": "https://en.prothomalo.com/bangladesh/z7gkc26420",
-      "publishedAt": "2026-12-23T15:05:55.000Z"
+      "source": "চ্যানেল আই",
+      "title": "পদ্মা সেতুমুখী যান চলাচল বন্ধ, বিপাকে পাঁচ জেলার যাত্রী ও ব্যবসায়ীরা",
+      "url": "https://www.channelionline.com/padma-bridge-traffic-halted/",
+      "publishedAt": "2026-12-23T17:14:51.000Z"
     },
     {
-      "source": "Prothom Alo English",
-      "title": "Activities-banned Awami League blocks 3 roads in Gopalganj",
-      "url": "https://en.prothomalo.com/bangladesh/6yjfbzxgr0",
-      "publishedAt": "2026-12-23T14:00:28.000Z"
+      "source": "চ্যানেল আই",
+      "title": "২৭ ডিসেম্বর দিল্লিতে ঘন কুয়াশা ও বৃষ্টির আশঙ্কা, বিঘ্নিত হতে পারে বিমান চলাচল",
+      "url": "https://www.channelionline.com/awami-league-89-leaders-booked-1-arrested/",
+      "publishedAt": "2026-12-23T17:14:09.000Z"
     },
     {
-      "source": "Prothom Alo English",
-      "title": "Bangladesh Bank cuts policy rate to 9pc, what does it mean for businesses?",
-      "url": "https://en.prothomalo.com/business/pv74tcbirv",
-      "publishedAt": "2026-12-23T13:55:06.000Z"
+      "source": "চ্যানেল আই",
+      "title": "মনে প্রাণে ক্লিন্ট ইস্টউড হতে চাইতাম",
+      "url": "https://www.channelionline.com/want-clint-eastwood/",
+      "publishedAt": "2026-12-23T17:11:38.000Z"
     },
     {
-      "source": "Prothom Alo English",
-      "title": "Cyberattacks targeting various organisations in Bangladesh using fake govt documents",
-      "url": "https://en.prothomalo.com/bangladesh/p3tmxwh7mb",
-      "publishedAt": "2026-12-23T13:18:40.000Z"
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "রাজাপুরে বিএনপির ৬চেয়ারম্যান প্রার্থীর নাম ঘোষণা",
+      "url": "https://daily-bangladesh.com/country/546111",
+      "publishedAt": "2026-12-23T16:59:00.000Z"
     },
     {
-      "source": "Prothom Alo English",
-      "title": "Shops to remain open until 10pm daily",
-      "url": "https://en.prothomalo.com/bangladesh/accident/lzzvzzcccl",
-      "publishedAt": "2026-12-23T12:57:41.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "Jahangirnagar University admission test schedule published: Which unit’s exam on which date",
-      "url": "https://en.prothomalo.com/youth/education/y8x21elv6l",
-      "publishedAt": "2026-12-23T12:36:10.000Z"
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "আ’লীগের নৈরাজ্যের প্রতিবাদে  ঝালকাঠি জেলা বিএনপির বিক্ষোভ",
+      "url": "https://daily-bangladesh.com/country/546110",
+      "publishedAt": "2026-12-23T16:51:00.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
@@ -210,7 +168,7 @@
     {
       "source": "Prothom Alo English",
       "ok": true,
-      "items": 7
+      "items": 0
     },
     {
       "source": "বিবিসি বাংলা",
