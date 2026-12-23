@@ -1,54 +1,198 @@
 {
-  "fetchedAt": "2026-12-23T02:40:14.000Z",
-  "count": 26,
+  "fetchedAt": "2026-12-23T09:19:05.000Z",
+  "count": 34,
   "headlines": [
+    {
+      "source": "চ্যানেল আই",
+      "title": "চট্টগ্রাম শেয়ারবাজারে লেনদেন বেড়ে প্রায় ১২৫ কোটি টাকা",
+      "url": "https://www.channelionline.com/cse-share-market-close-december-23/",
+      "publishedAt": "2026-12-23T09:14:35.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "বিডিবিএল থেকে খোয়া যাওয়া ১০ লাখ টাকা ফেরত পেলেন শফিকুল আলম",
+      "url": "https://www.channelionline.com/bdbl-refunds-shafiqul-10-lakh-taka/",
+      "publishedAt": "2026-12-23T09:11:39.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "লোহাগড়ায় শীতার্তদের মাঝে উপজেলা প্রশাসনের কম্বল বিতরণ",
+      "url": "https://daily-bangladesh.com/country/546049",
+      "publishedAt": "2026-12-23T09:07:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "জানুয়ারির মধ্যে সারা দেশে সরকারি উদ্যোগে পুষ্পমেলা ও পিঠা উৎসব",
+      "url": "https://daily-bangladesh.com/national/546055",
+      "publishedAt": "2026-12-23T09:04:00.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ে জুলাই স্মৃতিস্তম্ভে অগ্নিসংযোগ",
+      "url": "https://www.channelionline.com/jahangirnagar-university-july-monument-set-fire/",
+      "publishedAt": "2026-12-23T09:03:43.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Fugitive AL leaders inciting and directing sabotage from abroad: Govt tells diplomats",
+      "url": "https://en.prothomalo.com/bangladesh/bjuw9tk2nk",
+      "publishedAt": "2026-12-23T09:03:19.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "সাধারণ মানুষের করের টাকায় শিক্ষার্থীরা শিক্ষালাভের সুযোগ পান: রাষ্ট্রপতি",
+      "url": "https://www.channelionline.com/president-says-students-get-education-public-money/",
+      "publishedAt": "2026-12-23T09:00:17.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "খেলার জুতা থেকে ফ্যাশন স্টেটমেন্ট, বাংলাদেশেও বাড়ছে স্নিকার্সের জনপ্রিয়তা",
+      "url": "https://www.haal.fashion/fashion/trend/nw0jc6o558",
+      "publishedAt": "2026-12-23T09:00:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "মুয়াজ ইবনে জাবালের উদারতার ঘটনা",
+      "url": "https://www.prothomalo.com/religion/islam/o41y4bzxwm",
+      "publishedAt": "2026-12-23T08:58:16.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "সিরাজগঞ্জে ফুলকপি বিক্রি না হওয়ায় কৃষকের মাথায় হাত",
+      "url": "https://daily-bangladesh.com/country/546054",
+      "publishedAt": "2026-12-23T08:54:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "বৈশ্বিক সামরিক ব্যয় ৩ ট্রিলিয়নের কাছাকাছি, চাপে সরকারগুলো",
+      "url": "https://daily-bangladesh.com/international/546053",
+      "publishedAt": "2026-12-23T08:53:00.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Govt sets Tk 20 as minimum fare for e-rickshaw in Dhaka",
+      "url": "https://en.prothomalo.com/bangladesh/city/7syuwbttfw",
+      "publishedAt": "2026-12-23T08:52:39.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "আমিরাতে লটারিতে সাড়ে ৮ লাখ টাকা জিতলেন বাংলাদেশি",
+      "url": "https://www.channelionline.com/bangladeshi-wins-8-5-lakh-uae-lottery/",
+      "publishedAt": "2026-12-23T08:52:11.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "মূল্যস্ফীতি ও চাকরির শঙ্কায় যুক্তরাষ্ট্রে ভোক্তা আস্থা কমেছে",
+      "url": "https://www.channelionline.com/us-consumer-confidence-december-inflation-jobs/",
+      "publishedAt": "2026-12-23T08:50:53.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "চৌকিতে পড়ে ছিল শিশুর গলাকাটা লাশ, রক্তাক্ত অবস্থায় মা হাসপাতালে, বাবা পলাতক",
+      "url": "https://www.prothomalo.com/bangladesh/district/tu5p81f2ou",
+      "publishedAt": "2026-12-23T08:49:40.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "শীর্ষ মেধাবীদের বাদ দিয়ে ছাত্রদল নেতাকে সুপারিশ",
+      "url": "https://daily-bangladesh.com/bd-politics/546052",
+      "publishedAt": "2026-12-23T08:47:00.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "পুলিশ বাহিনীতে যুক্ত হচ্ছে ভারত থেকে আনা ১২ প্রশিক্ষিত ঘোড়া",
+      "url": "https://www.channelionline.com/12-trained-horses-join-police-force/",
+      "publishedAt": "2026-12-23T08:46:52.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "আরব আমিরাতে লটারি জিতলেন বাংলাদেশি",
+      "url": "https://www.prothomalo.com/world/middle-east/aarb-aamiraate-lttaari-jitlen-baanlaadeshi",
+      "publishedAt": "2026-12-23T08:39:47.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "পাল্টা আঘাত শুরু করেছে বিজেপি, জবাব দিতে পারবে কি রাহুল",
+      "url": "https://www.prothomalo.com/opinion/column/sol1qfvrar",
+      "publishedAt": "2026-12-23T08:38:43.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Trees felled and looted in the name of blockade, activities-banned AL men involved",
+      "url": "https://en.prothomalo.com/bangladesh/local-news/78ojzsdsdj",
+      "publishedAt": "2026-12-23T08:36:40.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "আফগানিস্তানে হামলা পাকিস্তানের, নিহত ১২",
+      "url": "https://daily-bangladesh.com/international/546051",
+      "publishedAt": "2026-12-23T08:33:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "ঢাকায় ই-রিকশার ভাড়া ঠিক করল সরকার, সর্বনিম্ন ২০ টাকা",
+      "url": "https://www.prothomalo.com/bangladesh/capital/3fjkskjtej",
+      "publishedAt": "2026-12-23T08:32:03.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "তত্ত্বাবধায়ক ব্যবস্থা নিয়ে সংবিধান সংশোধন কমিটির খসড়া প্রস্তাব আগামী নির্বাচন কারচুপির নীলনকশা: এনসিপি",
+      "url": "https://www.prothomalo.com/politics/v5rg1jst6x",
+      "publishedAt": "2026-12-23T08:27:58.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "মাংস নিয়ে ফেরা হলো না মোটরসাইকেলের দুই আরোহীর",
+      "url": "https://daily-bangladesh.com/country/546050",
+      "publishedAt": "2026-12-23T08:26:00.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Upper house to be called Senate, with seats in proportion to JS",
+      "url": "https://en.prothomalo.com/bangladesh/buaqpemk50",
+      "publishedAt": "2026-12-23T08:07:17.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Discussions with protesters demanding 35 year age limit for govt jobs",
+      "url": "https://en.prothomalo.com/youth/employment/8h6kup46ax",
+      "publishedAt": "2026-12-23T08:00:54.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "DMP bans fireworks, fanush during Christmas celebrations",
+      "url": "https://en.prothomalo.com/bangladesh/xzbgih059n",
+      "publishedAt": "2026-12-23T07:26:45.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "No compromise on national security: PM",
+      "url": "https://en.prothomalo.com/bangladesh/rj1vvr7nl7",
+      "publishedAt": "2026-12-23T07:26:38.000Z"
+    },
+    {
+      "source": "বিবিসি বাংলা",
+      "title": "শেখ হাসিনার ফেরার ঘোষণায় আশা দেখছেন লীগের নেতাকর্মীরা, বাস্তবতা আসলে কী?",
+      "url": "https://www.bbc.com/bengali/articles/cmwyyex0zr24o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T05:32:02.000Z"
+    },
+    {
+      "source": "বিবিসি বাংলা",
+      "title": "ক্লিন্ট ইস্টউড, লাইফগার্ডের চাকরি থেকে যেভাবে হলিউডের কিংবদন্তি",
+      "url": "https://www.bbc.com/bengali/articles/c6399l3nv9jzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T03:41:12.000Z"
+    },
+    {
+      "source": "বিবিসি বাংলা",
+      "title": "হলিউডের 'বন্দুকবাজ' অভিনেতা-অস্কারজয়ী পরিচালক ক্লিন্ট ইস্টউড মারা গেছেন",
+      "url": "https://www.bbc.com/bengali/articles/cvlyyzew4klyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T02:54:27.000Z"
+    },
     {
       "source": "বিবিসি বাংলা",
       "title": "পত্রিকা: 'হাসিনার ফেরার পরিকল্পনা ঘিরে সীমান্তে কঠোর সতর্কতা'",
       "url": "https://www.bbc.com/bengali/articles/cwvggl1pvx77o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-23T02:31:42.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "নজরুল ইসলাম ও মহাত্মা গান্ধী",
-      "url": "https://www.prothomalo.com/onnoalo/treatise/r5g9bledzi",
-      "publishedAt": "2026-12-23T02:15:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "এক্সের মূল ফিডে দেখা যাবে না পোস্টের ভিউ সংখ্যা",
-      "url": "https://www.prothomalo.com/technology/mwrvq2bhrt",
-      "publishedAt": "2026-12-23T02:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "ঘন কুয়াশায়ও থেমে নেই কর্মচঞ্চল জীবন",
-      "url": "https://www.prothomalo.com/photo/bangladesh/b1wdq4jadn",
-      "publishedAt": "2026-12-23T02:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "১০ কোটি বাজেটে আয় ২৩৫ কোটি! বছরের চমকে দেওয়া দক্ষিণি সিনেমা",
-      "url": "https://www.prothomalo.com/entertainment/bollywood/oerxyo3fli",
-      "publishedAt": "2026-12-23T02:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "এইভাবে উসকানি দিয়ে কি ফিরতে পারবেন নেতানিয়াহু",
-      "url": "https://www.prothomalo.com/opinion/column/tbd0hrazxl",
-      "publishedAt": "2026-12-23T02:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "বন্ধুর অ্যাকাউন্ট থেকে মিস্টার বিস্টের ছবি আসছে, শুধু দেখলেও কি আপনার অ্যাকাউন্ট হ্যাক হবে",
-      "url": "https://www.prothomalo.com/lifestyle/6y8hh6jom2",
-      "publishedAt": "2026-12-23T02:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "অভাবের সংসারে থেকে ৪২০ জাতের বীজের ভান্ডার গড়েছেন অল্পনা",
-      "url": "https://www.prothomalo.com/video/bangladesh/214nz19cnv",
-      "publishedAt": "2026-12-23T02:00:00.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
@@ -57,106 +201,10 @@
       "publishedAt": "2026-12-23T01:52:16.000Z"
     },
     {
-      "source": "চ্যানেল আই",
-      "title": "রাজধানীর মিরপুরে দুটি যাত্রীবাহী বাসে আগুন",
-      "url": "https://www.channelionline.com/two-passenger-buses-set-fire-capitals-mirpur/",
-      "publishedAt": "2026-12-22T22:41:52.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "বাংলাদেশে ৫৯ বছরেই ৬৫ বছরের রোগের বোঝা",
-      "url": "https://www.channelionline.com/bangladesh-disease-burden-65-year-old-experienced-age/",
-      "publishedAt": "2026-12-22T22:19:20.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "শিক্ষা, গবেষণা ও পেশাগত উন্নয়নে একসঙ্গে কাজ করবে ব্র্যাক ইউনিভার্সিটি ও বাংলাদেশ নৌবাহিনী",
-      "url": "https://www.channelionline.com/brac-university-bangladesh-navy-will-collaborate-education-research/",
-      "publishedAt": "2026-12-22T19:41:27.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "শীতকালীন পর্বত অভিযানে ৩ নারী, নেতৃত্বে নিশাত মজুমদার",
-      "url": "https://www.channelionline.com/3-women-winter-mountain-expedition-led-nishat/",
-      "publishedAt": "2026-12-22T18:39:31.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "ভারতের দুর্দান্ত সূচনা: অনবদ্য অক্ষর, অবিশ্বাস্য অভিষেক!",
-      "url": "https://www.daily-bangladesh.com/sports/545994",
-      "publishedAt": "2026-12-22T18:31:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "গোবিন্দ গুঞ্জনের মধ্যেই কমল রানির সঙ্গে রিয়েলিটি শোতে",
-      "url": "https://www.daily-bangladesh.com/entertainment/545993",
-      "publishedAt": "2026-12-22T18:30:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "ফুটবলারকে ১০০ বছরের নিষেধাজ্ঞা ম্যাচ পাতানোয়",
-      "url": "https://www.daily-bangladesh.com/sports/545992",
-      "publishedAt": "2026-12-22T18:27:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "সালমান সিনেমাটি ফিরিয়ে দেন, পরে শাহরুখের হাতে গড়ে ইতিহাস",
-      "url": "https://www.daily-bangladesh.com/entertainment/545991",
-      "publishedAt": "2026-12-22T18:25:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "চমক এবারের বর্ষসেরায়: যৌথভাবে সেরা মেসি-পারেদেস",
-      "url": "https://www.daily-bangladesh.com/sports/545990",
-      "publishedAt": "2026-12-22T18:18:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "তিক্ততা ভুলে সাবেক প্রেমিকের পাশে ব্রিটনি স্পিয়ার্স",
-      "url": "https://www.daily-bangladesh.com/entertainment/545989",
-      "publishedAt": "2026-12-22T18:05:00.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "বংশগত ফ্র্যাজাইল এক্স সিনড্রোম নিয়ে গবেষণায় নতুন তথ্য",
-      "url": "https://www.channelionline.com/new-findings-research-inherited-fragile-x-syndrome/",
-      "publishedAt": "2026-12-22T17:31:51.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "বাংলাদেশে সন্ত্রাসবাদের জন্য মোদিকে জবাবদিহির আওতায় আনতে হবে: ড্যানিলোভিচ",
-      "url": "https://www.channelionline.com/bangladesh-terror-modi-must-held-accountable-danilovich/",
-      "publishedAt": "2026-12-22T17:17:53.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "আমিরাতে কোম্পানি স্থানান্তর ও ব্যবসা পরিচালনায় নতুন নিয়ম অনুমোদন",
-      "url": "https://www.channelionline.com/new-rules-approved-company-transfers-business-operations-uae/",
-      "publishedAt": "2026-12-22T17:10:23.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "সাতক্ষীরা সদরে ল্যান্ড-ওয়াটার প্রকল্পের অভিজ্ঞতা বিনিময় সভা",
-      "url": "https://www.daily-bangladesh.com/country/545988",
-      "publishedAt": "2026-12-22T17:02:00.000Z"
-    },
-    {
       "source": "বিবিসি বাংলা",
       "title": "মুর্শিদাবাদ আর ইসলামপুরের নাম বদলের প্রস্তাব কেন আনছে পশ্চিমবঙ্গের বিজেপি সরকার?",
       "url": "https://www.bbc.com/bengali/articles/cm5yyjd874yqo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-22T13:08:15.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "ব্যাংকের ডিজিটাল লেনদেন স্বাভাবিক হবে কবে?",
-      "url": "https://www.bbc.com/bengali/articles/c6e99j84j7lno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T11:08:57.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "পাঞ্জাব সীমান্তে বিএসএফের গুলিতে মৃত্যুকে ঘিরে ভারত-পাকিস্তান বিরোধ",
-      "url": "https://www.bbc.com/bengali/articles/c6077expln3lo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T05:27:21.000Z"
     }
   ],
   "feeds": [
@@ -168,12 +216,12 @@
     {
       "source": "Prothom Alo English",
       "ok": true,
-      "items": 0
+      "items": 7
     },
     {
       "source": "বিবিসি বাংলা",
       "ok": true,
-      "items": 5
+      "items": 6
     },
     {
       "source": "দ্য ডেইলি স্টার",
