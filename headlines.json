@@ -1,54 +1,78 @@
 {
-  "fetchedAt": "2026-12-22T22:14:57.000Z",
-  "count": 27,
+  "fetchedAt": "2026-12-23T02:40:14.000Z",
+  "count": 26,
   "headlines": [
     {
-      "source": "প্রথম আলো",
-      "title": "আলেকজান্ডারের ‘স্বর্গোদ্যানে’ পাওয়া গেল মোজাইক",
-      "url": "https://www.prothomalo.com/world/europe/hf9lsbwmkh",
-      "publishedAt": "2026-12-22T21:53:49.000Z"
+      "source": "বিবিসি বাংলা",
+      "title": "পত্রিকা: 'হাসিনার ফেরার পরিকল্পনা ঘিরে সীমান্তে কঠোর সতর্কতা'",
+      "url": "https://www.bbc.com/bengali/articles/cwvggl1pvx77o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T02:31:42.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "সিসিটিভিতে হাসিখুশি চালক, হঠাৎ একের পর এক গাড়িতে ধাক্কায় আটজন নিহত, কী হয়েছিল",
-      "url": "https://www.prothomalo.com/world/india/pcb3zmth5k",
-      "publishedAt": "2026-12-22T21:00:01.000Z"
+      "title": "নজরুল ইসলাম ও মহাত্মা গান্ধী",
+      "url": "https://www.prothomalo.com/onnoalo/treatise/r5g9bledzi",
+      "publishedAt": "2026-12-23T02:15:00.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "হতদরিদ্র ক্ষুদ্র নৃগোষ্ঠীর ৫২ হাজার পরিবারকে দুটি করে ছাগল দেওয়া হবে",
-      "url": "https://www.prothomalo.com/bangladesh/0m711gvymi",
-      "publishedAt": "2026-12-22T20:53:23.000Z"
+      "title": "এক্সের মূল ফিডে দেখা যাবে না পোস্টের ভিউ সংখ্যা",
+      "url": "https://www.prothomalo.com/technology/mwrvq2bhrt",
+      "publishedAt": "2026-12-23T02:00:00.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "সাইবার হামলা ১৪ প্রতিষ্ঠানে",
-      "url": "https://www.prothomalo.com/business/economics/rsrg82510h",
-      "publishedAt": "2026-12-22T20:39:30.000Z"
+      "title": "ঘন কুয়াশায়ও থেমে নেই কর্মচঞ্চল জীবন",
+      "url": "https://www.prothomalo.com/photo/bangladesh/b1wdq4jadn",
+      "publishedAt": "2026-12-23T02:00:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "১০ কোটি বাজেটে আয় ২৩৫ কোটি! বছরের চমকে দেওয়া দক্ষিণি সিনেমা",
+      "url": "https://www.prothomalo.com/entertainment/bollywood/oerxyo3fli",
+      "publishedAt": "2026-12-23T02:00:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "এইভাবে উসকানি দিয়ে কি ফিরতে পারবেন নেতানিয়াহু",
+      "url": "https://www.prothomalo.com/opinion/column/tbd0hrazxl",
+      "publishedAt": "2026-12-23T02:00:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "বন্ধুর অ্যাকাউন্ট থেকে মিস্টার বিস্টের ছবি আসছে, শুধু দেখলেও কি আপনার অ্যাকাউন্ট হ্যাক হবে",
+      "url": "https://www.prothomalo.com/lifestyle/6y8hh6jom2",
+      "publishedAt": "2026-12-23T02:00:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "অভাবের সংসারে থেকে ৪২০ জাতের বীজের ভান্ডার গড়েছেন অল্পনা",
+      "url": "https://www.prothomalo.com/video/bangladesh/214nz19cnv",
+      "publishedAt": "2026-12-23T02:00:00.000Z"
+    },
+    {
+      "source": "বিবিসি বাংলা",
+      "title": "শেখ হাসিনা কি শেষ পর্যন্ত ডিসেম্বরে বাংলাদেশে ফিরতে পারবেন?",
+      "url": "https://www.bbc.com/bengali/articles/c3kggv524egno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T01:52:16.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "রাজধানীর মিরপুরে দুটি যাত্রীবাহী বাসে আগুন",
+      "url": "https://www.channelionline.com/two-passenger-buses-set-fire-capitals-mirpur/",
+      "publishedAt": "2026-12-22T22:41:52.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "বাংলাদেশে ৫৯ বছরেই ৬৫ বছরের রোগের বোঝা",
+      "url": "https://www.channelionline.com/bangladesh-disease-burden-65-year-old-experienced-age/",
+      "publishedAt": "2026-12-22T22:19:20.000Z"
     },
     {
       "source": "চ্যানেল আই",
       "title": "শিক্ষা, গবেষণা ও পেশাগত উন্নয়নে একসঙ্গে কাজ করবে ব্র্যাক ইউনিভার্সিটি ও বাংলাদেশ নৌবাহিনী",
       "url": "https://www.channelionline.com/brac-university-bangladesh-navy-will-collaborate-education-research/",
       "publishedAt": "2026-12-22T19:41:27.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "মিরপুরে বাসে আগুন, আরও পাঁচ জায়গায় ককটেল-পেট্রল বোমা বিস্ফোরণ",
-      "url": "https://www.prothomalo.com/bangladesh/crime/ugahi8eukt",
-      "publishedAt": "2026-12-22T19:27:55.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "বন পুনরুদ্ধারে কমানো হবে হরিণ",
-      "url": "https://www.prothomalo.com/world/43teuzmpg8",
-      "publishedAt": "2026-12-22T19:27:05.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "ইসরায়েলি বাধায় উত্তপ্ত বাক্যবিনিময়, ফ্রান্সের মন্ত্রী বললেন ‘গাজায় ঢুকতে না পারলে গাড়ি থেকে নামব না’",
-      "url": "https://www.prothomalo.com/world/middle-east/c4t0cmfc4q",
-      "publishedAt": "2026-12-22T19:17:10.000Z"
     },
     {
       "source": "চ্যানেল আই",
@@ -111,18 +135,6 @@
       "publishedAt": "2026-12-22T17:10:23.000Z"
     },
     {
-      "source": "চ্যানেল আই",
-      "title": "ডলারের আয়-ব্যয়ে বাড়ছে ব্যবধান, কতটা চাপ সামলাতে পারবে রিজার্ভ?",
-      "url": "https://www.channelionline.com/dollar-income-expenditure-gap-increasing/",
-      "publishedAt": "2026-12-22T17:08:06.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "ডিসেম্বরের শেষ সপ্তাহে দিল্লি ও কলকাতা থেকে ঢাকার বিমানভাড়া কত?",
-      "url": "https://www.channelionline.com/december-flight-fare-delhi-kolkata-dhaka/",
-      "publishedAt": "2026-12-22T17:04:28.000Z"
-    },
-    {
       "source": "ডেইলি বাংলাদেশ",
       "title": "সাতক্ষীরা সদরে ল্যান্ড-ওয়াটার প্রকল্পের অভিজ্ঞতা বিনিময় সভা",
       "url": "https://www.daily-bangladesh.com/country/545988",
@@ -145,24 +157,6 @@
       "title": "পাঞ্জাব সীমান্তে বিএসএফের গুলিতে মৃত্যুকে ঘিরে ভারত-পাকিস্তান বিরোধ",
       "url": "https://www.bbc.com/bengali/articles/c6077expln3lo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-22T05:27:21.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "'বিয়ের' জন্য ভার্চুয়াল জগৎ বানানোর পর এআই মডেল বন্ধ করে দিল ওপেনএআই",
-      "url": "https://www.bbc.com/bengali/articles/cm4ggllnj030o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T03:41:03.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "পত্রিকা: 'সাইবার হামলার ক্ষয়ক্ষতির বিষয়ে কেন্দ্রীয় ব্যাংকে কোনো তথ্য দেয়নি ব্যাংকগুলো'",
-      "url": "https://www.bbc.com/bengali/articles/cwr7755zekxpo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T02:47:00.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "বিজিবির সেনা কর্মকর্তাদের ম্যাজিস্ট্রেসি ক্ষমতা দেওয়া কী বার্তা দিচ্ছে",
-      "url": "https://www.bbc.com/bengali/articles/c6pvvy3049m7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T01:57:47.000Z"
     }
   ],
   "feeds": [
@@ -179,7 +173,7 @@
     {
       "source": "বিবিসি বাংলা",
       "ok": true,
-      "items": 6
+      "items": 5
     },
     {
       "source": "দ্য ডেইলি স্টার",
