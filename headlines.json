@@ -1,162 +1,204 @@
 {
-  "fetchedAt": "2026-12-24T02:01:36.000Z",
-  "count": 26,
+  "fetchedAt": "2026-12-24T09:03:13.000Z",
+  "count": 33,
   "headlines": [
+    {
+      "source": "প্রথম আলো",
+      "title": "পশু পরীক্ষা করে জবাই, মেলে তরতাজা মাছ-মাংস",
+      "url": "https://www.prothomalo.com/business/economics/jh5kxilxn8",
+      "publishedAt": "2026-12-24T08:52:29.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "মৌলিক পদার্থের ক্ষুদ্রতম কণা হলো ‘পরমাণু’",
+      "url": "https://www.prothomalo.com/education/examination/u7umt8fzfp",
+      "publishedAt": "2026-12-24T08:51:59.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Is someone else using a SIM card with your NID? Here is how to find out",
+      "url": "https://en.prothomalo.com/lifestyle/hlzempsj86",
+      "publishedAt": "2026-12-24T08:47:11.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "ফরচুনকে সহজ লক্ষ্য দিল ওয়ালটন",
+      "url": "https://www.channelionline.com/d3-trophy-bangladesh-cricket-litton-das-walton-fortune/",
+      "publishedAt": "2026-12-24T08:47:02.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "একটি জেলা সন্ত্রাসী, চোর ও ডাকাতের অভয়ারণ্যে পরিণত হয়েছে: প্রতিমন্ত্রী মীর শাহে আলম",
+      "url": "https://www.prothomalo.com/bangladesh/district/yf5mdldm6g",
+      "publishedAt": "2026-12-24T08:46:24.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "স্বাচ্ছন্দ্যের খোঁজে অঙ্গন",
+      "url": "https://www.prothomalo.com/business/industry/1y01j4s1zw",
+      "publishedAt": "2026-12-24T08:45:10.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "শিক্ষার্থীদের প্রতি প্রধানমন্ত্রী: নিজেকে গড়ে তোলো, দেশের জন্য কাজ করো",
+      "url": "https://www.prothomalo.com/bangladesh/zvmmxh9h6l",
+      "publishedAt": "2026-12-24T08:43:31.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "রাষ্ট্রপতির সঙ্গে নাসার রোভার চ্যালেঞ্জে নির্বাচিত বাংলাদেশি শিক্ষার্থী দলের সাক্ষাৎ",
+      "url": "https://www.channelionline.com/bangladeshi-students-meet-president/",
+      "publishedAt": "2026-12-24T08:41:40.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "জাহিদ খানের মেকওভারে বছরজুড়ে যেসব লুকে মন মাতিয়েছেন ১৪ তারকা",
+      "url": "https://www.haal.fashion/celeb/look/xum8y5toyu",
+      "publishedAt": "2026-12-24T08:41:34.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "‘জাড়ে ম্যালা কষ্ট পাছিলাম, চাদরটা গাওত দিয়ে উশুম পামুনি’",
+      "url": "https://www.bondhushava.com/activities/qgc4tzjtd8",
+      "publishedAt": "2026-12-24T08:40:18.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "3 detained after crude bomb explodes outside Bangladesh Bank in Motijheel",
+      "url": "https://en.prothomalo.com/bangladesh/city/snwsyj1915",
+      "publishedAt": "2026-12-24T08:39:03.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "২০২৭ সালেও কি অমীমাংসিত থাকবে বিশ্বের যুদ্ধগুলো?",
+      "url": "https://www.channelionline.com/wars-remain-unresolved-2027/",
+      "publishedAt": "2026-12-24T08:35:54.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Making jaggery from the sap of the date palm tree",
+      "url": "https://en.prothomalo.com/photo/bangladesh/cmwq7fphbt",
+      "publishedAt": "2026-12-24T08:25:26.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "‘Attack on Prothom Alo was an attempt to stifle free thought’",
+      "url": "https://en.prothomalo.com/bangladesh/j5y3ww7gle",
+      "publishedAt": "2026-12-24T08:24:08.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "প্রতিদিন বিকেল ৫টায় অফিস ছাড়েন লিংকডইনের সিইও, তবু সপ্তাহে কাজ ৫৫ ঘণ্টা",
+      "url": "https://www.channelionline.com/linkedin-ceo-works-55-hours-weekly/",
+      "publishedAt": "2026-12-24T08:22:54.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "চলে গেছেন তারা, রেখে গেছেন অমলিন স্মৃতি",
+      "url": "https://www.channelionline.com/tara-passed-away-leaving-behind-memories/",
+      "publishedAt": "2026-12-24T08:20:07.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "ট্যাংকারের ঢাকনা খুলে হাতির পানি পান, ভাইরাল ভিডিও ঘিরে উদ্বেগ",
+      "url": "https://www.channelionline.com/elephant-drinks-water-tanker/",
+      "publishedAt": "2026-12-24T08:19:10.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "সিরাজগঞ্জে নতুন বই পেয়ে উচ্ছ্বসিত শিক্ষার্থীরা",
+      "url": "https://daily-bangladesh.com/country/546149",
+      "publishedAt": "2026-12-24T08:15:00.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "ইট-পাথরের শহরে এক টুকরো আকাশের খোঁজ",
+      "url": "https://www.channelionline.com/searching-piece-sky/",
+      "publishedAt": "2026-12-24T08:13:12.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "সিরাজগঞ্জে ভিক্টোরিয়া হাই স্কুলে চুরি",
+      "url": "https://daily-bangladesh.com/country/546148",
+      "publishedAt": "2026-12-24T08:00:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "অত্যাধুনিক যুদ্ধবিমান কিনতে চীন-বাংলাদেশ চুক্তি সই",
+      "url": "https://daily-bangladesh.com/national/546147",
+      "publishedAt": "2026-12-24T07:55:00.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Court orders release of 663 bank accounts linked to S Alam",
+      "url": "https://en.prothomalo.com/business/local/fixg2prgvx",
+      "publishedAt": "2026-12-24T07:43:38.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Knocked back 4 times at prelims, unstoppable on 9th BCS: Success  beyond syllabus",
+      "url": "https://en.prothomalo.com/youth/employment/gqpw2jedgw",
+      "publishedAt": "2026-12-24T07:39:04.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "শেখা, অনুশীলন ও মস্তিষ্কের পরিবর্তন",
+      "url": "https://daily-bangladesh.com/science/546146",
+      "publishedAt": "2026-12-24T07:34:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "বাংলাদেশ দলে জয়ের সংস্কৃতি গড়ে তুলতে চান ট্রট",
+      "url": "https://daily-bangladesh.com/sports/546145",
+      "publishedAt": "2026-12-24T07:30:00.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Bangladesh signs deal with China\nto procure J-10CE fighter jets",
+      "url": "https://en.prothomalo.com/bangladesh/6qomsw2gvq",
+      "publishedAt": "2026-12-24T07:28:45.000Z"
+    },
+    {
+      "source": "বিবিসি বাংলা",
+      "title": "বিশ্বজুড়ে ছবিতে বছরের শেষ ও বৃহত্তম সুপারমুন",
+      "url": "https://www.bbc.com/bengali/articles/c95yymkmyvxzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T07:17:50.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "৩ মণ থেকে ৩ টন ধান দিতে পারবেন কৃষক : খাদ্য মন্ত্রণালয়",
+      "url": "https://daily-bangladesh.com/economy/546143",
+      "publishedAt": "2026-12-24T07:09:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "বিশ্ববিদ্যালয়গুলোকে গবেষণার কেন্দ্র হতে হবে : রাষ্ট্রপতি",
+      "url": "https://daily-bangladesh.com/national/546142",
+      "publishedAt": "2026-12-24T07:04:00.000Z"
+    },
+    {
+      "source": "বিবিসি বাংলা",
+      "title": "২০২৬ সালে বিজ্ঞানের সবচেয়ে বড় সাতটি আবিষ্কার",
+      "url": "https://www.bbc.com/bengali/articles/cm3vvkp770k2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T05:06:42.000Z"
+    },
+    {
+      "source": "বিবিসি বাংলা",
+      "title": "ড্রোন ব্যবহারের কারণে ইউক্রেনে স্টারলিংক সীমিত করেছিল স্পেসএক্স",
+      "url": "https://www.bbc.com/bengali/articles/cmqjj0d1vqrdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T03:46:40.000Z"
+    },
+    {
+      "source": "বিবিসি বাংলা",
+      "title": "পত্রিকা: 'হাসিনার ফেরা নিয়ে আ. লীগের দ্বিমুখী কৌশল; প্রথমে আকাশপথ, বিকল্প বেনাপোল'",
+      "url": "https://www.bbc.com/bengali/articles/cjp335yn3nnko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T03:16:02.000Z"
+    },
     {
       "source": "বিবিসি বাংলা",
       "title": "বাংকার-বালুর বস্তা: শেখ হাসিনার ঘোষণা ঘিরে সীমান্তে নেওয়া হয়েছে যেসব নিরাপত্তা ব্যবস্থা",
       "url": "https://www.bbc.com/bengali/articles/cmqxxr55lr1zo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-24T01:57:58.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "এবার শিক্ষাবর্ষ শুরুর আগেই\nনতুন বই পাচ্ছে শিক্ষার্থীরা",
-      "url": "https://www.prothomalo.com/education/1pfaw2qhqw",
-      "publishedAt": "2026-12-24T01:39:58.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "খেজুরের গুড় ও পদ্মার মাছ ছাড়াও আর কী কী পাওয়া যায় ঐতিহ্যবাহী বাঘার হাটে",
-      "url": "https://www.prothomalo.com/video/bangladesh/9dc6h7fgxp",
-      "publishedAt": "2026-12-24T01:30:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "আমার লোনটাও কি ডিলিট হবে?",
-      "url": "https://www.prothomalo.com/fun/0iv3rtqzm4",
-      "publishedAt": "2026-12-24T01:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "লাজ্জারো স্পালানজানি, নিজের শরীরকেই যিনি বানিয়েছিলেন পরীক্ষাগার",
-      "url": "https://www.bigganchinta.com/feature/zrnoccso38",
-      "publishedAt": "2026-12-24T01:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "‘অ্যাভেঞ্জার্স’, ‘ডুন ৩’–এর সঙ্গে নুহাশের সিনেমার টিজার, ঈদেই আসছে ‘মুভিং বাংলাদেশ’",
-      "url": "https://www.prothomalo.com/entertainment/dhallywood/5dmn1u6vvo",
-      "publishedAt": "2026-12-24T01:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "আজ টিভিতে যা দেখবেন (২৪ ডিসেম্বর ২০২৬)",
-      "url": "https://www.prothomalo.com/sports/kys6qnbki0",
-      "publishedAt": "2026-12-24T01:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "শীতে আলসেমি লাগে কেন, দূর করার উপায় কী",
-      "url": "https://www.kishoralo.com/feature/2o2yge1kpz",
-      "publishedAt": "2026-12-24T01:00:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "সবাইকে বাংলাদেশি পরিচয়ে ঐক্যবদ্ধ থাকার আহ্বান প্রধানমন্ত্রীর",
-      "url": "https://www.daily-bangladesh.com/national/546117",
-      "publishedAt": "2026-12-23T19:16:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "কিংয়ের পোস্টার ছেঁড়া নিয়ে শাহরুখকে মিঠুন: আমার ওপর ছেড়ে দে",
-      "url": "https://www.daily-bangladesh.com/entertainment/546116",
-      "publishedAt": "2026-12-23T19:05:00.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "বাংলা একাডেমির নতুন মহাপরিচালক ড. রাশেদুল হক মল্লিক",
-      "url": "https://www.channelionline.com/bangla-academy-gets-new-director-dr-rashedul/",
-      "publishedAt": "2026-12-23T18:35:40.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "কবি নজরুল ইনস্টিটিউটের নির্বাহী পরিচালক কনকচাঁপা",
-      "url": "https://www.channelionline.com/kazi-nazrul-institute-executive-director-konkachapa/",
-      "publishedAt": "2026-12-23T18:22:06.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "কচুরিপানায় চাপা পড়া সম্ভাবনার নাম নরসুন্দা",
-      "url": "https://www.daily-bangladesh.com/country/546115",
-      "publishedAt": "2026-12-23T18:15:00.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "‘ধুম ৪’ নিয়ে বড় খবর, চুক্তিবদ্ধ রণবীর কাপুর!",
-      "url": "https://www.channelionline.com/ranbir-kapoor-joins-dhoom-4/",
-      "publishedAt": "2026-12-23T17:40:12.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "ব্র্যাক ইউনিভার্সিটিতে বক্তব্য দিলেন প্রখ্যাত দার্শনিক আকিল বিলগ্রামি",
-      "url": "https://www.channelionline.com/renowned-philosopher-akeel-bilgrami-delivered-talk-brac-university/",
-      "publishedAt": "2026-12-23T17:28:56.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "সুপেয় পানির তীব্র সংকট পারিবারিক ও সামাজিক শান্তি বিঘ্নিত করছে",
-      "url": "https://www.daily-bangladesh.com/country/546114",
-      "publishedAt": "2026-12-23T17:27:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "নদী বেষ্টিত জেলায় নেই নৌ ফায়ার স্টেশন",
-      "url": "https://www.daily-bangladesh.com/country/546113",
-      "publishedAt": "2026-12-23T17:15:00.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "পদ্মা সেতুমুখী যান চলাচল বন্ধ, বিপাকে পাঁচ জেলার যাত্রী ও ব্যবসায়ীরা",
-      "url": "https://www.channelionline.com/padma-bridge-traffic-halted/",
-      "publishedAt": "2026-12-23T17:14:51.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "২৭ ডিসেম্বর দিল্লিতে ঘন কুয়াশা ও বৃষ্টির আশঙ্কা, বিঘ্নিত হতে পারে বিমান চলাচল",
-      "url": "https://www.channelionline.com/awami-league-89-leaders-booked-1-arrested/",
-      "publishedAt": "2026-12-23T17:14:09.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "মনে প্রাণে ক্লিন্ট ইস্টউড হতে চাইতাম",
-      "url": "https://www.channelionline.com/want-clint-eastwood/",
-      "publishedAt": "2026-12-23T17:11:38.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "রাজাপুরে বিএনপির ৬চেয়ারম্যান প্রার্থীর নাম ঘোষণা",
-      "url": "https://www.daily-bangladesh.com/country/546111",
-      "publishedAt": "2026-12-23T16:59:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "আ’লীগের নৈরাজ্যের প্রতিবাদে  ঝালকাঠি জেলা বিএনপির বিক্ষোভ",
-      "url": "https://www.daily-bangladesh.com/country/546110",
-      "publishedAt": "2026-12-23T16:51:00.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "শেখ হাসিনার ফেরার ইঙ্গিতে ভারত-বাংলাদেশের মধ্যে উত্তেজনা বাড়ছে",
-      "url": "https://www.bbc.com/bengali/articles/cmkggv81qx5do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T12:24:11.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "শেখ হাসিনার ফেরার ঘোষণায় আশা দেখছেন লীগের নেতাকর্মীরা, বাস্তবতা আসলে কী?",
-      "url": "https://www.bbc.com/bengali/articles/cmwyyex0zr24o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T05:32:02.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "ক্লিন্ট ইস্টউড, লাইফগার্ডের চাকরি থেকে যেভাবে হলিউডের কিংবদন্তি",
-      "url": "https://www.bbc.com/bengali/articles/c6399l3nv9jzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T03:41:12.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "হলিউডের 'বন্দুকবাজ' অভিনেতা-অস্কারজয়ী পরিচালক ক্লিন্ট ইস্টউড মারা গেছেন",
-      "url": "https://www.bbc.com/bengali/articles/cvlyyzew4klyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T02:54:27.000Z"
     }
   ],
   "feeds": [
@@ -168,7 +210,7 @@
     {
       "source": "Prothom Alo English",
       "ok": true,
-      "items": 0
+      "items": 7
     },
     {
       "source": "বিবিসি বাংলা",
