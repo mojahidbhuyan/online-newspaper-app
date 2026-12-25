@@ -1,120 +1,138 @@
 {
-  "fetchedAt": "2026-12-25T16:03:30.000Z",
-  "count": 30,
+  "fetchedAt": "2026-12-25T21:24:28.000Z",
+  "count": 28,
   "headlines": [
     {
       "source": "চ্যানেল আই",
-      "title": "শিশুদের চিকিৎসায় ভেডোলিজুম্যাব ওষুধের অনুমোদন দিল এফডিএ",
-      "url": "https://www.channelionline.com/vedolizumab-fda-pediatric-crohn-colitis-approval/",
-      "publishedAt": "2026-12-25T15:58:29.000Z"
+      "title": "বৈধ ভ্রমণ নথি ছাড়া শেখ হাসিনা দেশে ফিরতে পারবেন না: প্রেস মিনিস্টার",
+      "url": "https://www.channelionline.com/sheikh-hasilna-cant-return-without-valid-travel/",
+      "publishedAt": "2026-12-25T21:13:06.000Z"
     },
     {
       "source": "চ্যানেল আই",
-      "title": "চীনের জিয়াংনান বিশ্ববিদ্যালয়ের সঙ্গে বুটেক্সের সমঝোতা স্মারক স্বাক্ষর",
-      "url": "https://www.channelionline.com/butex-jiangan-university-sign-mou/",
-      "publishedAt": "2026-12-25T15:57:33.000Z"
+      "title": "পেরুতে ভূমিধসে নিহত বেড়ে ৭৪ জন",
+      "url": "https://www.channelionline.com/peru-landslide-death-toll-74/",
+      "publishedAt": "2026-12-25T21:06:30.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্রে রুশ কর্মীদের মৃত্যুর পেছনে কী",
+      "url": "https://www.prothomalo.com/bangladesh/j5jj3nhrq7",
+      "publishedAt": "2026-12-25T20:45:05.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "খুন করে বিছানায় স্ত্রীর পাশেই শুয়ে ছিলেন স্বামী",
+      "url": "https://www.prothomalo.com/world/usa/nsa7ywg7e0",
+      "publishedAt": "2026-12-25T20:38:27.000Z"
     },
     {
       "source": "চ্যানেল আই",
-      "title": "আমিরাতে ওষুধে শূন্য ভ্যাট, যেসব পণ্যে দিতে হবে ৫ শতাংশ",
-      "url": "https://www.channelionline.com/uae-pharmacy-medicine-zero-vat-rules/",
-      "publishedAt": "2026-12-25T15:57:14.000Z"
+      "title": "নাইজেরিয়ায় বড়দিনে পদদলিত হয়ে নিহত ১৯",
+      "url": "https://www.channelionline.com/nigeria-calabar-christmas-rice-crowd-crush/",
+      "publishedAt": "2026-12-25T20:17:36.000Z"
     },
     {
       "source": "চ্যানেল আই",
-      "title": "বিশ্বের ‘বর্ষসেরা স্বৈরাচার’ তালিকায় নরেন্দ্র মোদি",
-      "url": "https://www.channelionline.com/narendra-modi-named-worlds-worst-autocrat/",
-      "publishedAt": "2026-12-25T15:56:49.000Z"
+      "title": "এই মাঠ আমার, মনটা আজও ল্যাবের মাঠে",
+      "url": "https://www.channelionline.com/this-field-mine-yet-my-heart-remains-lab/",
+      "publishedAt": "2026-12-25T20:14:23.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "পশ্চিমবঙ্গের পর এবার মেঘালয়ের অবৈধ কয়লাখনিতে বিস্ফোরণ, নিহত ৫, এখনো আটকা অনেকে",
+      "url": "https://www.prothomalo.com/world/india/siqh8he0v4",
+      "publishedAt": "2026-12-25T19:37:26.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "আল-জাজিরার কার্যালয় বন্ধ করল পাকিস্তান",
+      "url": "https://www.prothomalo.com/world/pakistan/zpeujgv6w9",
+      "publishedAt": "2026-12-25T19:19:17.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "তাঁতীবাজারে দিনদুপুরে দোকানে ডাকাতি, ‘৫০০ ভরি সোনা’ লুট",
+      "url": "https://www.prothomalo.com/bangladesh/crime/pd5p6ce3va",
+      "publishedAt": "2026-12-25T19:14:27.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "রাজধানীতে ২৪ ঘণ্টায় কার্যক্রম নিষিদ্ধ আ.লীগ সংশ্লিষ্ট ৬০ জনসহ গ্রেপ্তার ৫৩৩, কেরানীগঞ্জে উদ্ধার আইইডি-ককটেল",
+      "url": "https://www.prothomalo.com/bangladesh/crime/mkrgb5vo8d",
+      "publishedAt": "2026-12-25T19:12:46.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "বিমানের টিকিট কেটেও ফিরলেন না আ.লীগ নেতারা",
+      "url": "https://www.prothomalo.com/bangladesh/bimaaner-ttikitt-ketteo-phirlen-naa-aa-liig-netaaraa",
+      "publishedAt": "2026-12-25T19:10:24.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "তিন ঘণ্টা আকাশে ঘুরে ঢাকায় ফ্লাইটের জরুরি অবতরণ",
+      "url": "https://www.daily-bangladesh.com/national/546278",
+      "publishedAt": "2026-12-25T18:57:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "মুকুট কেইনের মাথায়, মেসি-রোনালদোর অবস্থান কোথায়",
+      "url": "https://www.daily-bangladesh.com/sports/546277",
+      "publishedAt": "2026-12-25T18:43:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "মাহি কাঠগড়ায় কাঁদলেন: আমার অনাগত শিশু সার্ভাইভ করবে না",
+      "url": "https://www.daily-bangladesh.com/entertainment/546276",
+      "publishedAt": "2026-12-25T18:40:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "সালাহর পরিবার লাল-সবুজ পোশাকে, ফেসবুকে ক্রিসমাসের পোস্ট",
+      "url": "https://www.daily-bangladesh.com/sports/546275",
+      "publishedAt": "2026-12-25T18:17:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "চমক আরিয়ান খান: ১০০ কোটির দোরগোড়ায় শাহরুখের ‘কিং’",
+      "url": "https://www.daily-bangladesh.com/entertainment/546274",
+      "publishedAt": "2026-12-25T18:09:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "কোহলির বিশ্বরেকর্ড ভাঙাসহ শচীনের সঙ্গে ব্যাটিংয়ে বৈভবের ইচ্ছা",
+      "url": "https://www.daily-bangladesh.com/sports/546273",
+      "publishedAt": "2026-12-25T18:05:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "হয়নি ২৩ অনিয়মের সমাধান, তবু খুলল গৌরী খানের রেস্তোরাঁ",
+      "url": "https://www.daily-bangladesh.com/entertainment/546272",
+      "publishedAt": "2026-12-25T18:03:00.000Z"
     },
     {
       "source": "চ্যানেল আই",
-      "title": "ম্যানচেস্টার ইউনাইটেডের দলবদলে পচেত্তিনোর কড়া শর্ত",
-      "url": "https://www.channelionline.com/manchester-united-mauricio-pochettino-lead-sports/",
-      "publishedAt": "2026-12-25T15:54:38.000Z"
+      "title": "সি‌লে‌টের ম‌ঞ্চে ‘লীলাবতী’: শ্রেণিবৈষম্যের দেয়াল ভেঙে মানবপ্রেমের কাব্য",
+      "url": "https://www.channelionline.com/sylhet-stage-leelaboti/",
+      "publishedAt": "2026-12-25T17:58:11.000Z"
     },
     {
       "source": "চ্যানেল আই",
-      "title": "সফরের চার উইকেট, ওয়ালটনকে টানা দ্বিতীয় হার দেখিয়ে শুরু ব্লুস্টারের",
-      "url": "https://www.channelionline.com/blasters-start-second-straight-loss/",
-      "publishedAt": "2026-12-25T15:52:37.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "সিএসইর কমোডিটি এক্সচেঞ্জে\nলেনদেন হবে তিন পণ্য",
-      "url": "https://www.prothomalo.com/business/market/16frsn7txp",
-      "publishedAt": "2026-12-25T15:49:37.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "মৃত্যুদণ্ডের রায় মাথায় নিয়েই ২৮ ডিসেম্বর দেশে ফিরতে চান শেখ হাসিনা",
-      "url": "https://www.daily-bangladesh.com/bd-politics/546266",
-      "publishedAt": "2026-12-25T15:45:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "বিমানবন্দর ঘিরে বাড়তি সতর্কতা, ভারত থেকে আসা ফ্লাইটে বিশেষ নজর‍ ও অন্যান্য সংবাদ",
-      "url": "https://www.prothomalo.com/video/bangladesh/mxklf9ufs5",
-      "publishedAt": "2026-12-25T15:40:14.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "বন্ধু বিপ্লবের পোস্টে আমিনুলের গোল",
-      "url": "https://www.prothomalo.com/sports/football/jlh1xoepu6",
-      "publishedAt": "2026-12-25T15:39:19.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "ভোলায় বরিশাল বিভাগীয় সাংবাদিক পরিষদের সভাপতির মায়ের রুহের মাগফিরাত কামনায় দোয়া মোনাজাত",
-      "url": "https://www.daily-bangladesh.com/country/546264",
-      "publishedAt": "2026-12-25T15:34:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "শরীয়তপুরে ককটেল বিস্ফোরণে নিহত ১",
-      "url": "https://www.daily-bangladesh.com/country/546263",
-      "publishedAt": "2026-12-25T15:33:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "জাতিসংঘের ইতিহাসে প্রথম নারী অন্তর্বর্তী মহাসচিব ক্যাথরিন পোলার্ড",
-      "url": "https://www.daily-bangladesh.com/women/546262",
-      "publishedAt": "2026-12-25T15:27:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "লেকের ওপর উড়ন্ত সান্তা, চকলেট ছুড়ে মাতালেন দর্শকদের",
-      "url": "https://www.prothomalo.com/video/international/e3tr52ssmb",
-      "publishedAt": "2026-12-25T15:26:06.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "কার্যক্রম নিষিদ্ধ যুবলীগের নেতাকে ছিনিয়ে নিতে হামলা, ওসির মাথায় পাঁচ সেলাই",
-      "url": "https://www.prothomalo.com/bangladesh/district/yo4hc2mar5",
-      "publishedAt": "2026-12-25T15:24:48.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "দৌলতখানে তিন হাজার টাকার বিরোধে ব্যবসায়ী নিহত, অভিযুক্তদের গ্রেপ্তারের দাবিতে বিক্ষোভ",
-      "url": "https://www.daily-bangladesh.com/country/546261",
-      "publishedAt": "2026-12-25T15:23:00.000Z"
+      "title": "‘টনিক’ ও ‘চাঁদের পাহাড়’ মিলে দেবের নতুন ছবি",
+      "url": "https://www.channelionline.com/tonic-moons-mountain-debs-new-adventure-this-time/",
+      "publishedAt": "2026-12-25T17:46:06.000Z"
     },
     {
       "source": "চ্যানেল আই",
-      "title": "ওয়েলনেস খাতে অবদানের জন্য বিশ্বমঞ্চে স্বীকৃতি পেলেন ডা. ইরিন",
-      "url": "https://www.channelionline.com/dr-irin-recognized-globally-wellness-contribution/",
-      "publishedAt": "2026-12-25T15:22:41.000Z"
+      "title": "‘থ্রি ইডিয়টস’ মুক্তির ১৭ বছর, স্মৃতিতে ফিরলেন বোমান ইরানি",
+      "url": "https://www.channelionline.com/3-idiots-completes-17-years-boman-irani-delights/",
+      "publishedAt": "2026-12-25T17:38:05.000Z"
     },
     {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "প্রথম ধাপে ভোলার ২২ ইউপিতে ১ হাজার ৭৩০ প্রার্থীর মনোনয়নপত্র জমা",
-      "url": "https://www.daily-bangladesh.com/country/546260",
-      "publishedAt": "2026-12-25T15:16:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "বিমানবন্দরে আটকে দেওয়ার ঘটনায় মুখ খুললেন নুসরাত ফারিয়া",
-      "url": "https://www.prothomalo.com/video/entertainment/f8yfpy3mdx",
-      "publishedAt": "2026-12-25T15:13:10.000Z"
+      "source": "বিবিসি বাংলা",
+      "title": "শেখ হাসিনার বিমানে দেশে ফেরার পরিকল্পনা কেন বাতিল",
+      "url": "https://www.bbc.com/bengali/articles/cw5yy48m0jdgo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-25T16:05:52.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
@@ -123,34 +141,10 @@
       "publishedAt": "2026-12-25T15:04:11.000Z"
     },
     {
-      "source": "প্রথম আলো",
-      "title": "অবশেষে ব্যাংককে পৌঁছেছেন ফারিয়া, বললেন, ‘কাজ শেষে তাড়াতাড়ি ফিরব’",
-      "url": "https://www.prothomalo.com/entertainment/dhallywood/44lw9aq4sj",
-      "publishedAt": "2026-12-25T15:02:53.000Z"
-    },
-    {
       "source": "বিবিসি বাংলা",
       "title": "বেনাপোল দিয়ে শেখ হাসিনার ফেরার চেষ্টার নতুন আরেকটি তারিখ",
       "url": "https://www.bbc.com/bengali/articles/crz99gxkkydxo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-25T14:38:28.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "হরমুজ উপকূলে উচ্চ শিক্ষার আলো ছড়াচ্ছে ইরানের যে বিশ্ববিদ্যালয়",
-      "url": "https://www.daily-bangladesh.com/education/546259",
-      "publishedAt": "2026-12-25T14:32:00.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "Sheikh Selim, Selim Mahmud and Parash didn’t arrive despite booking air tickets",
-      "url": "https://en.prothomalo.com/bangladesh/politics/0utx7hp20e",
-      "publishedAt": "2026-12-25T12:47:50.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "Autistic Hamza’s wish fulfilled: Igloo reproduces and delivers Red Velvet ice cream",
-      "url": "https://en.prothomalo.com/bangladesh/2oo6s203fx",
-      "publishedAt": "2026-12-25T12:29:55.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
@@ -175,12 +169,6 @@
       "title": "'বৃষ্টির মতো গুলি আইসা পড়লো'- গোপালগঞ্জ ও মাদারীপুরে প্রাণঘাতী সংঘর্ষের দিন কী ঘটেছিল?",
       "url": "https://www.bbc.com/bengali/articles/cm200gjlplexo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-25T05:31:41.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "মধ্যপ্রাচ্যে তেল-গ্যাস উৎপাদন কয়েক বছরের জন্য বন্ধ করে দেওয়ার হুঁশিয়ারি কেন দিলো ইরান?",
-      "url": "https://www.bbc.com/bengali/articles/c52ee70791xjo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-25T03:48:39.000Z"
     }
   ],
   "feeds": [
@@ -192,7 +180,7 @@
     {
       "source": "Prothom Alo English",
       "ok": true,
-      "items": 2
+      "items": 0
     },
     {
       "source": "বিবিসি বাংলা",
