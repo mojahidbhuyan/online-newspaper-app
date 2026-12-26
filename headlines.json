@@ -1,12 +1,72 @@
 {
-  "fetchedAt": "2026-12-26T18:58:32.000Z",
-  "count": 32,
+  "fetchedAt": "2026-12-26T22:37:28.000Z",
+  "count": 26,
   "headlines": [
     {
+      "source": "প্রথম আলো",
+      "title": "হাটহাজারীতে নিষিদ্ধ ছাত্রলীগের মিছিল ঘিরে ছাত্রদলের সঙ্গে সংঘর্ষ, ককটেল বিস্ফোরণ ও গোলাগুলি",
+      "url": "https://www.prothomalo.com/bangladesh/district/cvsbkzuu7n",
+      "publishedAt": "2026-12-26T21:19:43.000Z"
+    },
+    {
       "source": "চ্যানেল আই",
-      "title": "গল্প-উপন্যাসে অমর রাবেয়া খাতুন",
+      "title": "জন্মদিনে ফিরে দেখা সালমান খানের সেরা ১০ সিনেমা",
+      "url": "https://www.channelionline.com/salman-khan-top-10-movies/",
+      "publishedAt": "2026-12-26T20:37:53.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "‘কিং’ নিয়ে চরম উত্তেজনা: শাহরুখের কাটা মাথার জন্য পুরস্কার ঘোষণা",
+      "url": "https://www.channelionline.com/shahrukh-king-movie-reward-announced/",
+      "publishedAt": "2026-12-26T20:17:05.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "রাজধানীতে পৃথক এলাকায় দুজনকে হত্যা",
+      "url": "https://www.prothomalo.com/bangladesh/crime/z4rmcuw9mh",
+      "publishedAt": "2026-12-26T19:48:14.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "প্রথম আলোর দগ্ধ ভবনে শিল্পের আলো,\nরেশ থেকে যাবে বহুদিন",
+      "url": "https://www.prothomalo.com/bangladesh/a88g14sp5z",
+      "publishedAt": "2026-12-26T19:44:12.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "বিভিন্ন জেলা থেকে নেতা–কর্মীরা জড়ো হচ্ছেন গোপালগঞ্জে, হামলায় অংশ নিচ্ছেন আশেপাশের জেলাতেও",
+      "url": "https://www.prothomalo.com/bangladesh/2isc9isysi",
+      "publishedAt": "2026-12-26T19:42:39.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "১৬ শিল্পীর শিল্পকর্ম নিয়ে শুরু ‘আর্ট ইন দ্য পার্ক’ প্রদর্শনী",
+      "url": "https://www.prothomalo.com/bangladesh/capital/emntagkvv2",
+      "publishedAt": "2026-12-26T19:41:45.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "‘কিং’ নিয়ে ধর্মীয় বিতর্ক, বিশেষ বার্তায় নিজের অবস্থান জানালেন শাহরুখ খান",
+      "url": "https://www.prothomalo.com/entertainment/bollywood/t65rg4m472",
+      "publishedAt": "2026-12-26T19:35:58.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "যাত্রাবাড়ীতে তরুণের মৃত্যু, গণপিটুনির অভিযোগ",
+      "url": "https://www.prothomalo.com/bangladesh/crime/6egpqh6bi7",
+      "publishedAt": "2026-12-26T19:14:08.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "প্রজন্ম থেকে প্রজন্মে রাবেয়া খাতুন",
       "url": "https://www.channelionline.com/rabea-khatun-generation/",
       "publishedAt": "2026-12-26T18:57:39.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "প্রধানমন্ত্রীর সঙ্গে কথোপকথন বিরোধীদলীয় নেতার",
+      "url": "https://www.daily-bangladesh.com/national/546380",
+      "publishedAt": "2026-12-26T18:45:00.000Z"
     },
     {
       "source": "চ্যানেল আই",
@@ -17,31 +77,25 @@
     {
       "source": "ডেইলি বাংলাদেশ",
       "title": "ধোনি সবার উপরে শাহরুখ-বচ্চনকে ছাড়িয়ে",
-      "url": "https://daily-bangladesh.com/sports/546379",
+      "url": "https://www.daily-bangladesh.com/sports/546379",
       "publishedAt": "2026-12-26T18:29:00.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
       "title": "দুই উদ্যোক্তা বললেন: আমাদের নিঃস্ব করেছে অনন্ত জলিল",
-      "url": "https://daily-bangladesh.com/entertainment/546378",
+      "url": "https://www.daily-bangladesh.com/entertainment/546378",
       "publishedAt": "2026-12-26T18:23:00.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
       "title": "প্রতিমন্ত্রীর উদযাপন বন্ধুর জালে বল জড়িয়ে",
-      "url": "https://daily-bangladesh.com/sports/546377",
+      "url": "https://www.daily-bangladesh.com/sports/546377",
       "publishedAt": "2026-12-26T18:19:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "শেষ পাঁচ মাস না খেলেও ওয়ানডেতে বছরের সর্বোচ্চ উইকেটশিকারী নাহিদ রানা",
-      "url": "https://www.prothomalo.com/sports/cricket/ndk8wsck0o",
-      "publishedAt": "2026-12-26T18:16:30.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
       "title": "অনিল কাপুরের জন্মদিনে সোনম কাপুরের আলোচনা",
-      "url": "https://daily-bangladesh.com/entertainment/546376",
+      "url": "https://www.daily-bangladesh.com/entertainment/546376",
       "publishedAt": "2026-12-26T18:15:00.000Z"
     },
     {
@@ -51,46 +105,16 @@
       "publishedAt": "2026-12-26T18:14:50.000Z"
     },
     {
-      "source": "প্রথম আলো",
-      "title": "কুয়েতের মার্কিন ঘাঁটিতে ইরাকের সশস্ত্র গোষ্ঠীর হামলা",
-      "url": "https://www.prothomalo.com/world/middle-east/otz9uqds0r",
-      "publishedAt": "2026-12-26T18:12:03.000Z"
-    },
-    {
       "source": "ডেইলি বাংলাদেশ",
       "title": "বাভুমার সাহসী প্রতিরোধ বিপর্যয়ের মুখে",
-      "url": "https://daily-bangladesh.com/sports/546375",
+      "url": "https://www.daily-bangladesh.com/sports/546375",
       "publishedAt": "2026-12-26T18:11:00.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
       "title": "আসামের নবনীতা শাহরুখ খানের ‘কিং’ সিনেমার দৃশ্যে",
-      "url": "https://daily-bangladesh.com/entertainment/546374",
+      "url": "https://www.daily-bangladesh.com/entertainment/546374",
       "publishedAt": "2026-12-26T18:04:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "বেনাপোলসহ সীমান্তে সক্রিয় থাকবে জামায়াত, তবে বিএনপির সঙ্গে নয়",
-      "url": "https://www.prothomalo.com/politics/psqa8jvltz",
-      "publishedAt": "2026-12-26T18:02:38.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "‘অনেক কষ্টের মধ্য দিয়ে যাচ্ছি, তবু আমরা এখানে আছি, শক্তভাবেই আছি’",
-      "url": "https://www.prothomalo.com/world/middle-east/zer9xzeqp9",
-      "publishedAt": "2026-12-26T17:57:17.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "জগন্নাথ বিশ্ববিদ্যালয়ের দ্বিতীয় ফটকের সামনে পরপর দুই ককটেল বিস্ফোরণ",
-      "url": "https://www.prothomalo.com/bangladesh/capital/qtcmrhj03p",
-      "publishedAt": "2026-12-26T17:54:40.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "অপসারণের দাবি জানান হেফাজত আমির, ছয় ঘণ্টা পর ক্ষমা চেয়ে সংসদ সদস্যের পোস্ট",
-      "url": "https://www.prothomalo.com/bangladesh/district/ubplww5pez",
-      "publishedAt": "2026-12-26T17:52:07.000Z"
     },
     {
       "source": "চ্যানেল আই",
@@ -99,40 +123,10 @@
       "publishedAt": "2026-12-26T17:51:32.000Z"
     },
     {
-      "source": "প্রথম আলো",
-      "title": "উঠানে মা–সন্তানের লাশ, স্ত্রী ও অন্য তিন সন্তান হাসপাতালে",
-      "url": "https://www.prothomalo.com/bangladesh/district/g38rhu6rtz",
-      "publishedAt": "2026-12-26T17:51:03.000Z"
-    },
-    {
       "source": "চ্যানেল আই",
       "title": "‘শাহরুখ খান মুর্দাবাদ’ স্লোগান দিয়ে হলে ঢুকেন বিক্ষোভকারীরা",
       "url": "https://www.channelionline.com/protesters-enter-hall-shahrukh-khan-murdabad/",
       "publishedAt": "2026-12-26T17:30:58.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "ধাতব পিনে ধাক্কা খেয়েও মাঠে ফিরলেন রুট",
-      "url": "https://www.channelionline.com/joe-root-england-lead-sports/",
-      "publishedAt": "2026-12-26T17:29:49.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "Sabotage in 8 districts: Buses, cars and ferry set on fire, roads blocked",
-      "url": "https://en.prothomalo.com/bangladesh/local-news/7253brtppe",
-      "publishedAt": "2026-12-26T17:12:22.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "সেঞ্চুরিয়নে বোলিং দাপট ইংল্যান্ডের, প্রথমদিনে এগিয়ে",
-      "url": "https://www.channelionline.com/south-africa-england-temba-bavuma-lead-sports/",
-      "publishedAt": "2026-12-26T17:10:26.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "Alia Bhatt’s Christmas look: Red dress, quirky headband and family moments",
-      "url": "https://en.prothomalo.com/lifestyle/fashion/i0uu8dtm37",
-      "publishedAt": "2026-12-26T16:25:41.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
@@ -141,40 +135,10 @@
       "publishedAt": "2026-12-26T16:25:17.000Z"
     },
     {
-      "source": "Prothom Alo English",
-      "title": "‘All forces will move into action’, home minister says after emergency meeting",
-      "url": "https://en.prothomalo.com/bangladesh/jz7tkeclsf",
-      "publishedAt": "2026-12-26T15:59:05.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "শেখ হাসিনা এখন কোথায়, জানালেন জুলকারনাইন সায়ের",
-      "url": "https://daily-bangladesh.com/bd-politics/546372",
-      "publishedAt": "2026-12-26T15:45:00.000Z"
-    },
-    {
       "source": "বিবিসি বাংলা",
       "title": "রাজনৈতিক অস্থিরতা-সংঘাতের দিকে এগোচ্ছে বাংলাদেশ?",
       "url": "https://www.bbc.com/bengali/articles/cm62270lx5gjo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-26T15:39:22.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "Cinema revival: 2026 was box office's best year of the decade",
-      "url": "https://en.prothomalo.com/entertainment/movies/dwwlrsv1md",
-      "publishedAt": "2026-12-26T15:36:16.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "Their sentences are over, yet 532 Bangladeshis remain behind bars in West Bengal",
-      "url": "https://en.prothomalo.com/international/india/1sfwiqlpoz",
-      "publishedAt": "2026-12-26T15:17:19.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "Tight security at Shahjalal Airport, police, SRB and SWAT deployed",
-      "url": "https://en.prothomalo.com/bangladesh/l1kfbozmlq",
-      "publishedAt": "2026-12-26T13:18:56.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
@@ -204,7 +168,7 @@
     {
       "source": "Prothom Alo English",
       "ok": true,
-      "items": 6
+      "items": 0
     },
     {
       "source": "বিবিসি বাংলা",
