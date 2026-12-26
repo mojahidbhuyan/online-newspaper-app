@@ -1,138 +1,198 @@
 {
-  "fetchedAt": "2026-12-26T01:26:10.000Z",
-  "count": 28,
+  "fetchedAt": "2026-12-26T07:29:33.000Z",
+  "count": 35,
   "headlines": [
     {
-      "source": "প্রথম আলো",
-      "title": "শীতে ত্বকের যত্নে কোলাজেন: খাবারের তালিকায় রাখুন যে ৬ উপাদান",
-      "url": "https://www.haal.fashion/lifestyle/well-being/3nu4ku1czo",
-      "publishedAt": "2026-12-26T01:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "ফিরে দেখা ২০২৬",
-      "url": "https://www.kishoralo.com/feature/ljz1yqqw23",
-      "publishedAt": "2026-12-26T01:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "ঘাম কী বলে আপনার শরীর সম্পর্কে",
-      "url": "https://www.bigganchinta.com/technology/nhj3huadja",
-      "publishedAt": "2026-12-26T01:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "বেঁধে রাখা অমিতাভ-জিতেন্দ্রকে উদ্ধার করেছিলেন হেমা, বদলে গিয়েছিল চিত্রনাট্য",
-      "url": "https://www.prothomalo.com/entertainment/bollywood/ntvjp2whpv",
-      "publishedAt": "2026-12-26T01:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "বাসাভাড়া বাড়ার গোপন উপকারিতা!",
-      "url": "https://www.prothomalo.com/fun/2ttozoj76d",
-      "publishedAt": "2026-12-26T01:00:00.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "শেখ হাসিনার জন্য বিশেষ কারাগার প্রস্তুতের তথ্য নেই: কারা কর্তৃপক্ষ",
-      "url": "https://www.channelionline.com/sheikh-hasilna-special-jail-preparation-denied/",
-      "publishedAt": "2026-12-26T00:09:29.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "ঘানায় বাস ও দুই ট্রাকের সংঘর্ষে শিশুসহ নিহত  ১০",
-      "url": "https://www.channelionline.com/ghana-bus-truck-collision-kills-10-including/",
-      "publishedAt": "2026-12-25T23:58:08.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "ইকুয়েডরে বন্যা ও ভূমিধসে ৮ জনের মৃত্যু",
-      "url": "https://www.channelionline.com/ecuador-8-killed-flood-landslide/",
-      "publishedAt": "2026-12-25T23:55:16.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "কঠোর অবস্থানে সরকার, \nসীমান্তে বাড়তি নজরদারি",
-      "url": "https://www.prothomalo.com/bangladesh/excptxy1b2",
-      "publishedAt": "2026-12-25T22:03:57.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "ইআরএফের সভাপতি রাশিদুল, সাধারণ সম্পাদক মিজানুর",
-      "url": "https://www.channelionline.com/irf-president-rashidul-secretary-mizanur/",
-      "publishedAt": "2026-12-25T22:01:34.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "তারেক রহমানের ঐতিহাসিক স্বদেশ প্রত্যাবর্তন দিবস আজ",
-      "url": "https://www.channelionline.com/tareq-rahman-historic-return-day-today/",
-      "publishedAt": "2026-12-25T21:52:02.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "কারাগারের ফটকে ককটেল বিস্ফোরণ, ছাত্রদলের হাতে আটক যুবক",
-      "url": "https://www.channelionline.com/cocaine-explosion-prison-gate/",
-      "publishedAt": "2026-12-25T21:43:52.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "বৈধ ভ্রমণ নথি ছাড়া শেখ হাসিনা দেশে ফিরতে পারবেন না: প্রেস মিনিস্টার",
-      "url": "https://www.channelionline.com/sheikh-hasilna-cant-return-without-valid-travel/",
-      "publishedAt": "2026-12-25T21:13:06.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "খুন করে বিছানায় স্ত্রীর পাশেই শুয়ে ছিলেন স্বামী",
-      "url": "https://www.prothomalo.com/world/usa/nsa7ywg7e0",
-      "publishedAt": "2026-12-25T20:38:27.000Z"
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "দেশে ফিরতে দিল্লির আশ্রয় নেওয়ার প্রয়োজন নেই: রাষ্ট্রদূত মুশফিকুল",
+      "url": "https://www.daily-bangladesh.com/bd-politics/546327",
+      "publishedAt": "2026-12-26T07:24:00.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
-      "title": "তিন ঘণ্টা আকাশে ঘুরে ঢাকায় ফ্লাইটের জরুরি অবতরণ",
-      "url": "https://daily-bangladesh.com/national/546278",
-      "publishedAt": "2026-12-25T18:57:00.000Z"
+      "title": "মানুষ সচেতন হলেও পলিথিন-প্লাস্টিক ব্যবহার কেন ছাড়তে পারছে না?",
+      "url": "https://www.daily-bangladesh.com/agriculture/546326",
+      "publishedAt": "2026-12-26T07:21:00.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
-      "title": "মুকুট কেইনের মাথায়, মেসি-রোনালদোর অবস্থান কোথায়",
-      "url": "https://daily-bangladesh.com/sports/546277",
-      "publishedAt": "2026-12-25T18:43:00.000Z"
+      "title": "২০২৭ সালে ২ লাখ ৮৬ হাজার সেনা নিয়োগের আদেশ পুতিনের",
+      "url": "https://www.daily-bangladesh.com/international/546325",
+      "publishedAt": "2026-12-26T07:19:00.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
-      "title": "মাহি কাঠগড়ায় কাঁদলেন: আমার অনাগত শিশু সার্ভাইভ করবে না",
-      "url": "https://daily-bangladesh.com/entertainment/546276",
-      "publishedAt": "2026-12-25T18:40:00.000Z"
+      "title": "বাবার কাঁধে বসা শৈশবের ছবি প্রকাশ স্কট ইস্টউডের",
+      "url": "https://www.daily-bangladesh.com/entertainment/546324",
+      "publishedAt": "2026-12-26T07:15:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "কঠোর অবস্থানে সরকার, সীমান্তে বাড়তি নজরদারি",
+      "url": "https://www.prothomalo.com/video/bangladesh/1xd7ckdda5",
+      "publishedAt": "2026-12-26T07:13:19.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Messi is now more of a businessman than a footballer",
+      "url": "https://en.prothomalo.com/sports/football/bn7ht01zxp",
+      "publishedAt": "2026-12-26T07:12:24.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
-      "title": "সালাহর পরিবার লাল-সবুজ পোশাকে, ফেসবুকে ক্রিসমাসের পোস্ট",
-      "url": "https://daily-bangladesh.com/sports/546275",
-      "publishedAt": "2026-12-25T18:17:00.000Z"
+      "title": "চার্লি চ্যাপলিন, বেদনার ভায়োলিন",
+      "url": "https://www.daily-bangladesh.com/kids/546323",
+      "publishedAt": "2026-12-26T07:12:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "বাংলাদেশের ওপর কীভাবে নিয়ন্ত্রণ হারাল ভারত",
+      "url": "https://www.prothomalo.com/world/india/hm0hm6lfm7",
+      "publishedAt": "2026-12-26T07:11:28.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "চলচ্চিত্র নির্মাতা মোরশেদুল ইসলাম আটক",
+      "url": "https://www.prothomalo.com/bangladesh/capital/clccitr-nirmaataa-morshedul-islaam-aattk",
+      "publishedAt": "2026-12-26T07:11:08.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
-      "title": "চমক আরিয়ান খান: ১০০ কোটির দোরগোড়ায় শাহরুখের ‘কিং’",
-      "url": "https://daily-bangladesh.com/entertainment/546274",
-      "publishedAt": "2026-12-25T18:09:00.000Z"
+      "title": "শহীদ মিনারে আ স ম আবদুর রবের মরদেহে সর্বস্তরের মানুষের শ্রদ্ধা",
+      "url": "https://www.daily-bangladesh.com/national/546322",
+      "publishedAt": "2026-12-26T07:04:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "ভাঙ্গায় গ্রামে গ্রামে দেশীয় অস্ত্র নিয়ে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের মহড়া, ককটেল বিস্ফোরণ–ভাঙচুর–আগুন",
+      "url": "https://www.prothomalo.com/bangladesh/district/fgfx18czn2",
+      "publishedAt": "2026-12-26T07:00:20.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
-      "title": "কোহলির বিশ্বরেকর্ড ভাঙাসহ শচীনের সঙ্গে ব্যাটিংয়ে বৈভবের ইচ্ছা",
-      "url": "https://daily-bangladesh.com/sports/546273",
-      "publishedAt": "2026-12-25T18:05:00.000Z"
+      "title": "অবশেষে ব্যাংককে পৌঁছালেন নুসরাত ফারিয়া",
+      "url": "https://www.daily-bangladesh.com/entertainment/546321",
+      "publishedAt": "2026-12-26T06:58:00.000Z"
     },
     {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "হয়নি ২৩ অনিয়মের সমাধান, তবু খুলল গৌরী খানের রেস্তোরাঁ",
-      "url": "https://daily-bangladesh.com/entertainment/546272",
-      "publishedAt": "2026-12-25T18:03:00.000Z"
+      "source": "প্রথম আলো",
+      "title": "পিঠার রাজা চিতই",
+      "url": "https://www.kishoralo.com/kobita/iubt2zneg0",
+      "publishedAt": "2026-12-26T06:56:45.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "ক্রীড়াঙ্গনকে রাজনৈতিক কূটকৌশল থেকে মুক্ত রাখতে হবে: প্রধানমন্ত্রী",
+      "url": "https://www.channelionline.com/govt-keep-sports-free-politics/",
+      "publishedAt": "2026-12-26T06:53:41.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "হংকংয়ে ফ্লুতে শিশুর মস্তিষ্কে জটিলতা, বাড়ছে উদ্বেগ",
+      "url": "https://www.channelionline.com/hong-kong-child-flu-health-warning/",
+      "publishedAt": "2026-12-26T06:44:54.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "৩১ ক্রীড়াবিদ ও সংগঠক পেলেন জাতীয় ক্রীড়া পুরস্কার",
+      "url": "https://www.prothomalo.com/sports/k8uhmyfg6f",
+      "publishedAt": "2026-12-26T06:44:32.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "আলিবাবার নতুন এআই মডেলে একবারেই ১০ মিনিটের গান তৈরি",
+      "url": "https://www.channelionline.com/alibaba-happyshrimp-music-model-launch/",
+      "publishedAt": "2026-12-26T06:44:31.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "বুড়িমারী সীমান্তে ভারতীয় নাগরিকের ফেলে যাওয়া ড্রোন উদ্ধার",
+      "url": "https://www.channelionline.com/indian-drone-recovered-burimari-border/",
+      "publishedAt": "2026-12-26T06:42:25.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "ব্রাজিলে বৃদ্ধাশ্রমে অগ্নিকাণ্ডে অন্তত ১৪ জনের মৃত্যু",
+      "url": "https://www.channelionline.com/brazil-porto-belo-care-home-fire/",
+      "publishedAt": "2026-12-26T06:41:53.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "বড়দিনে লন্ডনের হ্রদে শতাধিক সাঁতারু",
+      "url": "https://www.channelionline.com/london-peter-pan-cup-christmas-swim/",
+      "publishedAt": "2026-12-26T06:41:33.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "মহাকাশে জেমস ওয়েবের পাঁচ বছর, বদলেছে মহাবিশ্ব দেখার ধারণা",
+      "url": "https://www.channelionline.com/james-webb-space-telescope-five-years/",
+      "publishedAt": "2026-12-26T06:40:34.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Bangladesh tops Asia in non-performing loan rates",
+      "url": "https://en.prothomalo.com/business/local/1pg8xfb7ye",
+      "publishedAt": "2026-12-26T06:34:35.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Ex-Somoy TV chairman Morshedul Islam handed over to police by Chhatra Dal-Jubo Dal",
+      "url": "https://en.prothomalo.com/bangladesh/city/yi8qmshad6",
+      "publishedAt": "2026-12-26T06:31:10.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "50th BCS: How Physician Sabbir succeeded in BCS while working night shifts and preparing during day",
+      "url": "https://en.prothomalo.com/youth/employment/qb0runb9dz",
+      "publishedAt": "2026-12-26T06:30:33.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "অস্ট্রেলিয়ায় বক্সিং ডে টেস্ট খেলবে বাংলাদেশ",
+      "url": "https://www.prothomalo.com/sports/cricket/5r1iicjaun",
+      "publishedAt": "2026-12-26T06:16:07.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "12 Bangladeshis return from India through Benapole border",
+      "url": "https://en.prothomalo.com/business/local/phn03mzxhp",
+      "publishedAt": "2026-12-26T06:13:13.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
-      "title": "শেখ হাসিনার বিমানে দেশে ফেরার পরিকল্পনা কেন বাতিল",
-      "url": "https://www.bbc.com/bengali/articles/cw5yy48m0jdgo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-25T16:05:52.000Z"
+      "title": "কেএনএফ এর হাতে জিম্মি তিন জনের মুক্তি মেলেনি তিন সপ্তাহেও",
+      "url": "https://www.bbc.com/bengali/articles/c9p88n1342zlo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T05:26:49.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Govt plans CCTV expansion, cyber overhaul, drug-testing labs in all districts",
+      "url": "https://en.prothomalo.com/bangladesh/qh3g6gpfw4",
+      "publishedAt": "2026-12-26T04:53:11.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Pakistan shuts Al Jazeera office over militant attack coverage; network slams ban as 'serious escalation'",
+      "url": "https://en.prothomalo.com/international/3pnah2z18e",
+      "publishedAt": "2026-12-26T04:51:18.000Z"
+    },
+    {
+      "source": "বিবিসি বাংলা",
+      "title": "এআই চিপ নিয়ে চীন কেন যুক্তরাষ্ট্রের ওপর ক্ষুদ্ধ?",
+      "url": "https://www.bbc.com/bengali/articles/cwddd63p9v0ro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T03:34:16.000Z"
+    },
+    {
+      "source": "বিবিসি বাংলা",
+      "title": "পত্রিকা: 'শেখ হাসিনা দেশে ফেরার সিদ্ধান্ত নেবেন কলকাতায়!'",
+      "url": "https://www.bbc.com/bengali/articles/cmn44xlw3wpdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T03:05:57.000Z"
+    },
+    {
+      "source": "বিবিসি বাংলা",
+      "title": "শেখ হাসিনার ফেরার ঘোষণা ঘিরে সহিংসতা ও বলপ্রয়োগে কার লাভ, কার ক্ষতি?",
+      "url": "https://www.bbc.com/bengali/articles/cqn88gj1p2e3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T01:49:16.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
@@ -148,27 +208,9 @@
     },
     {
       "source": "বিবিসি বাংলা",
-      "title": "নদীয়ায় স্কুলভ্যান দুর্ঘটনায় গ্রেফতার ট্রাকচালক রুবেল শেখ 'এনকাউন্টারে' নিহত",
-      "url": "https://www.bbc.com/bengali/articles/c3wyy5058e00o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-25T11:05:44.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
       "title": "শেখ হাসিনার দেশে ফেরার চেষ্টায় দিল্লি কী করে, সেদিকেই ঢাকার নজর",
       "url": "https://www.bbc.com/bengali/articles/c6gmmv3zn80do?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-25T09:41:34.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "'এগুলো যে তার শেষ ছবি তা জানাটা ছিল মর্মস্পর্শী': মেরিলিন মনরোর অন্তরঙ্গ শেষ আলোকচিত্রগুলো",
-      "url": "https://www.bbc.com/bengali/articles/ckpqqdq4y3nno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-25T09:18:27.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "'বৃষ্টির মতো গুলি আইসা পড়লো'- গোপালগঞ্জ ও মাদারীপুরে প্রাণঘাতী সংঘর্ষের দিন কী ঘটেছিল?",
-      "url": "https://www.bbc.com/bengali/articles/cm200gjlplexo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-25T05:31:41.000Z"
     }
   ],
   "feeds": [
@@ -180,7 +222,7 @@
     {
       "source": "Prothom Alo English",
       "ok": true,
-      "items": 0
+      "items": 7
     },
     {
       "source": "বিবিসি বাংলা",
