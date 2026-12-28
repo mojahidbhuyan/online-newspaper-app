@@ -1,132 +1,186 @@
 {
-  "fetchedAt": "2026-12-28T00:23:20.000Z",
-  "count": 27,
+  "fetchedAt": "2026-12-28T07:05:36.000Z",
+  "count": 32,
   "headlines": [
     {
-      "source": "প্রথম আলো",
-      "title": "আয়কর ও ভ্যাট দিয়েছি, রমজানে কি আবার জাকাত দিতে হবে",
-      "url": "https://www.prothomalo.com/religion/islam/jwqvbuat4r",
-      "publishedAt": "2026-12-27T22:30:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "কালনা সেতুতেই হাসিনার সমর্থকদের ঠেকাতে সর্বোচ্চ প্রস্তুতি",
-      "url": "https://www.prothomalo.com/politics/zz7ab7ksjj",
-      "publishedAt": "2026-12-27T21:47:29.000Z"
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "পুলিশের ওপর হামলা বরদাশত করা হবে না: আইজিপি",
+      "url": "https://daily-bangladesh.com/national/546526",
+      "publishedAt": "2026-12-28T06:55:00.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "নাশকতা প্রতিরোধে রাজধানীতে পুলিশের দুই শর বেশি চেকপোস্ট",
-      "url": "https://www.prothomalo.com/bangladesh/capital/w06r9d5hds",
-      "publishedAt": "2026-12-27T21:35:40.000Z"
+      "title": "পেট্রাপোলে পৌঁছেছেন মানবতাবিরোধী অপরাধে মৃত্যুদণ্ডপ্রাপ্ত শেখ হাসিনা",
+      "url": "https://www.prothomalo.com/video/bangladesh/xe9dve8xvo",
+      "publishedAt": "2026-12-28T06:54:57.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "শেখ হাসিনাকে হত্যার ষড়যন্ত্রের অভিযোগে পশ্চিমবঙ্গে অস্ত্রসহ গ্রেপ্তার ৩",
+      "url": "https://www.channelionline.com/sheikh-hasilna-murder-plot-3-arrested/",
+      "publishedAt": "2026-12-28T06:51:01.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "জননিরাপত্তায় পুলিশকে সর্বোচ্চ সতর্ক থাকার নির্দেশ",
+      "url": "https://daily-bangladesh.com/national/546524",
+      "publishedAt": "2026-12-28T06:49:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "যমুনার চরে নতুন পাখির সন্ধান",
+      "url": "https://daily-bangladesh.com/country/546523",
+      "publishedAt": "2026-12-28T06:48:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "ফটিকছড়িতে থানা, বিএনপির কার্যালয় ও ভাড়া বাসায় আগুন",
+      "url": "https://daily-bangladesh.com/country/546522",
+      "publishedAt": "2026-12-28T06:48:00.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "দরিদ্র মানুষেরা ভাত খান ধনীদের কাছাকাছি, বড় ঘাটতি মাছ, মাংস ও ফলে",
-      "url": "https://www.prothomalo.com/bangladesh/lrkw2qby3h",
-      "publishedAt": "2026-12-27T21:33:24.000Z"
+      "title": "বেনাপোলে বিএনপির সমাবেশ, সতর্ক অবস্থায় আইনশৃঙ্খলা বাহিনী",
+      "url": "https://www.prothomalo.com/video/bangladesh/d7u8kc6nb6",
+      "publishedAt": "2026-12-28T06:47:26.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "সুইচ অফ না করে গিজার ব্যবহার করবেন না",
+      "url": "https://daily-bangladesh.com/lifestyle/546521",
+      "publishedAt": "2026-12-28T06:46:00.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "বেগম খালেদা জিয়া: বাংলাদেশের রাজনীতিতে এক দীর্ঘ অধ্যায়",
+      "url": "https://www.channelionline.com/khaleda-zia-long-chapter-bangladesh-politics/",
+      "publishedAt": "2026-12-28T06:44:50.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "সর্বদলীয় বৈঠকে রাজনৈতিক দলগুলোর নেতারা, সিদ্ধান্তের অপেক্ষা",
+      "url": "https://daily-bangladesh.com/national/546520",
+      "publishedAt": "2026-12-28T06:42:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "বেনাপোল বন্দরের দিকে শেখ হাসিনা",
+      "url": "https://daily-bangladesh.com/national/546519",
+      "publishedAt": "2026-12-28T06:39:00.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের ফরিদপুরের এক নেতাকে পুলিশে দিল জগন্নাথ বিশ্ববিদ্যালয় ছাত্রদল",
-      "url": "https://www.prothomalo.com/bangladesh/nds3043apy",
-      "publishedAt": "2026-12-27T21:18:32.000Z"
+      "title": "বদলে গেল বিসিএসের একটি ক্যাডারের নাম",
+      "url": "https://www.prothomalo.com/chakri/chakri-news/hxw5qdrxuw",
+      "publishedAt": "2026-12-28T06:37:03.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "সাতক্ষীরার স্থল বন্দরে ট্রাক রেখে চলাচল বন্ধ, বিজিবির কঠোর নজরদারি",
+      "url": "https://www.channelionline.com/satkhira-bhomra-land-port-blocked-tree-trunks/",
+      "publishedAt": "2026-12-28T06:35:15.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "আওয়ামী লীগের বিচার নিশ্চিতের দাবিতে শাহবাগ থেকে মশালমিছিল",
-      "url": "https://www.prothomalo.com/bangladesh/mqpwaqz58e",
-      "publishedAt": "2026-12-27T20:57:12.000Z"
+      "title": "শেখ হাসিনার দেশে ফেরার ঘোষণা: সবাইকে রাস্তায় নামার আহ্বান হেফাজত আমিরের",
+      "url": "https://www.prothomalo.com/politics/azvd5fmgzs",
+      "publishedAt": "2026-12-28T06:31:20.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "ঢাবিতে নাশকতার পরিকল্পনার অভিযোগে দুজনকে ধরে পুলিশে দিল ছাত্রদল",
-      "url": "https://www.prothomalo.com/bangladesh/capital/ql7y59ke95",
-      "publishedAt": "2026-12-27T20:43:47.000Z"
+      "title": "‘অনেকে বলছিলেন পালিয়ে থাকো’",
+      "url": "https://www.prothomalo.com/entertainment/tv/lnr47nllq9",
+      "publishedAt": "2026-12-28T06:30:00.000Z"
     },
     {
       "source": "চ্যানেল আই",
-      "title": "সর্বদলীয় বৈঠক ডেকেছেন প্রধানমন্ত্রী তারেক রহমান",
-      "url": "https://www.channelionline.com/prime-minister-calls-all-party-meeting-tarek/",
-      "publishedAt": "2026-12-27T19:28:54.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "রেকর্ডবুকে ঝড়: সূর্যবংশীর ৩ বিশ্ব রেকর্ড",
-      "url": "https://daily-bangladesh.com/sports/546481",
-      "publishedAt": "2026-12-27T19:06:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "বান্নাহ-সানিয়ার ১৩ বছরের সংসার ভাঙল",
-      "url": "https://daily-bangladesh.com/entertainment/546480",
-      "publishedAt": "2026-12-27T18:59:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "সেনাবাহিনী মোতায়েনের সিদ্ধান্ত যশোরে",
-      "url": "https://daily-bangladesh.com/national/546479",
-      "publishedAt": "2026-12-27T18:52:00.000Z"
+      "title": "মানিকগঞ্জে উপজেলা চেয়ারম্যানের বাসভবন ও গ্যারেজে দুর্বৃত্তদের আগুন",
+      "url": "https://www.channelionline.com/manikganj-upazila-chairman-house-garage-set-fire/",
+      "publishedAt": "2026-12-28T06:25:44.000Z"
     },
     {
       "source": "চ্যানেল আই",
-      "title": "যশোরে সেনা মোতায়েন চেয়ে স্বরাষ্ট্র মন্ত্রণালয়ের চিঠি, মাঠে সেনাসদস্য",
-      "url": "https://www.channelionline.com/jashore-deploys-army-control-law-order-situation/",
-      "publishedAt": "2026-12-27T18:51:52.000Z"
+      "title": "আড়াই বছর পর প্রথমবার গণমাধ্যমের সামনে শেখ হাসিনা",
+      "url": "https://www.channelionline.com/sheikh-hasilna-appears-after-one-half-years/",
+      "publishedAt": "2026-12-28T06:22:41.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "বিআইআইএসএসে ইন্টার্ন নেওয়া হবে, মাসিক ভাতা ১০ হাজার",
+      "url": "https://www.prothomalo.com/chakri/employment/899ou0tvds",
+      "publishedAt": "2026-12-28T06:21:52.000Z"
     },
     {
       "source": "চ্যানেল আই",
-      "title": "যশোরে গুলি ও বোমা হামলায় আহত ৩, জুলাই স্মৃতিস্তম্ভে আগুন",
-      "url": "https://www.channelionline.com/jashore-3-injured-shooting-bomb-attack/",
-      "publishedAt": "2026-12-27T18:22:54.000Z"
+      "title": "নাশকতা ঠেকাতে বিএনপির পাড়া-মহল্লায় পাহারা, নিরাপত্তা জোরদার পুলিশের",
+      "url": "https://www.channelionline.com/bnps-neighborhood-vigilance-tightened-security/",
+      "publishedAt": "2026-12-28T06:20:49.000Z"
     },
     {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "সিটির মাঠে ফের হোঁচট, চারেই আটকে লিভারপুল",
-      "url": "https://daily-bangladesh.com/sports/546478",
-      "publishedAt": "2026-12-27T18:22:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "শাড়িকাণ্ড: তানজিন তিশার জামিন বাতিল, গ্রেপ্তারি পরোয়ানা",
-      "url": "https://daily-bangladesh.com/entertainment/546477",
-      "publishedAt": "2026-12-27T18:19:00.000Z"
+      "source": "Prothom Alo English",
+      "title": "Security tightened in Jashore city after violence, army patrols key intersections",
+      "url": "https://en.prothomalo.com/bangladesh/an7hhdyit3",
+      "publishedAt": "2026-12-28T06:10:52.000Z"
     },
     {
       "source": "চ্যানেল আই",
-      "title": "যশোরে গুলিতে নিহত এসআই বাবলা দাসের বাড়িতে শোকের মাতম",
-      "url": "https://www.channelionline.com/jashore-si-babla-das-killed/",
-      "publishedAt": "2026-12-27T18:16:49.000Z"
+      "title": "কাশ্মীরে তুষারপাত ও বৃষ্টিতে মৃতের সংখ্যা বেড়ে অন্তত ১১",
+      "url": "https://www.channelionline.com/kashmir-snowfall-rain-death-toll-rises/",
+      "publishedAt": "2026-12-28T06:10:43.000Z"
     },
     {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "সত্যিই কি শেখ হাসিনা ফিরে আসছেন?",
-      "url": "https://daily-bangladesh.com/feature/546476",
-      "publishedAt": "2026-12-27T18:08:00.000Z"
+      "source": "Prothom Alo English",
+      "title": "Sheikh Hasina at Petrapole, being taken towards the immigration centre",
+      "url": "https://en.prothomalo.com/bangladesh/se7ucuc2tq",
+      "publishedAt": "2026-12-28T06:03:31.000Z"
     },
     {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "ক্ষুব্ধ কোহলি: গাড়ির জানালায় ধাক্কা, ভয়ে টতস্থ সন্তানরা",
-      "url": "https://daily-bangladesh.com/sports/546475",
-      "publishedAt": "2026-12-27T18:07:00.000Z"
+      "source": "প্রথম আলো",
+      "title": "পেট্রাপোল ইমিগ্রেশন সেন্টারে শেখ হাসিনা",
+      "url": "https://www.prothomalo.com/bangladesh/fu75pfo7xv",
+      "publishedAt": "2026-12-28T05:58:41.000Z"
     },
     {
-      "source": "চ্যানেল আই",
-      "title": "সরকারপ্রধানকে নিজ দলে শুদ্ধি অভিযান চালানোর আহ্বান টিআইবির",
-      "url": "https://www.channelionline.com/prime-minister-urged-launch-purge-own-party/",
-      "publishedAt": "2026-12-27T17:50:56.000Z"
+      "source": "Prothom Alo English",
+      "title": "BNP holds rally at Benapole zero point from morning, law enforcement agencies on alert",
+      "url": "https://en.prothomalo.com/bangladesh/local-news/yysysbfw7z",
+      "publishedAt": "2026-12-28T05:53:06.000Z"
     },
     {
-      "source": "চ্যানেল আই",
-      "title": "নির্মাতা মোরশেদুল ইসলামের নিঃশর্ত মুক্তির দাবিতে ২৬২ জনের বিবৃতি",
-      "url": "https://www.channelionline.com/morsedul-islam-release-demanded-262-persons/",
-      "publishedAt": "2026-12-27T17:48:26.000Z"
+      "source": "Prothom Alo English",
+      "title": "2 killed in gunfire during banned Chhatra League's road blockade in Hathazari: Police",
+      "url": "https://en.prothomalo.com/bangladesh/ulrzg56s14",
+      "publishedAt": "2026-12-28T05:27:19.000Z"
     },
     {
-      "source": "চ্যানেল আই",
-      "title": "বাবার পথ ধরে পুলিশে, দায়িত্ব পালন করতে গিয়ে প্রাণ গেল বাবলা দাসের",
-      "url": "https://www.channelionline.com/babra-das-killed-duty/",
-      "publishedAt": "2026-12-27T17:42:18.000Z"
+      "source": "Prothom Alo English",
+      "title": "Petrapole situation on the ground",
+      "url": "https://en.prothomalo.com/bangladesh/wlwo7wt9p3",
+      "publishedAt": "2026-12-28T05:07:07.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Jamaat, NCP, other parties' leaders attend meeting with PM at Jamuna",
+      "url": "https://en.prothomalo.com/bangladesh/6euw9adrg3",
+      "publishedAt": "2026-12-28T04:56:03.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "BNP leader beaten, hacked to death in Rajbari, 3 others injured",
+      "url": "https://en.prothomalo.com/bangladesh/j1nfnpyid2",
+      "publishedAt": "2026-12-28T04:43:56.000Z"
+    },
+    {
+      "source": "বিবিসি বাংলা",
+      "title": "ক্ষমতাচ্যুত হয়ে শেখ হাসিনার ভারতে যাওয়া থেকে এখন পর্যন্ত যা যা ঘটেছে",
+      "url": "https://www.bbc.com/bengali/articles/cqx22kze3928o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-28T03:49:54.000Z"
+    },
+    {
+      "source": "বিবিসি বাংলা",
+      "title": "পত্রিকা: 'সারা দেশে টান টান উত্তেজনা, কী হবে আজ?'",
+      "url": "https://www.bbc.com/bengali/articles/cqvgge83888ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-28T02:25:21.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
@@ -139,30 +193,6 @@
       "title": "২৮শে ডিসেম্বর ঘিরে কী করছে সরকার, বিএনপি ও  আওয়ামী লীগ",
       "url": "https://www.bbc.com/bengali/articles/cq36600gdj90o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-27T14:45:36.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "ইসরায়েলি গুপ্তহত্যার আশঙ্কায় হামাস প্রধানকে সুরক্ষা দিচ্ছে তুরস্ক, জানালেন ফিলিস্তিনি কর্মকর্তা",
-      "url": "https://www.bbc.com/bengali/articles/c81ddgpwd35ro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T09:41:52.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "ইসরায়েলের হামলায় হেজবুল্লাহর শীর্ষ সামরিক কমান্ডার নিহত",
-      "url": "https://www.bbc.com/bengali/articles/cwddd6d16ev7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T04:56:08.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "পত্রিকা: 'ভারতে হাসিনার কর্মকাণ্ডে আবারও বাধাগ্রস্ত হতে পারে তারেকের দিল্লি সফর'",
-      "url": "https://www.bbc.com/bengali/articles/cw1lln000m6no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T03:03:34.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "শেখ হাসিনার দেশে ফেরা নিয়ে এখনো কেন এত বিভ্রান্তি  ও অস্পষ্টতা",
-      "url": "https://www.bbc.com/bengali/articles/cmvgg6z4wq15o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T01:48:18.000Z"
     }
   ],
   "feeds": [
@@ -174,12 +204,12 @@
     {
       "source": "Prothom Alo English",
       "ok": true,
-      "items": 0
+      "items": 7
     },
     {
       "source": "বিবিসি বাংলা",
       "ok": true,
-      "items": 6
+      "items": 4
     },
     {
       "source": "দ্য ডেইলি স্টার",
