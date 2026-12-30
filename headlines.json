@@ -1,7 +1,181 @@
 {
-  "fetchedAt": "2026-12-30T03:07:25.000Z",
-  "count": 28,
+  "fetchedAt": "2026-12-30T10:59:20.000Z",
+  "count": 31,
   "headlines": [
+    {
+      "source": "চ্যানেল আই",
+      "title": "বিদায় বীর প্রতীক সিতারা বেগম",
+      "url": "https://www.channelionline.com/farewell-bir-pratik-sitara-begum/",
+      "publishedAt": "2026-12-30T10:52:02.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "২০২৬ সালে কর্মক্ষেত্রে দুর্ঘটনায় ৯৯১ শ্রমিকের মৃত্যু",
+      "url": "https://www.channelionline.com/991-workers-died-in-workplace-accidents-in-2026/",
+      "publishedAt": "2026-12-30T10:50:29.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "৩৬তম নিউইয়র্ক আন্তর্জাতিক বাংলা বইমেলার আহ্বায়ক রোকেয়া হায়দার, মুক্তধারা ফাউন্ডেশনের চেয়ারপারসন জিয়াউদ্দিন আহমেদ",
+      "url": "https://nagorik.prothomalo.com/durporobash/7wsk94g5nj",
+      "publishedAt": "2026-12-30T10:47:35.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "ইরানে নতুন করে হামলার কথা ভাবছেন ট্রাম্প",
+      "url": "https://www.prothomalo.com/world/usa/k55w6k5zje",
+      "publishedAt": "2026-12-30T10:45:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "১৩ দিন পর চালু হলো এনআইডি সেবা",
+      "url": "https://daily-bangladesh.com/national/546774",
+      "publishedAt": "2026-12-30T10:41:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "অফিস শেষে বাসায় ফেরেননি, পরদিন আদালত ভবনের কক্ষে পাওয়া গেল কর্মচারীর ঝুলন্ত মরদেহ",
+      "url": "https://www.prothomalo.com/bangladesh/district/1c57a4fyk2",
+      "publishedAt": "2026-12-30T10:40:32.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "টংকনাথ যেভাবে রাজা হয়েছিলেন, যেভাবে একলা হলো তাঁর প্রাসাদ",
+      "url": "https://www.haal.fashion/travel/domestic/3l6xkta67g",
+      "publishedAt": "2026-12-30T10:40:31.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "রাশমিকা-দীপিকাকে ছাড়িয়ে হাজার কোটির পথে মামিথা",
+      "url": "https://www.prothomalo.com/video/entertainment/u9hxfr2t9k",
+      "publishedAt": "2026-12-30T10:39:57.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "রাশমিকা-দীপিকাকে ছাড়িয়ে হাজার কোটির পথে মামিথা",
+      "url": "https://www.prothomalo.com/video/entertainment/6pbmb8s49i",
+      "publishedAt": "2026-12-30T10:38:57.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "জমির মৌজাভিত্তিক মূল্যতালিকা তৈরির সময় বাড়ল ১৫ জানুয়ারি পর্যন্ত",
+      "url": "https://www.prothomalo.com/business/economics/6cjax37jus",
+      "publishedAt": "2026-12-30T10:37:47.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "মানুষকে ‘বোকা’ বলে ক্ষমা চাইলেন মেটার এআই প্রধান",
+      "url": "https://daily-bangladesh.com/information-technology/546773",
+      "publishedAt": "2026-12-30T10:35:00.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "ফ্রান্সে আবার বার্ড ফ্লু, রোগমুক্ত মর্যাদা হারাচ্ছে দেশটি",
+      "url": "https://www.channelionline.com/france-bird-flu-poultry-outbreak/",
+      "publishedAt": "2026-12-30T10:32:33.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "এআই নিয়ন্ত্রণে কংগ্রেসে শুনানি, থাকবেন ইলন মাস্কসহ ৫ শীর্ষ নির্বাহী",
+      "url": "https://www.channelionline.com/ai-ceos-congress-regulation-hearing/",
+      "publishedAt": "2026-12-30T10:22:44.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "জিয়া পরিবার দেশ ও দেশের মানুষের অতন্দ্রপ্রহরী: পানিসম্পদ মন্ত্রী",
+      "url": "https://daily-bangladesh.com/country/546771",
+      "publishedAt": "2026-12-30T10:18:00.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "দিনাজপুরে তীব্র শীতে অসহায় মানুষের পাশে দাঁড়িয়ে শীতবস্ত্র বিতরণ করল ট্রাই ফাউন্ডেশন",
+      "url": "https://www.channelionline.com/dinajpur-people-get-winter-clothes/",
+      "publishedAt": "2026-12-30T10:16:59.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "চারটি উন্নয়ন প্রকল্পে নীতিগত অনুমোদন দিয়েছে সরকার",
+      "url": "https://daily-bangladesh.com/national/546770",
+      "publishedAt": "2026-12-30T10:14:00.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "খালেদা জিয়ার আদর্শ বাস্তবায়নে ঐক্যবদ্ধ হওয়ার আহ্বান প্রধানমন্ত্রীর",
+      "url": "https://www.channelionline.com/call-unite-implement-khaleda-zias-ideals-prime-minister/",
+      "publishedAt": "2026-12-30T10:13:13.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "দুবার বদলির পরও কেন্দ্রীয় ব্যাংকে ফেরেন বায়েজীদ",
+      "url": "https://daily-bangladesh.com/economy/546769",
+      "publishedAt": "2026-12-30T10:07:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "পোকামাকড়রা কি অনুভূতিহীন?",
+      "url": "https://daily-bangladesh.com/science/546768",
+      "publishedAt": "2026-12-30T10:06:00.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "সাফল্য-ব্যর্থতা-শিরোপা ছাপিয়ে শোক সঙ্গী করে বছর ছাড়ছে মেয়েরা",
+      "url": "https://www.channelionline.com/girls-overcoming-sorrow/",
+      "publishedAt": "2026-12-30T10:05:01.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "বিস্ফোরক মামলায় সাবেক এমপি তুহিনসহ দুজনের পাঁচ দিনের রিমান্ড",
+      "url": "https://daily-bangladesh.com/law-and-court/546767",
+      "publishedAt": "2026-12-30T09:46:00.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Is cutting interest rates enough to boost investment",
+      "url": "https://en.prothomalo.com/opinion/op-ed/zu0r1fxg61",
+      "publishedAt": "2026-12-30T09:28:06.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Gopalganj: Low gathering in activities-banned Awami League's programme, road blocked",
+      "url": "https://en.prothomalo.com/bangladesh/local-news/qnoyk22cvg",
+      "publishedAt": "2026-12-30T09:23:02.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Situation in Jashore gradually returning to normal, army remains on alert",
+      "url": "https://en.prothomalo.com/bangladesh/local-news/uox3gbwyfm",
+      "publishedAt": "2026-12-30T09:15:50.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "52nd special BCS: Recruitment to admin and police to be based on lower marks",
+      "url": "https://en.prothomalo.com/youth/employment/hlwgmdykpg",
+      "publishedAt": "2026-12-30T08:33:52.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "New Zealand denied historic series win against Australia by rain",
+      "url": "https://en.prothomalo.com/sports/cricket/51qimnzv5c",
+      "publishedAt": "2026-12-30T08:16:30.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
+      "url": "https://en.prothomalo.com/international/p1um4hwsvx",
+      "publishedAt": "2026-12-30T08:16:18.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Google says hacker stole code of two Gemini AI models in data breach",
+      "url": "https://en.prothomalo.com/international/qwk91rxfga",
+      "publishedAt": "2026-12-30T08:16:12.000Z"
+    },
+    {
+      "source": "বিবিসি বাংলা",
+      "title": "জাতিসংঘের বৈঠকে চীন-রাশিয়ার তোপের মুখে যুক্তরাষ্ট্র",
+      "url": "https://www.bbc.com/bengali/articles/cmy55ndr372wo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-30T05:08:43.000Z"
+    },
     {
       "source": "বিবিসি বাংলা",
       "title": "পত্রিকা: 'শেখ হাসিনার দেশে ফেরার ঘোষণায় ঝরল ৪২ প্রাণ'",
@@ -9,183 +183,27 @@
       "publishedAt": "2026-12-30T03:03:43.000Z"
     },
     {
-      "source": "প্রথম আলো",
-      "title": "রহনপুর এক্সপ্রেস",
-      "url": "https://www.bondhushava.com/writings/pk0s3chwl1",
-      "publishedAt": "2026-12-30T03:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "৭৬ থেকে ৭৮, ১২৬ থেকে ১৩৩, নতুন বছরে মেসির হিসাব",
-      "url": "https://www.prothomalo.com/sports/football/6z5pt3ktow",
-      "publishedAt": "2026-12-30T03:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "৩০ ডিসেম্বর হোক ‘বেগম খালেদা জিয়া দিবস’",
-      "url": "https://www.prothomalo.com/opinion/column/g3d7l43ss1",
-      "publishedAt": "2026-12-30T03:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "খালেদা জিয়াকে কারাগারে অপ্রয়োজনীয় ওষুধের মাত্রাতিরিক্ত প্রয়োগ হয়েছিল",
-      "url": "https://www.prothomalo.com/politics/qolivw30rr",
-      "publishedAt": "2026-12-30T03:00:00.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "Deshnetri Begum Khaleda Zia: A name, a history",
-      "url": "https://en.prothomalo.com/opinion/op-ed/bwvsln1qrz",
-      "publishedAt": "2026-12-30T02:51:34.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "শিক্ষার্থীদের মেধা ও ফলাফলে এগিয়ে যে ১০ দেশ",
-      "url": "https://www.prothomalo.com/education/higher-education/6259tsxi6l",
-      "publishedAt": "2026-12-30T02:44:37.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "চট্টগ্রাম কাস্টম হাউসে ১৩ থেকে ২০ গ্রেডে চাকরি, পদ ১৩১",
-      "url": "https://www.prothomalo.com/chakri/employment/ht1r1ki9ja",
-      "publishedAt": "2026-12-30T02:42:51.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "Nation observes Begum Khaleda Zia’s first death anniversary",
-      "url": "https://en.prothomalo.com/bangladesh/w2ffp2ajyl",
-      "publishedAt": "2026-12-30T02:33:34.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "বিদেশি গোয়েন্দা সংস্থার সঙ্গে যোগাযোগ: লে. কর্নেল (অব.) শাহীন আহমেদ গ্রেপ্তার",
-      "url": "https://www.channelionline.com/lt-colonel-shahin-ahmed-arrested/",
-      "publishedAt": "2026-12-30T02:25:47.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "ঢাকার আকাশে মেঘের আভাস, শুষ্ক থাকতে পারে আবহাওয়া",
-      "url": "https://www.channelionline.com/dhaka-sky-clouds-may-remain-dry/",
-      "publishedAt": "2026-12-30T02:23:00.000Z"
-    },
-    {
       "source": "বিবিসি বাংলা",
       "title": "কিউবার ড্রোন কি আসলেই যুক্তরাষ্ট্রের জন্য হুমকি?",
       "url": "https://www.bbc.com/bengali/articles/c65yy04v8d8ro?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-30T01:38:45.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "শ্রমিক থেকে উচ্চবিত্ত প্রবাসী সবাই পেলেন একই মঞ্চে রেমিট্যান্স পুরস্কার",
-      "url": "https://www.channelionline.com/from-laborers-affluent-expatriates-everyone-received-remittance-award/",
-      "publishedAt": "2026-12-30T01:24:05.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "বীর প্রতীক ক্যাপ্টেন (অব.) সিতারা বেগম মারা গেছেন",
-      "url": "https://www.channelionline.com/bir-protik-captain-retd-sitara-begum-has-passed/",
-      "publishedAt": "2026-12-29T23:54:07.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকীতে শিল্পকলার যত আয়োজন",
-      "url": "https://www.channelionline.com/khaleda-zias-first-death-anniversary/",
-      "publishedAt": "2026-12-29T20:51:57.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "যে কারণে সরানো হলো যশোরের এসপি আর দুই কর্মকর্তাকে",
-      "url": "https://www.channelionline.com/jashore-sp-two-officers-removed/",
-      "publishedAt": "2026-12-29T19:32:58.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "তরুণদের রাজনীতিতে টানতে অন্তর্বাসে ফটোশুট, কে এই শিনদো?",
-      "url": "https://www.channelionline.com/shindo-poses-lingerie-youth-vote/",
-      "publishedAt": "2026-12-29T19:16:07.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "আচরণবিধি ভঙ্গে দুই ভায়রা ভাইয়ের জরিমানা",
-      "url": "https://www.daily-bangladesh.com/sports/546690",
-      "publishedAt": "2026-12-29T18:44:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "এমা ওয়াটসন সাধারণ শিক্ষার্থী হয়ে অক্সফোর্ডে স্নাতকোত্তর শেষ",
-      "url": "https://www.daily-bangladesh.com/entertainment/546689",
-      "publishedAt": "2026-12-29T18:41:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "খালেদ মাহমুদ সুজন এবার মাশরাফীর গ্রেপ্তার নিয়ে যা বললেন",
-      "url": "https://www.daily-bangladesh.com/sports/546688",
-      "publishedAt": "2026-12-29T18:37:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "রুচির বিবর্তন: চটকদার প্রচারে দর্শক আকৃষ্ট হচ্ছেন না",
-      "url": "https://www.daily-bangladesh.com/entertainment/546687",
-      "publishedAt": "2026-12-29T18:30:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "সব বদলে গেল ১ ছক্কাতেই, সিটিজেন্সদের জয়ের নায়ক সুমন",
-      "url": "https://www.daily-bangladesh.com/sports/546686",
-      "publishedAt": "2026-12-29T18:23:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "দিনে একবেলা খেয়েও ৬১ বছরে ফিট শাহরুখ খান",
-      "url": "https://www.daily-bangladesh.com/entertainment/546685",
-      "publishedAt": "2026-12-29T18:11:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "সাতক্ষীরা জেলা ক্রীড়া সংস্থার সম্পাদক ডাবলু, সহসভাপতি আইনুল ইসলাম",
-      "url": "https://www.daily-bangladesh.com/country/546684",
-      "publishedAt": "2026-12-29T16:51:00.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "তুরস্ক থেকে কোন ধরনের সামরিক হেলিকপ্টার কিনছে বাংলাদেশ?",
-      "url": "https://www.bbc.com/bengali/articles/c6kggz3ympx1o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T13:31:32.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "বেনাপোল ও গোপালগঞ্জের পরিস্থিতি এখন কেমন?",
-      "url": "https://www.bbc.com/bengali/articles/c6grr2x08zejo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T13:05:05.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "শেখ হাসিনাকে নিয়ে ভারত এতো বড় জুয়া কেন খেলতে গেল?",
-      "url": "https://www.bbc.com/bengali/articles/cq7778nrj60go?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T08:30:48.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "কিউবায় মার্কিন হামলার প্রতিবাদে বিশ্বজুড়ে বিক্ষোভ, জরুরি বৈঠক ডেকেছে জাতিসংঘ",
-      "url": "https://www.bbc.com/bengali/articles/c9zrrnle8zn8o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-29T06:02:01.000Z"
     }
   ],
   "feeds": [
     {
       "source": "প্রথম আলো",
       "ok": true,
-      "items": 6
+      "items": 7
     },
     {
       "source": "Prothom Alo English",
       "ok": true,
-      "items": 2
+      "items": 7
     },
     {
       "source": "বিবিসি বাংলা",
       "ok": true,
-      "items": 6
+      "items": 3
     },
     {
       "source": "দ্য ডেইলি স্টার",
