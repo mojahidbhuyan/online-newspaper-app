@@ -1,108 +1,162 @@
 {
-  "fetchedAt": "2026-12-30T23:50:46.000Z",
-  "count": 23,
+  "fetchedAt": "2026-12-31T04:06:53.000Z",
+  "count": 29,
   "headlines": [
     {
-      "source": "প্রথম আলো",
-      "title": "চৈত্রের আম মিলছে পৌষে, কেজি ৬০০ টাকা",
-      "url": "https://www.prothomalo.com/bangladesh/district/tv1n4w4lah",
-      "publishedAt": "2026-12-30T21:53:49.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "ঢাকা বিশ্ববিদ্যালয়ে বিভিন্ন বামপন্থী সংগঠন ও ছাত্রশক্তির মারামারিতে আহত ১২, ঘটনার শুরু যেভাবে",
-      "url": "https://www.prothomalo.com/bangladesh/gry7p3kcsv",
-      "publishedAt": "2026-12-30T20:02:08.000Z"
-    },
-    {
       "source": "চ্যানেল আই",
-      "title": "বে অব পিগস থেকে হাভানা: সাম্রাজ্যবাদের পুরোনো মুখ",
-      "url": "https://www.channelionline.com/havana-old-face-imperialism/",
-      "publishedAt": "2026-12-30T19:36:14.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "খালেদা জিয়ার মৃত্যুবার্ষিকীতে ১০১ বার কোরআন খতম",
-      "url": "https://www.channelionline.com/khaleda-zia-death-anniversary-101-koran-recitations/",
-      "publishedAt": "2026-12-30T19:21:54.000Z"
+      "title": "রিয়াদে হামলার জেরে বিশ্ববাজারে আবারও বাড়ল জ্বালানি তেলের দাম",
+      "url": "https://www.channelionline.com/riyadh-attack-fuel-prices-rise-again/",
+      "publishedAt": "2026-12-31T04:04:13.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "রাজনৈতিক কর্মকাণ্ড ও সামাজিক যোগাযোগমাধ্যম ব্যবহার নিয়ে কর্মকর্তা-কর্মচারীদের সতর্ক করল নিবন্ধন অধিদপ্তর",
-      "url": "https://www.prothomalo.com/bangladesh/afet1k0sa1",
-      "publishedAt": "2026-12-30T19:08:42.000Z"
+      "title": "ইথিওপিয়া থেকে সুদানে হোটেলকক্ষে ড্রোন হামলা, আল–জাজিরার ক্যামেরাম্যান নিহত",
+      "url": "https://www.prothomalo.com/world/africa/9g5u7jp002",
+      "publishedAt": "2026-12-31T03:45:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "জার্মানিতে বিস্ফোরণের পর আবাসিক ভবন ধস, নিহত ৮",
+      "url": "https://www.daily-bangladesh.com/international/546821",
+      "publishedAt": "2026-12-31T03:45:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "একযোগে পুলিশে পদোন্নতি পেলেন ৩১৪ কর্মকর্তা",
+      "url": "https://www.daily-bangladesh.com/national/546820",
+      "publishedAt": "2026-12-31T03:41:00.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Nahid calls for Dinesh Trivedi to be declared persona non grata, demands confiscation of AL, Jatiya Party properties",
+      "url": "https://en.prothomalo.com/bangladesh/s8lj1b1am6",
+      "publishedAt": "2026-12-31T03:40:40.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "টানা দাম কমার পর সোনার নতুন দর কার্যকর",
+      "url": "https://www.daily-bangladesh.com/economy/546819",
+      "publishedAt": "2026-12-31T03:36:00.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "HSC supplementary exam results today: How candidates can check their results",
+      "url": "https://en.prothomalo.com/youth/education/7b7wg03pzb",
+      "publishedAt": "2026-12-31T03:35:53.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "রয়টার্সের লেন্সে বছরের সেরা কয়েকটি ছবি",
+      "url": "https://www.prothomalo.com/photo/international/td363iq26x",
+      "publishedAt": "2026-12-31T03:32:19.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "যুক্তরাষ্ট্রে তেলের মজুত বেড়ে বিশ্ববাজারে দাম কমেছে ৩ শতাংশ",
+      "url": "https://www.daily-bangladesh.com/international/546818",
+      "publishedAt": "2026-12-31T03:32:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "বছর শেষ হলো, শেষ হলো না হাম, খবরের পেছনের খবর",
+      "url": "https://www.prothomalo.com/bangladesh/ddkbpytxky",
+      "publishedAt": "2026-12-31T03:30:00.000Z"
     },
     {
       "source": "চ্যানেল আই",
-      "title": "বরিশালে মা ও শিশু পুত্রের রক্তাক্ত মরদেহ উদ্ধার",
-      "url": "https://www.channelionline.com/mother-son-found-dead-barisal/",
-      "publishedAt": "2026-12-30T18:38:05.000Z"
+      "title": "এইচএসসির সাপ্লিমেন্টারি পরীক্ষার ফল আজ, জানবেন যেভাবে",
+      "url": "https://www.channelionline.com/hsc-supplementary-exam-result-published-today/",
+      "publishedAt": "2026-12-31T03:23:53.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "ডিসেম্বরের প্রথম ২৯ দিনে রেমিট্যান্স এসেছে ২৩২ কোটি ডলার",
+      "url": "https://www.daily-bangladesh.com/economy/546817",
+      "publishedAt": "2026-12-31T03:21:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "থার্টিফার্স্ট নাইটে ঢাকায় সন্ধ্যা ৬টার পর আতশবাজি-ফানুস নিষিদ্ধ",
+      "url": "https://www.daily-bangladesh.com/capital/546816",
+      "publishedAt": "2026-12-31T03:18:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "রায়েরবাজারে ককটেল, পেট্রলবোমা ও গানপাউডার উদ্ধার",
+      "url": "https://www.prothomalo.com/bangladesh/crime/o4dj89ik7p",
+      "publishedAt": "2026-12-31T03:15:27.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "পকেটে কেন পিস্তল রাখতেন ভাস্কর শামীম সিকদার?",
+      "url": "https://www.prothomalo.com/onnoalo/treatise/ftdigqrje8",
+      "publishedAt": "2026-12-31T03:15:00.000Z"
+    },
+    {
+      "source": "বিবিসি বাংলা",
+      "title": "পত্রিকা: 'সহিংসতায় যুক্তদের শিগগির গ্রেপ্তার, সীমান্তেও নজরদারি'",
+      "url": "https://www.bbc.com/bengali/articles/cw5yyggj30dvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T03:04:48.000Z"
     },
     {
       "source": "চ্যানেল আই",
-      "title": "আলোকসজ্জায় বেগম খালেদা জিয়াকে স্মরণ করল ‘ঢাকা আই’",
-      "url": "https://www.channelionline.com/begum-khaleda-ziya-remembered/",
-      "publishedAt": "2026-12-30T18:33:54.000Z"
+      "title": "হাওয়াইয়ে দাবানল, সরিয়ে নেওয়া হয়েছে বাসিন্দাদের",
+      "url": "https://www.channelionline.com/hawaii-kona-wildfire-forces-evacuations/",
+      "publishedAt": "2026-12-31T03:03:08.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "ভুক্তভোগীর পাশে রাষ্ট্রকে দাঁড়াতে হবে",
+      "url": "https://www.prothomalo.com/opinion/editorial/k3m0k2v5vz",
+      "publishedAt": "2026-12-31T03:02:24.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "অঘ্রাণের জানালা",
+      "url": "https://www.bondhushava.com/writings/gfrfedk8zz",
+      "publishedAt": "2026-12-31T03:00:00.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "চাঁদে ৬০৫ উপগ্রহ পাঠাতে চায় স্পেসএক্স",
+      "url": "https://www.channelionline.com/spacex-lunarlink-moon-satellite-network/",
+      "publishedAt": "2026-12-31T02:58:20.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "India’s strategic miscalculation: What happened and what comes next",
+      "url": "https://en.prothomalo.com/opinion/op-ed/8t88bf1con",
+      "publishedAt": "2026-12-31T02:56:41.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "কমতে পারে তাপমাত্রা, শৈত্যপ্রবাহের আভাস",
+      "url": "https://www.channelionline.com/temperature-may-drop-new-year-eve/",
+      "publishedAt": "2026-12-31T02:54:58.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "আলঝেইমার শনাক্তে রক্ত পরীক্ষার কার্যকারিতা নিয়ে নতুন গবেষণা",
+      "url": "https://www.channelionline.com/alzheimer-blood-test-accuracy-study/",
+      "publishedAt": "2026-12-31T02:51:40.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "স্পেনের প্রধানমন্ত্রী প্রার্থী হিসেবে রক্ষণশীল পিপলস পার্টির নুনিয়েস ফেইখোকে মনোনয়ন",
+      "url": "https://www.channelionline.com/spain-feijoo-prime-minister-nomination/",
+      "publishedAt": "2026-12-31T02:48:18.000Z"
+    },
+    {
+      "source": "বিবিসি বাংলা",
+      "title": "দিল্লিকে এখন ঢাকা কীভাবে দেখছে?",
+      "url": "https://www.bbc.com/bengali/articles/c6eqqrnxj2ddo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T02:03:47.000Z"
     },
     {
       "source": "ডেইলি বাংলাদেশ",
       "title": "ব্রাজিলিয়ান ফুটবলার এক নৌকাডুবিতে নিখোঁজ",
       "url": "https://www.daily-bangladesh.com/sports/546815",
       "publishedAt": "2026-12-30T18:21:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "শেষ পর্ব বাংলাদেশ-ভারতের দর্শককে উৎসর্গ করলেন নির্মাতা",
-      "url": "https://www.daily-bangladesh.com/entertainment/546814",
-      "publishedAt": "2026-12-30T18:17:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "মাহমুদউল্লাহর দল জয়শূন্য থেকে বিদায় নিল",
-      "url": "https://www.daily-bangladesh.com/sports/546813",
-      "publishedAt": "2026-12-30T18:14:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "মৌসুমী হামিদের জন্য দোয়া চাইলেন চিত্রনায়ক সানী",
-      "url": "https://www.daily-bangladesh.com/entertainment/546812",
-      "publishedAt": "2026-12-30T18:12:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "অবিশ্বাস্য হলেও সত্য: এক ওভারেই যেভাবে ৬৬ রান",
-      "url": "https://www.daily-bangladesh.com/sports/546811",
-      "publishedAt": "2026-12-30T18:09:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "‘গোধূলি’ নাটকের মানসম্মত কাজের অভাব পূরণ করতে চায়",
-      "url": "https://www.daily-bangladesh.com/entertainment/546810",
-      "publishedAt": "2026-12-30T18:05:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "অপরাধী ও সন্ত্রাসীদের বিরুদ্ধে কঠোর ব্যবস্থা নিতে হবে: আইজিপি",
-      "url": "https://www.daily-bangladesh.com/national/546809",
-      "publishedAt": "2026-12-30T18:00:00.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "রোনালদোর দেহরক্ষী যাচ্ছেন রাফায়েল লিওর কাছে",
-      "url": "https://www.channelionline.com/cristiano-ronaldo-claudio-miguel-vaz-rafael-leao-lead/",
-      "publishedAt": "2026-12-30T17:49:41.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "‘একদম মাইরা ফেলব’: বেনাপোলের বিক্ষোভকারীদের ছাত্রলীগ নেতা ইনানের হুমকি",
-      "url": "https://www.channelionline.com/ill-kil-l-you-all-chhatra-league-leader/",
-      "publishedAt": "2026-12-30T17:33:05.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "মানবভ্রূণের নিজস্ব জিন সক্রিয় হওয়ার রহস্যে নতুন তথ্য",
-      "url": "https://www.channelionline.com/human-embryo-klf17-gene-activation/",
-      "publishedAt": "2026-12-30T17:18:34.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
@@ -118,39 +172,21 @@
     },
     {
       "source": "বিবিসি বাংলা",
-      "title": "শাহরুখ খানের 'কিং': দুর্গাপূজার প্যান্ডেল আর বোরকা সংক্রান্ত দুটি দৃশ্য নিয়ে কেন বিতর্ক",
-      "url": "https://www.bbc.com/bengali/articles/c3lyyd7erj9do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T13:37:57.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
       "title": "কীভাবে ট্রাম্পের কিউবা কৌশলের কেন্দ্রীয় চরিত্রে পরিণত হলেন কিউবান অভিবাসীদের সন্তান মার্কো রুবিও",
       "url": "https://www.bbc.com/bengali/articles/c6qxx05rd51eo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-30T12:11:57.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "ইরান যুদ্ধ, এপস্টিন-আতঙ্ক আর নির্বাচনে ভরাডুবিতে ট্রাম্পের স্বপ্নভঙ্গ",
-      "url": "https://www.prothomalo.com/world/usa/aflnfnr1b8",
-      "publishedAt": "2026-12-30T08:23:19.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "জাতিসংঘের বৈঠকে চীন-রাশিয়ার তোপের মুখে যুক্তরাষ্ট্র",
-      "url": "https://www.bbc.com/bengali/articles/cmy55ndr372wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T05:08:43.000Z"
     }
   ],
   "feeds": [
     {
       "source": "প্রথম আলো",
       "ok": true,
-      "items": 4
+      "items": 7
     },
     {
       "source": "Prothom Alo English",
       "ok": true,
-      "items": 0
+      "items": 3
     },
     {
       "source": "বিবিসি বাংলা",
