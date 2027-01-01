@@ -1,180 +1,144 @@
 {
-  "fetchedAt": "2027-01-01T16:58:47.000Z",
-  "count": 34,
+  "fetchedAt": "2027-01-01T22:32:37.000Z",
+  "count": 27,
   "headlines": [
     {
-      "source": "প্রথম আলো",
-      "title": "মা-বাবার মাঝখানে ছোট্ট জিবরান, নজর কাড়ল জেমসের পারিবারিক ছবি",
-      "url": "https://www.prothomalo.com/video/entertainment/vfrom8mikb",
-      "publishedAt": "2027-01-01T16:41:18.000Z"
-    },
-    {
       "source": "চ্যানেল আই",
-      "title": "ক্ষমতার নতুন বাস্তবতায় ছাত্রদলের নতুন অঙ্গীকার",
-      "url": "https://www.channelionline.com/new-reality-commitment-jcd/",
-      "publishedAt": "2027-01-01T16:31:12.000Z"
+      "title": "কানে গোপন ডিভাইস, বাইরে থেকে উত্তর!",
+      "url": "https://www.channelionline.com/secret-device-ear/",
+      "publishedAt": "2027-01-01T21:12:31.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "পয়েন্টের জমজমাট লড়াইয়ের দিনে নাহিদ রানাদের বিদায়",
-      "url": "https://www.prothomalo.com/sports/cricket/hrncd73zhs",
-      "publishedAt": "2027-01-01T16:25:44.000Z"
+      "title": "কৃষিগুচ্ছের ভর্তি পরীক্ষায় ডিভাইসে জালিয়াতির পরিকল্পনা, হোতাসহ গ্রেপ্তার ২",
+      "url": "https://www.prothomalo.com/bangladesh/crime/whnutf6l1i",
+      "publishedAt": "2027-01-01T20:32:08.000Z"
     },
     {
       "source": "চ্যানেল আই",
-      "title": "গোপালগঞ্জে যৌথ বাহিনীর অভিযান শুরু",
-      "url": "https://www.channelionline.com/joint-forces-launch-operation-gopalganj/",
-      "publishedAt": "2027-01-01T16:19:52.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "বেগম খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকী উপলক্ষে যুবদলের দোয়া",
-      "url": "https://www.daily-bangladesh.com/country/546979",
-      "publishedAt": "2027-01-01T16:19:00.000Z"
+      "title": "১০ লাখ টাকার মেধাবৃত্তি জিতলেন রাজশাহীর অতুল",
+      "url": "https://www.channelionline.com/atul-wins-10-lakh-scholarship/",
+      "publishedAt": "2027-01-01T20:28:06.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "গণতন্ত্র প্রতিষ্ঠার যুদ্ধ এখনো চলমান রয়েছে: তারেক রহমান ও অন্যান্য খবর",
-      "url": "https://www.prothomalo.com/video/bangladesh/rvs80j288d",
-      "publishedAt": "2027-01-01T16:16:53.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "যুক্তরাজ্যে নতুন প্রজন্মের জন্য আজীবন সিগারেট কেনা নিষিদ্ধ",
-      "url": "https://www.channelionline.com/uk-bans-lifetime-cigarette-purchase/",
-      "publishedAt": "2027-01-01T16:15:27.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "এল্লারচর ব্রিজের দাবিতে মানববন্ধন: গাফিলতির অভিযোগ",
-      "url": "https://www.daily-bangladesh.com/country/546978",
-      "publishedAt": "2027-01-01T16:15:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "প্রজনন মৌসুমে সুন্দরবনে দুই মাসের কাঁকড়া শিকারে নিষেধাজ্ঞা",
-      "url": "https://www.daily-bangladesh.com/country/546977",
-      "publishedAt": "2027-01-01T16:13:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "বছরজুড়ে খুনোখুনি ও দস্যুতায় অস্থির খুলনা",
-      "url": "https://www.daily-bangladesh.com/country/546976",
-      "publishedAt": "2027-01-01T16:13:00.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "ডি থ্রি: প্লে-অফে কে কার প্রতিপক্ষ",
-      "url": "https://www.channelionline.com/playoff-opponents-d-three/",
-      "publishedAt": "2027-01-01T16:12:42.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "টুঙ্গিপাড়ায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সঙ্গে আইনশৃঙ্খলা বাহিনীর সংঘর্ষ, নিহত ১",
-      "url": "https://www.channelionline.com/tungipara-clash-between-awami-league-activists-law/",
-      "publishedAt": "2027-01-01T16:11:45.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "1 killed in clash between law enforcers, activity-banned AL activists in Tungipara",
-      "url": "https://en.prothomalo.com/bangladesh/local-news/0deq3a2uq6",
-      "publishedAt": "2027-01-01T16:11:39.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "আনিসুল-জাকেরের ফিফটিতে ব্লুস্টারের বিদায়, ফরচুনকে সঙ্গী করে শীর্ষে থেকে প্লে-অফে সেভেন",
-      "url": "https://www.channelionline.com/anisul-jakir-fifty-blues-tigers-lose/",
-      "publishedAt": "2027-01-01T16:09:28.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "আল্লামা শাহ আহমদ শফীর সহধর্মিণীর ইন্তেকাল",
-      "url": "https://www.channelionline.com/allama-shah-ahmad-shafis-wife-passes-away/",
-      "publishedAt": "2027-01-01T16:07:41.000Z"
+      "title": "এক দিনে ঢাকা কেন্দ্রীয় কারাগারের দুই বন্দীর মৃত্যু",
+      "url": "https://www.prothomalo.com/bangladesh/capital/n0mqi2a9n8",
+      "publishedAt": "2027-01-01T20:08:09.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "টুঙ্গিপাড়ায় আইনশৃঙ্খলা বাহিনীর সঙ্গে সংঘর্ষ, নিহত ১",
-      "url": "https://www.prothomalo.com/politics/ttunggipaarraayy-aainshrngkhlaa-baahiniir-sngge-snghrss-niht-1",
-      "publishedAt": "2027-01-01T16:04:45.000Z"
+      "title": "ডেমরায় মোটরসাইকেলে গাড়ির ধাক্কা, দুই যুবক নিহত",
+      "url": "https://www.prothomalo.com/bangladesh/capital/8whrlcfy87",
+      "publishedAt": "2027-01-01T20:04:41.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "গোপালগঞ্জে সহিংসতার জন্য দায়ীদের কঠোর হুঁশিয়ারি দিলেন প্রেস মিনিস্টার",
+      "url": "https://www.channelionline.com/gopalganj-violence-warning-press-minister/",
+      "publishedAt": "2027-01-01T20:03:34.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "চালু হলো ট্রেনের টিকিট কাটার নতুন নিয়ম",
-      "url": "https://www.prothomalo.com/bangladesh/caalu-hlo-ttrener-ttikitt-kaattaar-ntun-niyym",
-      "publishedAt": "2027-01-01T16:03:52.000Z"
+      "title": "ক্যান্টনমেন্টে ট্রেনের ধাক্কায় কুরিয়ার কর্মী নিহত",
+      "url": "https://www.prothomalo.com/bangladesh/capital/u9dapvyr7c",
+      "publishedAt": "2027-01-01T20:00:12.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "টুঙ্গিপাড়ায় আওয়ামী লীগের মিছিল ঘিরে সংঘর্ষ, নিহত ৬",
+      "url": "https://www.channelionline.com/tungipara-clash-kills-6/",
+      "publishedAt": "2027-01-01T19:54:01.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "গোপালগঞ্জে সংঘর্ষে নিহতের সংখ্যা বেড়ে ৬",
+      "url": "https://daily-bangladesh.com/country/546988",
+      "publishedAt": "2027-01-01T19:24:00.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "কেন ২০০ বছরেও গ্রামটিতে কেউ দোতলা বাড়ি বানায়নি",
-      "url": "https://www.bondhushava.com/feature/xp3fvgdmau",
-      "publishedAt": "2027-01-01T16:00:00.000Z"
+      "title": "গোপালগঞ্জে সংঘর্ষ-গুলি, নিহত ৬, অনির্দিষ্টকালের জন্য ১৪৪ ধারা জারি",
+      "url": "https://www.prothomalo.com/bangladesh/district/y63r22mgit",
+      "publishedAt": "2027-01-01T19:23:49.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "ঝিনাইগাতীতে খুন হওয়া নৈশপ্রহরীর বাড়িতে সংসদ সদস্য",
+      "url": "https://daily-bangladesh.com/country/546987",
+      "publishedAt": "2027-01-01T19:13:00.000Z"
+    },
+    {
+      "source": "বিবিসি বাংলা",
+      "title": "গোপালগঞ্জে যৌথবাহিনী-আওয়ামী লীগ সংঘর্ষে নিহত ছয়, ১৪৪ ধারা জারি",
+      "url": "https://www.bbc.com/bengali/articles/crwyy67lde4do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T18:47:02.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "এবার ১৪৪ ধারা জারি গোপালগঞ্জে",
+      "url": "https://daily-bangladesh.com/country/546986",
+      "publishedAt": "2027-01-01T18:28:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "শিশুপার্কের যাত্রা ময়নাকাটা নদীর তীরে ২১ কোটি টাকা ব্যয়ে",
+      "url": "https://daily-bangladesh.com/national/546985",
+      "publishedAt": "2027-01-01T18:18:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "নতুন অধ্যায়, নতুন শুরুর বার্তা অপু বিশ্বাসের",
+      "url": "https://daily-bangladesh.com/entertainment/546984",
+      "publishedAt": "2027-01-01T18:13:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "আশরাফুল নারী ক্রিকেট দলের ব্যাটিং কোচের দায়িত্বে",
+      "url": "https://daily-bangladesh.com/sports/546983",
+      "publishedAt": "2027-01-01T18:11:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "দীপক তিজোরি ২৩ বছরের ছোট মনদীপকে বিয়ে করলেন",
+      "url": "https://daily-bangladesh.com/entertainment/546982",
+      "publishedAt": "2027-01-01T18:10:00.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "গোপালগঞ্জে ১৪৪ ধারা জারি",
+      "url": "https://www.channelionline.com/section-144-imposed-gopalganj/",
+      "publishedAt": "2027-01-01T18:01:04.000Z"
     },
     {
       "source": "প্রথম আলো",
-      "title": "বাজারে স্মার্টফোনের দাম এখন কত, দেখে নিন",
-      "url": "https://www.prothomalo.com/technology/gadget/3yhq94s0os",
-      "publishedAt": "2027-01-01T15:52:19.000Z"
+      "title": "ড্রোনের ফুটেজ ও ছবি দেখে শনাক্ত করা হচ্ছে হামলাকারীদের",
+      "url": "https://www.prothomalo.com/bangladesh/crime/dvp7qhusvr",
+      "publishedAt": "2027-01-01T18:00:32.000Z"
     },
     {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "টুঙ্গিপাড়ায় যৌথবাহিনীর অভিযান, গুলির শব্দ",
-      "url": "https://www.daily-bangladesh.com/country/546975",
-      "publishedAt": "2027-01-01T15:36:00.000Z"
+      "source": "চ্যানেল আই",
+      "title": "রাতের আকাশে লাল-সবুজের মহাকাব্য: ‘ঢাকা আই’-এ ফুটে উঠল বাংলাদেশ",
+      "url": "https://www.channelionline.com/bangladesh-shines-dhaka-sky/",
+      "publishedAt": "2027-01-01T17:59:13.000Z"
     },
     {
-      "source": "Prothom Alo English",
-      "title": "Modi thanks PM Tarique Rahman for New Year wishes, reciprocates greetings",
-      "url": "https://en.prothomalo.com/bangladesh/hlw11j6eax",
-      "publishedAt": "2027-01-01T15:19:59.000Z"
+      "source": "চ্যানেল আই",
+      "title": "গোপালগঞ্জে এত অস্ত্র জড়ো হলো কীভাবে?",
+      "url": "https://www.channelionline.com/gopalganj-accumulates-many-weapons/",
+      "publishedAt": "2027-01-01T17:52:25.000Z"
     },
     {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "ফ্যাসিবাদ মোকাবিলায় প্রস্তুত থাকো: ছাত্রদলকে তারেক রহমান",
-      "url": "https://www.daily-bangladesh.com/bd-politics/546974",
-      "publishedAt": "2027-01-01T15:12:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "রাজনৈতিক স্থিতিশীলতা ছাড়া অর্থনীতির অগ্রগতি সম্ভব নয়: রাষ্ট্রপতি",
-      "url": "https://www.daily-bangladesh.com/national/546973",
-      "publishedAt": "2027-01-01T14:58:00.000Z"
+      "source": "প্রথম আলো",
+      "title": "গোপালগঞ্জসহ আশপাশের জেলায় যৌথ বাহিনীর অভিযানে গ্রেপ্তার ২৯, আছে হাসিনার পরিবারের ৩ সদস্য",
+      "url": "https://www.prothomalo.com/bangladesh/gfqjpehycr",
+      "publishedAt": "2027-01-01T16:53:44.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
       "title": "অবৈধ আগ্নেয়াস্ত্র উদ্ধার কতটা সম্ভব, চ্যালেঞ্জ কোথায়?",
       "url": "https://www.bbc.com/bengali/articles/cqn44gxw1d2ko?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2027-01-01T14:55:41.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "Tarique Rahman wishes Modi a happy New Year, hopes for a fresh start in ties",
-      "url": "https://en.prothomalo.com/bangladesh/j6s1mmk7fr",
-      "publishedAt": "2027-01-01T14:46:41.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "Girls falling behind midway in education",
-      "url": "https://en.prothomalo.com/youth/education/qzf8txcp8m",
-      "publishedAt": "2027-01-01T13:54:54.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "How Padma Bank sank",
-      "url": "https://en.prothomalo.com/business/local/2gx2ln34b8",
-      "publishedAt": "2027-01-01T13:37:36.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "DU student elected Chhatra Shibir president after 9 yrs; RU alumnus made secy gen",
-      "url": "https://en.prothomalo.com/bangladesh/politics/sk8m5n6m47",
-      "publishedAt": "2027-01-01T13:16:38.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "Prothom Alo's best photographs of 2026",
-      "url": "https://en.prothomalo.com/photo/bangladesh/j67aum2r8d",
-      "publishedAt": "2027-01-01T12:55:40.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
@@ -199,12 +163,6 @@
       "title": "কানাডার গাড়ির ওপর কেন শুল্ক বাড়ালেন ট্রাম্প?",
       "url": "https://www.bbc.com/bengali/articles/c64gg9nl25g7o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2027-01-01T03:37:21.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "করাচির রাম বাগ যেভাবে হয়ে উঠল আরাম বাগ",
-      "url": "https://www.bbc.com/bengali/articles/cmlyyvr2zkgyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T01:53:07.000Z"
     }
   ],
   "feeds": [
@@ -216,7 +174,7 @@
     {
       "source": "Prothom Alo English",
       "ok": true,
-      "items": 7
+      "items": 0
     },
     {
       "source": "বিবিসি বাংলা",
