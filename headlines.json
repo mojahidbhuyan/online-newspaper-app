@@ -1,7 +1,193 @@
 {
-  "fetchedAt": "2027-01-02T02:58:44.000Z",
-  "count": 28,
+  "fetchedAt": "2027-01-02T09:53:04.000Z",
+  "count": 34,
   "headlines": [
+    {
+      "source": "Prothom Alo English",
+      "title": "Iran destroys Israeli defence ministry in retaliatory strikes: IRGC",
+      "url": "https://en.prothomalo.com/international/8yafi917de",
+      "publishedAt": "2027-01-02T09:50:41.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "রাবি ভর্তি পরীক্ষায় আবেদনের সময় বাড়ল, পরীক্ষা শুরু ১২ ফেব্রুয়ারি",
+      "url": "https://www.channelionline.com/rabi-admission-test-application-time-extended/",
+      "publishedAt": "2027-01-02T09:49:17.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "‘দার-এ-নিজাত’ অভিনেত্রী রোমাইসার ভারতপ্রীতি যে কারণে",
+      "url": "https://www.channelionline.com/romaisa-india-loyalty/",
+      "publishedAt": "2027-01-02T09:42:52.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "কালিয়াকৈরে ১৫০ কেজি গাঁজাসহ গ্রেপ্তার ৩, কাভার্ডভ্যান জব্দ",
+      "url": "https://www.daily-bangladesh.com/country/547051",
+      "publishedAt": "2027-01-02T09:38:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "পটুয়াখালীতে আবিরা সেতুর ভিত্তিপ্রস্তর স্থাপন করলেন প্রধানমন্ত্রী, মঞ্চে ছোট্ট আবিরাও",
+      "url": "https://www.prothomalo.com/bangladesh/ipp4d4gide",
+      "publishedAt": "2027-01-02T09:36:35.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "ইরানে যুক্তরাষ্ট্র–ইসরায়েলের হামলাকে ‘অবৈধ’ বললেন নিউইয়র্কের মেয়র মামদানি",
+      "url": "https://www.prothomalo.com/video/international/tqfmfl0145",
+      "publishedAt": "2027-01-02T09:34:53.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "ইরানে যুক্তরাষ্ট্র–ইসরায়েলের হামলাকে ‘অবৈধ’ বললেন নিউইয়র্কের মেয়র মামদানি",
+      "url": "https://www.prothomalo.com/video/international/cgeu2y1hj3",
+      "publishedAt": "2027-01-02T09:33:16.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "সাঁতার জানতেন না, কক্সবাজারের সৈকতে গোসলে নেমে ভেসে যাচ্ছিলেন পর্যটক দুই ভাই",
+      "url": "https://www.prothomalo.com/bangladesh/district/izkribfdjc",
+      "publishedAt": "2027-01-02T09:31:04.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "চার বছরের ছোট সহকর্মীর সঙ্গে প্রেম, গুঞ্জন হলো সত্যি",
+      "url": "https://www.prothomalo.com/entertainment/world-cinema/izvv7wq2e4",
+      "publishedAt": "2027-01-02T09:30:00.000Z"
+    },
+    {
+      "source": "প্রথম আলো",
+      "title": "ব্রাহ্মণবাড়িয়ায় দোকান বসানো নিয়ে দুই গ্রামের বাসিন্দাদের টর্চ জ্বালিয়ে সংঘর্ষ, আহত ২০",
+      "url": "https://www.prothomalo.com/bangladesh/district/o3j9ct98mk",
+      "publishedAt": "2027-01-02T09:26:09.000Z"
+    },
+    {
+      "source": "বিবিসি বাংলা",
+      "title": "ইরানে হামলায় যুক্তরাষ্ট্রের ব্যবহার করা 'মাদার অব অল বম্বস' কী?",
+      "url": "https://www.bbc.com/bengali/articles/cwe8814xz6d5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-02T09:20:13.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "মক্কার পবিত্র কোরআন জাদুঘরে সংরক্ষিত দুর্লভ ‘গোলাপি কোরআন’: হিজরি সপ্তম শতাব্দীর অনন্য শিল্পনিদর্শন",
+      "url": "https://www.channelionline.com/rare-pink-quran-makkah-museum/",
+      "publishedAt": "2027-01-02T09:12:40.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "টিজারেই আলোচনায়, ঈদে আসছে নুহাশের প্রথম সিনেমা",
+      "url": "https://www.channelionline.com/nuhash-first-movie-coming-eid/",
+      "publishedAt": "2027-01-02T09:09:05.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "জুলাই সনদ বাস্তবায়ন না হওয়া পর্যন্ত আন্দোলন চলবে: সাদিক",
+      "url": "https://www.daily-bangladesh.com/bd-politics/547050",
+      "publishedAt": "2027-01-02T09:09:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "স্বাধীনতার শত্রুদের খুঁজে বের করতে হবে: এবি পার্টির ফুয়াদ",
+      "url": "https://www.daily-bangladesh.com/bd-politics/547049",
+      "publishedAt": "2027-01-02T09:07:00.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "বর্ণাঢ্য আয়োজনে রিমার্ক সপ্তাহ উদযাপন, সাফল্য ও স্বীকৃতির মাইলফলক",
+      "url": "https://www.channelionline.com/remark-week-celebration-success/",
+      "publishedAt": "2027-01-02T08:58:37.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "বাগেরহাটে যৌথ অভিযান পরিচালনায় চিংড়ি গবেষণা কেন্দ্রে সেনা ক্যাম্প",
+      "url": "https://www.channelionline.com/bagherhat-army-camp-prawn-research-center/",
+      "publishedAt": "2027-01-02T08:56:07.000Z"
+    },
+    {
+      "source": "চ্যানেল আই",
+      "title": "রাজশাহীতে জেঁকে বসেছে শীত: সর্বনিম্ন তাপমাত্রা ৯.৪ ডিগ্রি",
+      "url": "https://www.channelionline.com/winter-tightens-its-grip-rajshahi-minimum-temperature-9/",
+      "publishedAt": "2027-01-02T08:54:33.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "বাকৃবিতে প্রক্সি দিতে এসে আটক, ৩০ হাজার টাকা নেওয়ার দাবি",
+      "url": "https://www.daily-bangladesh.com/education/547048",
+      "publishedAt": "2027-01-02T08:47:00.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "We want to reduce non-performing loans by 8-10 per cent in 2027",
+      "url": "https://en.prothomalo.com/opinion/interview/cv9ff083qd",
+      "publishedAt": "2027-01-02T08:26:46.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Criminals exerted excessive force in Gopalganj, the law enforcement did not: Home Minister",
+      "url": "https://en.prothomalo.com/bangladesh/b21so9os36",
+      "publishedAt": "2027-01-02T08:23:38.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "শুরু হচ্ছে রাঁধুনী কীর্তিমতী সম্মাননা ২০২৬!!",
+      "url": "https://www.daily-bangladesh.com/women/547047",
+      "publishedAt": "2027-01-02T08:22:00.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "তিন শ্রেণির মানুষের নামাজ কবুল হয় না কেন?",
+      "url": "https://www.daily-bangladesh.com/religion/547046",
+      "publishedAt": "2027-01-02T08:20:00.000Z"
+    },
+    {
+      "source": "বিবিসি বাংলা",
+      "title": "বিশ্লেষণ: ট্রাম্প কেন আবার ইরান যুদ্ধ শুরু করলেন?",
+      "url": "https://www.bbc.com/bengali/articles/cj3vv573q3gzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-02T08:19:59.000Z"
+    },
+    {
+      "source": "ডেইলি বাংলাদেশ",
+      "title": "সাবেক এসপি রফিকুলের বিরুদ্ধে তদন্ত চেয়ে আইনি নোটিশ",
+      "url": "https://www.daily-bangladesh.com/law-and-court/547045",
+      "publishedAt": "2027-01-02T08:15:00.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Gopalganj remains tense after imposition of Section 144, roads deserted, shops closed",
+      "url": "https://en.prothomalo.com/bangladesh/qv4znrvhaj",
+      "publishedAt": "2027-01-02T07:37:41.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Tarique-Modi exchange greetings, hopes to take bilateral relations forward",
+      "url": "https://en.prothomalo.com/bangladesh/phao6gf4bq",
+      "publishedAt": "2027-01-02T07:26:30.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "Oil prices at $90 per barrel, may rise further following attacks on Iran",
+      "url": "https://en.prothomalo.com/business/local/b1g0rbeb1y",
+      "publishedAt": "2027-01-02T07:21:43.000Z"
+    },
+    {
+      "source": "Prothom Alo English",
+      "title": "US restricts China's access to AI chips following Nvidia scandal",
+      "url": "https://en.prothomalo.com/international/nn7dtyn184",
+      "publishedAt": "2027-01-02T07:13:44.000Z"
+    },
+    {
+      "source": "বিবিসি বাংলা",
+      "title": "ইরানজুড়ে ব্যাপক হামলা যুক্তরাষ্ট্র ও ইসরায়েলের, মোজতবা খামেনি প্রধান লক্ষ্য",
+      "url": "https://www.bbc.com/bengali/articles/c6m223l83173o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-02T03:17:34.000Z"
+    },
+    {
+      "source": "বিবিসি বাংলা",
+      "title": "পত্রিকা: 'আলোচিত 'যশোর ষড়যন্ত্র'; কী ঘটেছিল পর্দার আড়ালে'",
+      "url": "https://www.bbc.com/bengali/articles/cjg44v203yd5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-02T02:59:37.000Z"
+    },
     {
       "source": "বিবিসি বাংলা",
       "title": "'বাংলাদেশের রাজনীতি চব্বিশের গণ-অভ্যুত্থানের পক্ষ-বিপক্ষ শক্তির দ্বন্দ্বে আবর্তিত'",
@@ -10,165 +196,15 @@
     },
     {
       "source": "প্রথম আলো",
-      "title": "রাশমিকার পর মামিথা, দক্ষিণে নতুন তারকার উত্থান",
-      "url": "https://www.prothomalo.com/entertainment/bollywood/5rbhptvo4u",
-      "publishedAt": "2027-01-02T02:30:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "মাষকলাইয়ের বড়িতে যেভাবে বদলে গেল নীলফামারীর এক গ্রাম",
-      "url": "https://www.prothomalo.com/bangladesh/district/ykaoo4ylym",
-      "publishedAt": "2027-01-02T02:30:00.000Z"
-    },
-    {
-      "source": "Prothom Alo English",
-      "title": "Jamaat seeks to keep pressure on govt ahead of parliament session",
-      "url": "https://en.prothomalo.com/bangladesh/politics/zdjwimvjkb",
-      "publishedAt": "2027-01-02T02:25:33.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "ইরানে যুক্তরাষ্ট্র-ইসরায়েলের হামলা, পাল্টা ক্ষেপণাস্ত্র ছুড়ছে তেহরান",
-      "url": "https://www.channelionline.com/iran-us-israel-attack-tehran-fires-missiles/",
-      "publishedAt": "2027-01-02T02:23:20.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "মোজতবা খামেনির উপদেষ্টা সাইদ জলিলি–স্ত্রী ও ছেলেসহ হামলায় নিহত",
+      "title": "ইরানের মাশহাদে যুক্তরাষ্ট্রের হামলায় নিহত ৮, আহত ৬৮ : আইআরআইবি",
       "url": "https://www.prothomalo.com/world/middle-east/wosa7igx34",
       "publishedAt": "2027-01-02T02:06:41.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "বনের সৌন্দর্যে চিত্রা হরিণ",
-      "url": "https://www.prothomalo.com/photo/bangladesh/q59n911fiz",
-      "publishedAt": "2027-01-02T02:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "টমেটো চাষ শুরু করেছিলেন শখে, এখন সবজি থেকে বছরে আয় ১২ লাখ টাকা",
-      "url": "https://www.prothomalo.com/bangladesh/district/07dy4l4548",
-      "publishedAt": "2027-01-02T02:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "ভাই–বোনের বিয়ের খরচ জোগাতে চেয়েছিলেন পিএসএল খেলে, এখন তিনি টি-টুয়েন্টির এক নম্বর ব্যাটসম্যান",
-      "url": "https://www.prothomalo.com/sports/cricket/cjv531u5nf",
-      "publishedAt": "2027-01-02T02:00:00.000Z"
-    },
-    {
-      "source": "প্রথম আলো",
-      "title": "২০২৭ সালে মধ্যপ্রাচ্যর সামনে ৫ কঠিন পরীক্ষা",
-      "url": "https://www.prothomalo.com/opinion/column/a9mjy3mn3g",
-      "publishedAt": "2027-01-02T02:00:00.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "আজ পটুয়াখালী সফরে যাচ্ছেন প্রধানমন্ত্রী",
-      "url": "https://www.channelionline.com/pm-visiting-patuakhali-today/",
-      "publishedAt": "2027-01-02T00:36:49.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "ইরানে ফের হামলার প্রস্তুতি ট্রাম্পের, ওয়াশিংটনের সিদ্ধান্তের অপেক্ষায় ইসরাইল",
-      "url": "https://www.channelionline.com/trump-prepares-iran-attack-israel-waits-washington/",
-      "publishedAt": "2027-01-01T23:31:41.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "নতুন বছরের আকাশে উল্কাবৃষ্টির ঝলক, বাংলাদেশ থেকে দেখার সুযোগ কখন?",
-      "url": "https://www.channelionline.com/new-year-meteor-shower-visible-bangladesh/",
-      "publishedAt": "2027-01-01T23:20:08.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "কানে গোপন ডিভাইস, বাইরে থেকে উত্তর!",
-      "url": "https://www.channelionline.com/secret-device-ear/",
-      "publishedAt": "2027-01-01T21:12:31.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "১০ লাখ টাকার মেধাবৃত্তি জিতলেন রাজশাহীর অতুল",
-      "url": "https://www.channelionline.com/atul-wins-10-lakh-scholarship/",
-      "publishedAt": "2027-01-01T20:28:06.000Z"
-    },
-    {
-      "source": "চ্যানেল আই",
-      "title": "গোপালগঞ্জে সহিংসতার জন্য দায়ীদের কঠোর হুঁশিয়ারি দিলেন প্রেস মিনিস্টার",
-      "url": "https://www.channelionline.com/gopalganj-violence-warning-press-minister/",
-      "publishedAt": "2027-01-01T20:03:34.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "গোপালগঞ্জে সংঘর্ষে নিহতের সংখ্যা বেড়ে ৬",
-      "url": "https://daily-bangladesh.com/country/546988",
-      "publishedAt": "2027-01-01T19:24:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "ঝিনাইগাতীতে খুন হওয়া নৈশপ্রহরীর বাড়িতে সংসদ সদস্য",
-      "url": "https://daily-bangladesh.com/country/546987",
-      "publishedAt": "2027-01-01T19:13:00.000Z"
     },
     {
       "source": "বিবিসি বাংলা",
       "title": "গোপালগঞ্জে যৌথবাহিনী-আওয়ামী লীগ সংঘর্ষে নিহত ছয়, ১৪৪ ধারা জারি",
       "url": "https://www.bbc.com/bengali/articles/crwyy67lde4do?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2027-01-01T18:47:02.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "এবার ১৪৪ ধারা জারি গোপালগঞ্জে",
-      "url": "https://daily-bangladesh.com/country/546986",
-      "publishedAt": "2027-01-01T18:28:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "শিশুপার্কের যাত্রা ময়নাকাটা নদীর তীরে ২১ কোটি টাকা ব্যয়ে",
-      "url": "https://daily-bangladesh.com/national/546985",
-      "publishedAt": "2027-01-01T18:18:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "নতুন অধ্যায়, নতুন শুরুর বার্তা অপু বিশ্বাসের",
-      "url": "https://daily-bangladesh.com/entertainment/546984",
-      "publishedAt": "2027-01-01T18:13:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "আশরাফুল নারী ক্রিকেট দলের ব্যাটিং কোচের দায়িত্বে",
-      "url": "https://daily-bangladesh.com/sports/546983",
-      "publishedAt": "2027-01-01T18:11:00.000Z"
-    },
-    {
-      "source": "ডেইলি বাংলাদেশ",
-      "title": "দীপক তিজোরি ২৩ বছরের ছোট মনদীপকে বিয়ে করলেন",
-      "url": "https://daily-bangladesh.com/entertainment/546982",
-      "publishedAt": "2027-01-01T18:10:00.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "অবৈধ আগ্নেয়াস্ত্র উদ্ধার কতটা সম্ভব, চ্যালেঞ্জ কোথায়?",
-      "url": "https://www.bbc.com/bengali/articles/cqn44gxw1d2ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T14:55:41.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "এমন কোনো খাবার আছে যা মেজাজ ভালো রাখতে পারে?",
-      "url": "https://www.bbc.com/bengali/articles/cmlyyv4kqjl2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T10:20:24.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "আওয়ামী লীগের ভবিষ্যৎ এখন কী?",
-      "url": "https://www.bbc.com/bengali/articles/crx22y81e0zeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T09:08:03.000Z"
-    },
-    {
-      "source": "বিবিসি বাংলা",
-      "title": "ভারত-শাসিত কাশ্মীরে তুষারধসে ৬৫ জনের মৃত্যু, বিপর্যয়ের খবর পেতে কেন এত দেরি?",
-      "url": "https://www.bbc.com/bengali/articles/cqn00w05yg52o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T07:24:21.000Z"
     }
   ],
   "feeds": [
@@ -180,7 +216,7 @@
     {
       "source": "Prothom Alo English",
       "ok": true,
-      "items": 1
+      "items": 7
     },
     {
       "source": "বিবিসি বাংলা",
